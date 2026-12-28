@@ -1,0 +1,2789 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6efe3">
+<meta name="description" content="나의 베이킹 레시피 대시보드 — 재료·잔량 검색, 팬 변환 배율 계산, 굽기·발효 배지, 식감 메모, JSON/CSV 백업. 단일 HTML 오프라인 파일.">
+<title>나의 레시피 대시보드 · My Baking &amp; Recipe Dashboard</title>
+<style>
+/* ==========================================================================
+   나의 레시피 대시보드 — warm bakery editorial styles (no external fonts/CDN)
+   ========================================================================== */
+:root{
+  --paper:#f6efe3;
+  --paper-2:#fbf6ec;
+  --card:#fffdf8;
+  --card-warm:#fdf7ec;
+  --ink:#33251c;
+  --ink-2:#5d4a3b;
+  --ink-3:#8a7564;
+  --line:#e5d6c1;
+  --line-2:#d6c2a8;
+  --caramel:#b26a33;
+  --caramel-d:#8a4b1e;
+  --caramel-s:#f2dfc8;
+  --pistachio:#6c8a4c;
+  --pistachio-s:#e6eed9;
+  --berry:#b4485e;
+  --berry-s:#f8dfe4;
+  --cocoa:#5a382a;
+  --cocoa-s:#efdfd3;
+  --gold:#bf8f33;
+  --gold-s:#f6e8c9;
+  --ink-blue:#48627c;
+  --ink-blue-s:#e2eaf2;
+  --ok:#357246;
+  --ok-bg:#e3f0e2;
+  --ok-line:#9ec9a6;
+  --warn:#96651a;
+  --warn-bg:#f8ebcf;
+  --warn-line:#e3c17f;
+  --no:#a13f35;
+  --no-bg:#f7ddd8;
+  --no-line:#e2a49b;
+  --info-bg:#efe7da;
+  --shadow:0 18px 40px -26px rgba(74,45,20,.45), 0 2px 6px rgba(74,45,20,.06);
+  --shadow-soft:0 8px 24px -18px rgba(74,45,20,.4);
+  --radius:22px;
+  --radius-s:14px;
+  --font-body:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
+  --font-display:"AppleMyungjo", "NanumMyeongjo", "Noto Serif KR", "Batang", Georgia, "Times New Roman", serif;
+  --font-num:ui-rounded, "SF Pro Rounded", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-size:15.5px;
+  line-height:1.62;
+  letter-spacing:-.01em;
+  background-color:var(--paper);
+  background-image:
+    radial-gradient(1200px 520px at 8% -6%, rgba(255,224,190,.55), transparent 62%),
+    radial-gradient(900px 460px at 96% 4%, rgba(214,231,200,.42), transparent 60%),
+    radial-gradient(760px 520px at 50% 108%, rgba(244,213,214,.32), transparent 62%);
+  background-attachment:fixed;
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";
+  position:fixed;inset:0;pointer-events:none;z-index:0;
+  opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E");
+}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+img,svg{display:block}
+a{color:var(--caramel-d)}
+:focus-visible{outline:3px solid rgba(178,106,51,.55);outline-offset:2px;border-radius:8px}
+[hidden]{display:none !important}
+
+.page{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:26px 22px 60px}
+
+/* ------------------------------------------------------------ masthead */
+.masthead{padding:10px 2px 22px}
+.masthead-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.kicker{
+  font-size:11.5px;letter-spacing:.18em;font-weight:700;color:var(--caramel-d);
+  display:inline-flex;align-items:center;gap:8px;
+}
+.kicker::before{content:"";width:26px;height:1px;background:var(--caramel);display:inline-block}
+.masthead-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.masthead-title{
+  font-family:var(--font-display);
+  font-weight:700;
+  font-size:clamp(32px,5.4vw,52px);
+  line-height:1.14;
+  letter-spacing:-.03em;
+  margin:0 0 10px;
+  color:var(--ink);
+}
+.masthead-title em{font-style:normal;color:var(--caramel);position:relative}
+.masthead-title em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.04em;height:.26em;z-index:-1;
+  background:linear-gradient(90deg, rgba(242,205,160,.85), rgba(242,205,160,.25));
+  border-radius:99px;
+}
+.masthead-sub{margin:0;color:var(--ink-2);font-size:14.5px;max-width:640px}
+
+/* ------------------------------------------------------------ buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border:1px solid var(--line-2);
+  background:var(--card);
+  color:var(--ink);
+  padding:8px 14px;border-radius:999px;
+  font-size:13.5px;font-weight:600;line-height:1.2;white-space:nowrap;
+  transition:transform .08s ease, background .15s ease, border-color .15s ease, box-shadow .15s ease;
+  box-shadow:0 1px 0 rgba(255,255,255,.7) inset;
+}
+.btn:hover{background:#fff;border-color:var(--caramel);}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:linear-gradient(180deg,#c27a41,#a75e28);border-color:#9a5521;color:#fff8ee;box-shadow:0 6px 16px -8px rgba(140,78,32,.65)}
+.btn-primary:hover{background:linear-gradient(180deg,#c88047,#ae652e);border-color:#8f4c1b}
+.btn-ghost{background:rgba(255,253,248,.72)}
+.btn-sm{padding:6px 11px;font-size:12.5px}
+.btn-danger{color:var(--no);border-color:var(--no-line);background:#fff9f8}
+.btn-link{border:none;background:none;padding:4px 2px;color:var(--caramel-d);font-weight:600;font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.btn-icon{width:32px;height:32px;padding:0;border-radius:50%}
+
+/* ------------------------------------------------------------ toolbar / search */
+.toolbar{margin-bottom:18px}
+.card-surface{
+  background:linear-gradient(180deg, rgba(255,253,248,.96), rgba(252,246,236,.94));
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow-soft);
+}
+.toolbar.card-surface{padding:16px 16px 14px;position:relative}
+.search-row{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
+.search-field{position:relative;flex:1 1 340px;min-width:0}
+.search-field .search-ico{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--ink-3);pointer-events:none}
+#searchInput{
+  width:100%;
+  border:1.5px solid var(--line-2);border-radius:16px;
+  padding:12px 40px 12px 42px;font-size:15.5px;background:#fff;
+  box-shadow:inset 0 2px 4px rgba(80,50,20,.04);
+  -webkit-appearance:none;appearance:none;
+}
+#searchInput::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+#searchInput:focus{outline:none;border-color:var(--caramel);box-shadow:0 0 0 4px rgba(178,106,51,.14)}
+.clear-x{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:none;background:var(--info-bg);color:var(--ink-2);width:26px;height:26px;border-radius:50%;font-size:16px;line-height:1;display:flex;align-items:center;justify-content:center}
+.amount-field{
+  display:flex;align-items:center;gap:0;border:1.5px solid var(--line-2);border-radius:16px;background:#fff;overflow:hidden;flex:0 0 auto;
+}
+.amount-field:focus-within{border-color:var(--caramel);box-shadow:0 0 0 4px rgba(178,106,51,.14)}
+.amount-field label{font-size:11.5px;letter-spacing:.06em;color:var(--ink-3);font-weight:700;padding:0 4px 0 12px;white-space:nowrap}
+#amountInput{width:84px;border:none;padding:11px 6px;font-size:15.5px;font-weight:700;text-align:right;background:transparent;font-family:var(--font-num)}
+#amountInput:focus{outline:none}
+#unitSelect{border:none;border-left:1px solid var(--line);background:#fbf5ea;padding:11px 8px;font-weight:700;font-size:14px;height:100%;-webkit-appearance:none;appearance:none;padding-right:22px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%236b5544' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 7px center}
+.suggest{
+  position:relative;margin-top:10px;z-index:5;
+  background:#fffaf1;border:1px solid var(--line-2);border-radius:16px;box-shadow:inset 0 2px 6px rgba(80,50,20,.05);
+  overflow:hidden;max-height:280px;overflow-y:auto;
+  padding:6px;
+}
+.suggest-head{font-size:11px;letter-spacing:.1em;color:var(--ink-3);font-weight:700;padding:6px 10px 4px}
+.suggest-item{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;
+  border:none;background:transparent;text-align:left;padding:8px 10px;border-radius:10px;
+}
+.suggest-item:hover,.suggest-item:focus-visible{background:var(--caramel-s)}
+.suggest-item .s-name{font-weight:700;font-size:14.5px}
+.suggest-item .s-meta{font-size:11.5px;color:var(--ink-3);display:block;font-weight:500}
+.suggest-item .s-count{font-size:11.5px;color:var(--caramel-d);background:#fff;border:1px solid var(--line);padding:2px 8px;border-radius:999px;white-space:nowrap}
+.suggest-item .s-count.zero{color:var(--ink-3);border-style:dashed}
+.quick-tags{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:12px}
+.quick-label{font-size:11px;letter-spacing:.1em;font-weight:700;color:var(--ink-3);margin-right:2px}
+.tag-chip{
+  border:1px solid var(--line-2);background:#fffaf2;border-radius:999px;padding:5px 11px;font-size:13px;font-weight:600;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:5px;
+}
+.tag-chip:hover{border-color:var(--caramel);color:var(--caramel-d)}
+.tag-chip.active{background:var(--caramel);border-color:var(--caramel-d);color:#fff8ee}
+.tag-chip .pantry-dot{width:6px;height:6px;border-radius:50%;background:var(--pistachio)}
+.active-filter{
+  margin-top:12px;padding:9px 12px;border-radius:12px;background:var(--caramel-s);border:1px solid #e4c8a4;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13.5px;font-weight:600;color:#623a17;
+}
+.active-filter .af-main{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.active-filter b{font-weight:800}
+.filter-hint{font-size:12px;color:var(--ink-3);margin-left:6px;font-weight:500}
+
+/* ------------------------------------------------------------ tabs */
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{
+  border:1px solid transparent;background:transparent;border-radius:999px;padding:8px 16px;
+  font-family:var(--font-display);font-size:16px;font-weight:700;color:var(--ink-2);white-space:nowrap;
+  display:inline-flex;align-items:center;gap:6px;letter-spacing:-.01em;
+}
+.tab:hover{background:rgba(255,253,248,.7);border-color:var(--line)}
+.tab.active{background:var(--ink);color:#fbf2e2;border-color:var(--ink);box-shadow:0 8px 18px -12px rgba(30,18,10,.7)}
+.tab .count{font-family:var(--font-body);font-size:11.5px;font-weight:700;padding:1px 7px;border-radius:999px;background:rgba(120,85,50,.12);color:inherit;min-width:20px;text-align:center}
+.tab.active .count{background:rgba(255,244,228,.22)}
+
+.list-summary{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:4px 4px 14px;font-size:13px;color:var(--ink-3)}
+.list-summary b{color:var(--ink);font-size:15px;font-weight:800}
+
+/* ------------------------------------------------------------ recipe grid + card */
+.recipe-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(330px, 1fr));gap:22px;align-items:stretch}
+.recipe-card{
+  position:relative;background:linear-gradient(180deg,#fffdf9 0%, #fcf6ea 100%);
+  border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:22px 22px 16px;overflow:hidden;
+  display:flex;flex-direction:column;gap:10px;
+  transition:transform .16s ease, box-shadow .16s ease;
+}
+.recipe-card:hover{transform:translateY(-2px);box-shadow:0 26px 46px -28px rgba(74,45,20,.55)}
+.recipe-card.match-ok{border-color:var(--ok-line);box-shadow:0 0 0 2px rgba(53,114,70,.12), var(--shadow)}
+.recipe-card.match-partial{border-color:var(--warn-line);box-shadow:0 0 0 2px rgba(150,101,26,.10), var(--shadow)}
+.recipe-card.match-no{border-color:var(--no-line)}
+.recipe-card::before{
+  content:"";position:absolute;left:0;top:0;right:0;height:6px;background:var(--caramel);
+}
+.recipe-card.cat-케이크::before{background:linear-gradient(90deg,#b4485e,#d98792)}
+.recipe-card.cat-쿠키::before{background:linear-gradient(90deg,#b26a33,#e2ad6e)}
+.recipe-card.cat-빵·롤::before{background:linear-gradient(90deg,#bf8f33,#e1bf77)}
+.recipe-card.cat-한식::before{background:linear-gradient(90deg,#5f7c4a,#9bb583)}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:2px}
+.cat-chip{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:11.5px;font-weight:800;letter-spacing:.05em;
+  padding:3px 10px;border-radius:999px;background:var(--caramel-s);color:var(--caramel-d);
+  border:1px solid rgba(178,106,51,.22);
+}
+.cat-chip.cake{background:var(--berry-s);color:#8f3046;border-color:rgba(180,72,94,.25)}
+.cat-chip.cookie{background:var(--caramel-s);color:var(--caramel-d)}
+.cat-chip.bread{background:var(--gold-s);color:#7d5a16;border-color:rgba(191,143,51,.3)}
+.cat-chip.korean{background:var(--pistachio-s);color:#48642f;border-color:rgba(108,138,76,.3)}
+.src{font-size:11.5px;color:var(--ink-3);letter-spacing:.02em}
+.card-title{margin:0;font-family:var(--font-display);font-size:26px;line-height:1.22;letter-spacing:-.02em}
+.card-title button{border:none;background:none;padding:0;text-align:left;font:inherit;color:inherit}
+.card-title button:hover{color:var(--caramel-d);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.card-chef{margin:-2px 0 0;font-size:13px;color:var(--ink-2);font-weight:600}
+.card-desc{margin:0;font-size:13.8px;color:var(--ink-2);line-height:1.6}
+.badge-row{display:flex;flex-wrap:wrap;gap:6px}
+.badge{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:12px;font-weight:700;line-height:1.3;
+  padding:4px 9px 4px 7px;border-radius:10px;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+}
+.badge svg{width:14px;height:14px;flex:none}
+.badge .b-label{color:var(--ink-3);font-weight:700}
+.badge.k-oven{background:#fdeee0;border-color:#f0c9a5;color:#7e3f15}
+.badge.k-proof{background:#e9f0f7;border-color:#bfd2e4;color:#2d4f6d}
+.badge.k-temp{background:#eaf1e2;border-color:#c3d6b0;color:#3d5a28}
+.badge.k-time{background:#f6eedb;border-color:#e2d0a6;color:#6d5320}
+.badge.k-info{background:#f4ece2;border-color:#dfcdb8;color:#5b4434}
+.comp-chips{display:flex;flex-wrap:wrap;gap:5px}
+.comp-chip{
+  font-size:11.8px;color:var(--ink-2);background:rgba(255,255,255,.7);border:1px dashed var(--line-2);
+  border-radius:8px;padding:2px 8px;font-weight:600;
+}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line);flex-wrap:wrap}
+.recipe-card .match-box + .card-foot{margin-top:auto}
+.card-actions{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.meta-stat{font-size:12px;color:var(--ink-3)}
+.card-tools{display:flex;gap:4px}
+.icon-btn{border:none;background:transparent;color:var(--ink-3);font-size:12px;font-weight:600;padding:4px 6px;border-radius:8px}
+.icon-btn:hover{background:var(--info-bg);color:var(--ink)}
+
+/* match box inside cards */
+.match-box{border-radius:14px;padding:10px 12px;font-size:12.8px;border:1px solid var(--line);background:#fffdf7;display:flex;flex-direction:column;gap:6px}
+.match-box.st-ok{background:var(--ok-bg);border-color:var(--ok-line)}
+.match-box.st-partial{background:var(--warn-bg);border-color:var(--warn-line)}
+.match-box.st-no{background:var(--no-bg);border-color:var(--no-line)}
+.match-box.st-info{background:var(--info-bg);border-color:var(--line-2)}
+.match-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.match-name{font-weight:800;font-size:13.5px;color:var(--ink)}
+.match-cond{font-size:11.5px;color:var(--ink-2);background:rgba(255,255,255,.7);padding:1px 7px;border-radius:999px;border:1px solid rgba(120,85,50,.15)}
+.match-verdict{margin-left:auto;font-weight:800;font-size:12px;padding:1px 8px;border-radius:999px;white-space:nowrap}
+.st-ok .match-verdict, .mv-ok{background:var(--ok);color:#fff}
+.mv-no{background:var(--no);color:#fff}
+.mv-info{background:#736050;color:#fff}
+.mv-warn{background:var(--warn);color:#fff}
+.match-list{display:flex;flex-direction:column;gap:3px}
+.match-list-item{display:flex;align-items:center;gap:8px;width:100%;border:none;background:rgba(255,255,255,.55);border-radius:8px;padding:4px 8px;text-align:left;font-size:12.5px;cursor:pointer}
+.match-list-item:hover{background:#fff}
+.match-list .ml-name{font-weight:600;color:var(--ink);flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.match-list .ml-qty{font-weight:800;font-family:var(--font-num);white-space:nowrap}
+.match-list .ml-verdict{font-size:11px;font-weight:700;padding:1px 6px;border-radius:6px;white-space:nowrap}
+.ml-verdict.ok{background:#d8ecd9;color:#245a33}
+.ml-verdict.no{background:#f4d2cc;color:#8a3227}
+.ml-verdict.info{background:#e6ddd0;color:#5d4a3b}
+.match-total{font-size:12px;color:var(--ink-2);border-top:1px dashed rgba(110,80,50,.25);padding-top:5px}
+.match-total b{color:inherit}
+
+/* empty states */
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:54px 20px 50px;border-radius:var(--radius);
+  background:linear-gradient(180deg, rgba(255,253,248,.85), rgba(250,242,229,.8));
+  border:1.5px dashed var(--line-2);
+}
+.empty-art{width:92px;height:92px;margin:0 auto 14px;display:block}
+.empty-state h3{font-family:var(--font-display);font-size:24px;margin:0 0 6px}
+.empty-state p{margin:0 auto 16px;max-width:420px;color:var(--ink-2);font-size:14px}
+.empty-suggest{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:8px 0 16px}
+
+/* footer */
+.footer{margin-top:38px;padding:20px 4px 0;border-top:1px solid var(--line);color:var(--ink-3);font-size:12.5px}
+.footer p{margin:0 0 10px;max-width:760px}
+.footer-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.data-stats{font-size:12px;color:var(--ink-3)}
+
+/* ------------------------------------------------------------ detail view */
+.detail-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.back-btn{border:1px solid var(--line-2);background:rgba(255,253,248,.8);border-radius:999px;padding:7px 14px;font-weight:700;font-size:13.5px}
+.back-btn:hover{border-color:var(--caramel);background:#fff}
+.detail-actions{display:flex;gap:6px;flex-wrap:wrap}
+.detail-head{padding:4px 4px 18px}
+.detail-title{font-family:var(--font-display);font-size:clamp(30px,4.6vw,46px);line-height:1.15;letter-spacing:-.03em;margin:8px 0 8px}
+.detail-meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--ink-2);margin:0 0 10px;font-weight:600}
+.detail-meta .dm-item{display:inline-flex;align-items:center;gap:5px}
+.detail-meta .dm-item span{color:var(--ink-3);font-weight:600}
+.detail-desc{margin:0 0 12px;max-width:780px;color:var(--ink-2);font-size:15px}
+.detail-intro{font-size:13px;color:var(--ink-2);background:rgba(255,255,255,.55);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 12px;max-width:820px}
+.detail-head .badge-row .badge{font-size:12.5px;padding:6px 11px 6px 8px;border-radius:12px}
+
+/* control panel */
+.control-panel{padding:16px;margin-bottom:18px;display:flex;flex-direction:column;gap:14px}
+.control-grid{display:grid;grid-template-columns:minmax(260px, 1fr) minmax(300px, 1.4fr);gap:16px}
+.control-block{display:flex;flex-direction:column;gap:7px;min-width:0}
+.control-label{font-size:11.5px;letter-spacing:.12em;font-weight:800;color:var(--caramel-d)}
+.scale-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--line-2);border-radius:12px;overflow:hidden;background:#fff}
+.seg button{border:none;background:transparent;padding:8px 13px;font-weight:800;font-size:13.5px;font-family:var(--font-num);border-right:1px solid var(--line);color:var(--ink-2)}
+.seg button:last-child{border-right:none}
+.seg button:hover{background:var(--caramel-s)}
+.seg button.active{background:var(--ink);color:#fff5e6}
+.custom-scale{display:inline-flex;align-items:center;gap:5px;font-size:13px;color:var(--ink-2);font-weight:600}
+.custom-scale input{width:78px;border:1.5px solid var(--line-2);border-radius:10px;padding:7px 8px;text-align:right;font-weight:800;font-family:var(--font-num);background:#fff}
+.custom-scale input:focus{outline:none;border-color:var(--caramel)}
+.pan-row{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap}
+.pan-field{display:flex;flex-direction:column;gap:3px;font-size:11.5px;font-weight:700;color:var(--ink-3);flex:1 1 150px;min-width:0}
+.pan-field select,.pan-field input{
+  border:1.5px solid var(--line-2);border-radius:11px;padding:8px 26px 8px 10px;background:#fff;font-size:13.5px;font-weight:600;
+  -webkit-appearance:none;appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%236b5544' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 9px center;
+}
+.pan-field input{background-image:none;padding-right:10px}
+.pan-arrow{align-self:center;color:var(--ink-3);font-size:18px;padding-top:14px}
+.custom-pan-dims{display:flex;gap:6px;align-items:flex-end;flex-wrap:wrap;width:100%}
+.custom-pan-dims .pan-field{flex:0 1 120px}
+.scale-result{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:12px;border-top:1px dashed var(--line-2);font-size:13px;color:var(--ink-2)}
+.scale-result .sr-main{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.scale-result b{font-size:16px;color:var(--caramel-d);font-family:var(--font-num)}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:700;font-size:12px;white-space:nowrap}
+.scale-note{font-size:11.5px;color:var(--ink-3)}
+.warn-inline{font-size:12px;color:var(--no);background:var(--no-bg);border-radius:8px;padding:4px 8px}
+
+.detail-progress{display:flex;align-items:center;gap:10px;margin:0 4px 12px;font-size:12.5px;color:var(--ink-3);flex-wrap:wrap}
+.progress-bar{flex:1 1 140px;max-width:260px;height:7px;border-radius:99px;background:rgba(140,105,70,.16);overflow:hidden}
+.progress-bar i{display:block;height:100%;background:linear-gradient(90deg,#6c8a4c,#b26a33);border-radius:99px}
+
+/* component cards */
+.components{display:flex;flex-direction:column;gap:18px}
+.comp-card{
+  background:linear-gradient(180deg,#fffdf9,#fbf5ea);
+  border:1px solid var(--line);border-radius:20px;padding:18px 18px 16px;
+  box-shadow:var(--shadow-soft);position:relative;
+}
+.comp-card.is-hit{border-color:var(--caramel);box-shadow:0 0 0 2px rgba(178,106,51,.15), var(--shadow-soft)}
+.comp-head{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-bottom:6px}
+.type-chip{
+  font-size:11px;font-weight:800;letter-spacing:.04em;padding:3px 9px;border-radius:999px;white-space:nowrap;
+  background:var(--caramel-s);color:var(--caramel-d);border:1px solid rgba(178,106,51,.25);
+}
+.comp-card.type-sheet .type-chip{background:var(--gold-s);color:#755410;border-color:rgba(191,143,51,.35)}
+.comp-card.type-cream .type-chip{background:#eef1f7;color:#3c5170;border-color:#c3cfe0}
+.comp-card.type-syrup .type-chip{background:#f9e7c8;color:#7c5311;border-color:#e7c58a}
+.comp-card.type-confit .type-chip{background:var(--berry-s);color:#8b2f43;border-color:rgba(180,72,94,.3)}
+.comp-card.type-coating .type-chip{background:var(--cocoa-s);color:#57321f;border-color:rgba(90,56,42,.28)}
+.comp-card.type-assemble .type-chip{background:var(--pistachio-s);color:#3d5a28;border-color:rgba(108,138,76,.35)}
+.comp-title{font-family:var(--font-display);font-size:22px;margin:0;line-height:1.25;letter-spacing:-.02em}
+.comp-count{margin-left:auto;font-size:11.5px;color:var(--ink-3);font-weight:700;white-space:nowrap}
+.comp-badges{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 10px}
+.comp-badges .c-badge{font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:8px;background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.match-banner{border-radius:11px;padding:7px 11px;font-size:12.5px;font-weight:700;margin-bottom:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.match-banner.ok{background:var(--ok-bg);color:#245a33;border:1px solid var(--ok-line)}
+.match-banner.no{background:var(--no-bg);color:#8a3227;border:1px solid var(--no-line)}
+.match-banner.info{background:var(--info-bg);color:#5d4a3b;border:1px solid var(--line-2)}
+
+.ing-list{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:2px}
+.ing-row label{display:flex;align-items:center;gap:9px;padding:6px 8px;border-radius:10px;cursor:pointer;transition:background .12s ease}
+.ing-row label:hover{background:rgba(255,255,255,.85)}
+.ing-row input[type=checkbox], .step-row input[type=checkbox]{
+  -webkit-appearance:none;appearance:none;width:20px;height:20px;flex:none;border-radius:6px;border:1.8px solid var(--line-2);background:#fff;
+  margin:0;position:relative;cursor:pointer;
+}
+.ing-row input[type=checkbox]:checked, .step-row input[type=checkbox]:checked{background:var(--pistachio);border-color:var(--pistachio)}
+.ing-row input[type=checkbox]:checked::after, .step-row input[type=checkbox]:checked::after{
+  content:"";position:absolute;left:5px;top:2px;width:7px;height:11px;border:solid #fff;border-width:0 2.2px 2.2px 0;transform:rotate(42deg);
+}
+.ing-name{font-weight:600;font-size:14.5px;color:var(--ink)}
+.ing-name .brand-mark{color:var(--caramel);font-size:12px;margin-left:2px}
+.ing-note{font-size:11.5px;color:var(--ink-3);flex:1 1 auto;min-width:0}
+.ing-qty{margin-left:auto;font-family:var(--font-num);font-weight:800;font-size:15px;white-space:nowrap;display:flex;align-items:baseline;gap:6px}
+.ing-qty .orig{font-weight:500;font-size:11px;color:var(--ink-3);font-family:var(--font-body)}
+.ing-row.checked .ing-name, .ing-row.checked .ing-qty{color:var(--ink-3);text-decoration:line-through;text-decoration-thickness:1px}
+.ing-row.checked .ing-name{text-decoration-color:rgba(90,70,50,.5)}
+.ing-row.hit{background:var(--warn-bg);border-radius:10px;outline:1px solid var(--warn-line)}
+.ing-row.hit.ok-hit{background:var(--ok-bg);outline-color:var(--ok-line)}
+.ing-row.hit.no-hit{background:var(--no-bg);outline-color:var(--no-line)}
+.hit-flag{font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:6px;background:#fff;border:1px solid currentColor;white-space:nowrap}
+.hit-flag.ok{color:var(--ok)}
+.hit-flag.no{color:var(--no)}
+.hit-flag.info{color:var(--ink-2)}
+
+.step-list{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line);padding-top:10px}
+.step-row label{display:flex;gap:9px;padding:6px 8px;border-radius:10px;cursor:pointer;align-items:flex-start}
+.step-row label:hover{background:rgba(255,255,255,.85)}
+.step-row input[type=checkbox]{margin-top:2px}
+.step-num{
+  flex:none;width:22px;height:22px;border-radius:50%;background:var(--caramel-s);color:var(--caramel-d);
+  font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-num);
+}
+.step-text{font-size:14px;line-height:1.65;color:var(--ink)}
+.step-row.checked .step-text{color:var(--ink-3);text-decoration:line-through}
+.step-row.checked .step-num{background:var(--pistachio-s);color:var(--pistachio)}
+
+.tip-box{display:flex;gap:8px;align-items:flex-start;background:#fff8e8;border:1px solid #ecd7ac;border-radius:12px;padding:8px 11px;font-size:13px;color:#694a18;margin:8px 0 2px}
+.tip-pill{flex:none;font-size:10px;font-weight:900;letter-spacing:.08em;background:var(--gold);color:#fff;border-radius:6px;padding:2px 6px;margin-top:2px}
+.tip-box + .tip-box{margin-top:6px}
+
+.memo-box{margin-top:12px;padding-top:11px;border-top:1px dashed var(--line-2)}
+.memo-box label{display:flex;align-items:center;justify-content:space-between;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--ink-3);margin-bottom:5px}
+.memo-state{font-weight:600;font-size:11px;color:var(--pistachio);letter-spacing:0}
+.memo-box textarea{
+  width:100%;border:1.5px solid var(--line);border-radius:12px;background:#fffdf8;padding:9px 11px;font-size:14px;line-height:1.55;resize:vertical;min-height:54px;
+}
+.memo-box textarea::placeholder{color:#b5a18f}
+.memo-box textarea:focus{outline:none;border-color:var(--caramel);box-shadow:0 0 0 3px rgba(178,106,51,.12)}
+
+.detail-notes{margin-top:20px;padding:14px 16px;border-radius:16px;background:rgba(255,253,248,.7);border:1px solid var(--line);font-size:12.8px;color:var(--ink-2)}
+.detail-notes h4{margin:0 0 6px;font-size:12px;letter-spacing:.1em;color:var(--ink-3)}
+.detail-notes ul{margin:0;padding-left:16px;display:flex;flex-direction:column;gap:3px}
+
+/* ------------------------------------------------------------ modal */
+.modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:18px}
+.modal-backdrop{position:absolute;inset:0;background:rgba(35,22,12,.5);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.modal-sheet{
+  position:relative;width:min(880px,100%);max-height:92vh;background:var(--card);border-radius:24px;display:flex;flex-direction:column;
+  box-shadow:0 40px 80px -30px rgba(20,10,0,.7);border:1px solid var(--line);overflow:hidden;
+}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 20px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fffdf8,#fbf4e8)}
+.modal-head h2{font-family:var(--font-display);font-size:22px;margin:0}
+.modal-body{padding:18px 20px;overflow-y:auto;-webkit-overflow-scrolling:touch;display:flex;flex-direction:column;gap:14px}
+.modal-foot{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding:12px 20px;border-top:1px solid var(--line);background:#fbf4e8}
+.modal-foot .btn-danger{margin-right:auto}
+.modal-error{background:var(--no-bg);color:#8a3227;border:1px solid var(--no-line);border-radius:10px;padding:7px 11px;font-size:13px;font-weight:600}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+.form-grid .full{grid-column:1/-1}
+.field{display:flex;flex-direction:column;gap:4px;font-size:11.5px;font-weight:800;color:var(--ink-3);letter-spacing:.03em}
+.field input,.field select,.field textarea{
+  border:1.5px solid var(--line-2);border-radius:11px;padding:9px 11px;font-size:14px;font-weight:500;color:var(--ink);background:#fff;letter-spacing:0;
+  -webkit-appearance:none;appearance:none;
+}
+.field select{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%236b5544' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 10px center;padding-right:28px;
+}
+.field textarea{resize:vertical;min-height:56px;line-height:1.55}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--caramel);box-shadow:0 0 0 3px rgba(178,106,51,.13)}
+.modal-section-title{display:flex;align-items:center;gap:8px;font-family:var(--font-display);font-size:18px;margin:6px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+.hl-row{display:flex;gap:6px;align-items:center;margin-bottom:6px}
+.hl-row select{width:104px;flex:none;border:1.5px solid var(--line-2);border-radius:10px;padding:8px 6px;font-size:12.5px;background:#fff}
+.hl-row input{flex:1 1 auto;min-width:0;border:1.5px solid var(--line-2);border-radius:10px;padding:8px 10px;font-size:13.5px;background:#fff}
+.hl-row .hl-label{flex:0 1 130px;min-width:80px}
+.hl-row .rm{border:none;background:var(--info-bg);width:30px;height:30px;border-radius:50%;flex:none;font-size:16px;color:var(--ink-2)}
+.comp-edit{border:1px solid var(--line);border-radius:16px;padding:12px;background:#fffdf8;display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.comp-edit-head{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.comp-edit-head .c-name{flex:1 1 150px;min-width:0;border:1.5px solid var(--line-2);border-radius:10px;padding:8px 10px;font-weight:700;font-size:14.5px;background:#fff}
+.comp-edit-head select{border:1.5px solid var(--line-2);border-radius:10px;padding:8px 24px 8px 8px;font-size:12.5px;background:#fff;-webkit-appearance:none;appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%236b5544' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 8px center}
+.comp-edit .rm-comp{border:1px solid var(--no-line);color:var(--no);background:#fff8f7;border-radius:9px;padding:6px 9px;font-size:12px;font-weight:700}
+.comp-edit .c-badge{border:1.5px solid var(--line-2);border-radius:10px;padding:7px 10px;font-size:13px;background:#fff}
+.ing-edit-row{display:grid;grid-template-columns:1.35fr .62fr .7fr 1.25fr 30px;gap:5px;align-items:center}
+.ing-edit-row input,.ing-edit-row select{border:1.5px solid var(--line-2);border-radius:9px;padding:7px 8px;font-size:13px;background:#fff;min-width:0;width:100%}
+.ing-edit-row .i-qty{text-align:right;font-weight:700}
+.ing-edit-row .rm-ing{border:none;background:var(--info-bg);width:28px;height:28px;border-radius:50%;color:var(--ink-2);font-size:15px}
+.mini-btn{border:1px dashed var(--line-2);background:transparent;border-radius:9px;padding:6px 10px;font-size:12.5px;font-weight:700;color:var(--caramel-d)}
+.mini-btn:hover{border-color:var(--caramel);background:#fff8ee}
+.comp-edit .c-steps,.comp-edit .c-tips{width:100%;border:1.5px solid var(--line-2);border-radius:10px;padding:8px 10px;font-size:13.5px;background:#fff;min-height:64px;line-height:1.6;resize:vertical}
+.ing-edit-head{display:grid;grid-template-columns:1.35fr .62fr .7fr 1.25fr 30px;gap:5px;font-size:10.5px;color:var(--ink-3);font-weight:700;letter-spacing:.03em;padding:0 2px}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:200;
+  background:var(--ink);color:#fbf2e3;padding:10px 18px;border-radius:999px;font-size:13.5px;font-weight:700;
+  box-shadow:0 16px 30px -14px rgba(0,0,0,.55);max-width:calc(100vw - 32px);text-align:center;
+}
+
+/* ------------------------------------------------------------ responsive */
+@media (max-width: 860px){
+  .control-grid{grid-template-columns:1fr}
+  .modal{padding:0;align-items:flex-end}
+  .modal-sheet{width:100%;max-height:100dvh;height:100dvh;border-radius:0;border:none}
+  .modal-head{padding:14px 16px;position:sticky;top:0;z-index:2}
+  .modal-body{padding:14px 14px 20px}
+  .modal-foot{padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+}
+@media (max-width: 640px){
+  body{font-size:15px}
+  .page{padding:16px 14px 48px}
+  .masthead{padding-bottom:14px}
+  .masthead-top{margin-bottom:12px}
+  .masthead-actions{width:100%;justify-content:flex-start;gap:6px}
+  .masthead-actions .btn{padding:7px 11px;font-size:12.5px}
+  .masthead-title{font-size:34px}
+  .toolbar.card-surface{padding:12px 12px 11px}
+  .search-row{gap:8px}
+  .search-field{flex:1 1 100%}
+  .amount-field{flex:1 1 100%}
+  .amount-field label{padding-left:14px}
+  #amountInput{flex:1;width:auto;text-align:left}
+  #unitSelect{padding-right:26px;min-width:66px;text-align:center}
+  .recipe-grid{grid-template-columns:1fr;gap:16px}
+  .recipe-card{padding:20px 17px 14px}
+  .card-title{font-size:24px}
+  .detail-head{padding:2px 2px 14px}
+  .detail-title{font-size:32px}
+  .control-panel{padding:14px 12px;border-radius:18px}
+  .pan-arrow{display:none}
+  .pan-field{flex:1 1 100%}
+  .comp-card{padding:16px 13px 14px;border-radius:16px}
+  .comp-title{font-size:20px}
+  .ing-row label{padding:7px 5px;gap:8px}
+  .ing-name{font-size:14px}
+  .ing-qty{font-size:14.5px}
+  .form-grid{grid-template-columns:1fr}
+  .ing-edit-row, .ing-edit-head{grid-template-columns:1.2fr .55fr .65fr .9fr 28px;gap:4px}
+  .hl-row{display:grid;grid-template-columns:96px minmax(0,1fr) 30px;gap:5px;align-items:center}
+  .hl-row select{width:auto}
+  .hl-row .hl-label{min-width:0}
+  .hl-row .hl-value{grid-column:1 / 3}
+  .hl-row .rm{grid-column:3;grid-row:1;justify-self:end}
+  .detail-actions .btn{padding:7px 10px;font-size:12.5px}
+}
+@media (max-width: 380px){
+  .masthead-title{font-size:30px}
+  .tab{padding:7px 12px;font-size:14.5px}
+}
+
+/* ------------------------------------------------------------ print */
+@media print{
+  body{background:#fff}
+  body::before{display:none}
+  .masthead, .toolbar, .tabs, .footer, .detail-top, .control-panel, .detail-progress, .memo-box, .toast, .modal, .card-actions, .icon-btn{display:none !important}
+  .page{padding:0;max-width:none}
+  .comp-card{break-inside:avoid;box-shadow:none;border:1px solid #ccc;background:#fff}
+  .recipe-card{box-shadow:none;break-inside:avoid}
+  .ing-row input[type=checkbox], .step-row input[type=checkbox]{display:none}
+}
+
+@media (prefers-reduced-motion: reduce){
+  *{transition:none !important;scroll-behavior:auto !important}
+}
+
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <div class="masthead-top">
+      <span class="kicker">MY BAKING &amp; RECIPE DASHBOARD · DEC 2026</span>
+      <div class="masthead-actions">
+        <button type="button" class="btn btn-ghost" id="btnImport" title="JSON 백업 파일에서 레시피·메모 불러오기">JSON 불러오기</button>
+        <button type="button" class="btn btn-ghost" id="btnExportJson" title="모든 레시피·메모·체크·잔량을 JSON 파일로 저장">JSON 내보내기</button>
+        <button type="button" class="btn btn-ghost" id="btnExportCsv" title="레시피 전체를 CSV(엑셀)로 저장">CSV 내보내기</button>
+        <button type="button" class="btn btn-primary" id="btnAddRecipe">＋ 새 레시피</button>
+      </div>
+    </div>
+    <h1 class="masthead-title">나의 <em>레시피</em> 대시보드</h1>
+    <p class="masthead-sub">책에서 꺼낸 세 가지 레시피 · 냉장고 잔량으로 찾고, 틀(팬)에 맞춰 배율을 바꾸고, 식감을 메모하세요. 서버도 계정도 없이 이 파일 하나로 평생 보관됩니다.</p>
+    <input type="file" id="importFile" accept=".json,application/json" hidden>
+  </header>
+
+  <main>
+    <!-- ============================================================ LIST VIEW -->
+    <section id="listView" aria-label="레시피 목록">
+      <div class="toolbar card-surface">
+        <div class="search-row">
+          <div class="search-field">
+            <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+            <input id="searchInput" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="재료로 찾기 — 생크림, 코코아 파우더, 달걀…" aria-label="재료 검색" aria-describedby="suggestBox">
+            <button type="button" id="searchClear" class="clear-x" hidden aria-label="검색 지우기">×</button>
+          </div>
+          <div class="amount-field" title="보유량을 입력하면 그 양 이하로 만들 수 있는 레시피·구성품만 표시합니다">
+            <label for="amountInput">보유량</label>
+            <input id="amountInput" type="number" inputmode="decimal" min="0" step="any" placeholder="예: 200" aria-label="보유량">
+            <select id="unitSelect" aria-label="보유량 단위">
+              <option value="g">g</option>
+              <option value="개">개</option>
+            </select>
+          </div>
+        </div>
+        <div id="suggestBox" class="suggest" role="listbox" hidden></div>
+        <div class="quick-tags" id="quickTags" aria-label="빠른 소진 태그"></div>
+        <div id="activeFilter" class="active-filter" hidden></div>
+      </div>
+
+      <nav class="tabs" id="categoryTabs" aria-label="카테고리"></nav>
+
+      <div id="listSummary" class="list-summary"></div>
+      <div id="recipeList" class="recipe-grid"></div>
+
+      <footer class="footer">
+        <p>모든 데이터는 이 브라우저의 <b>localStorage</b>에만 저장됩니다 — 계정도, 서버도, 구독도 없이 평생 무료로 보관하세요. 소중한 기록은 <b>JSON 내보내기</b>로 백업해 두면 다른 기기·브라우저에서도 <b>JSON 불러오기</b>로 그대로 복원됩니다.</p>
+        <div class="footer-actions">
+          <button type="button" class="btn btn-ghost btn-sm" id="btnRestoreDefaults">기본 3종 복원 (빠진 것만)</button>
+          <span id="dataStats" class="data-stats"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ============================================================ DETAIL VIEW -->
+    <section id="detailView" aria-label="레시피 상세" hidden></section>
+  </main>
+</div>
+
+<!-- ============================================================ ADD / EDIT MODAL -->
+<div id="recipeModal" class="modal" hidden>
+  <div class="modal-backdrop" data-action="modal-close"></div>
+  <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h2 id="modalTitle">새 레시피 추가</h2>
+      <button type="button" class="btn btn-sm" data-action="modal-close" aria-label="닫기">닫기 ✕</button>
+    </div>
+    <div class="modal-body" id="modalBody">
+      <div id="modalError" class="modal-error" hidden></div>
+      <div id="modalFields"></div>
+    </div>
+    <div class="modal-foot">
+      <button type="button" class="btn btn-danger" id="modalDelete" hidden>이 레시피 삭제</button>
+      <button type="button" class="btn" id="modalCancel" data-action="modal-close">취소</button>
+      <button type="button" class="btn btn-primary" id="modalSave">저장하기</button>
+    </div>
+  </div>
+</div>
+
+<datalist id="ingredientOptions"></datalist>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script>
+/* 나의 레시피 대시보드 — 기본 데이터 (recipes.json 과 동일) */
+var DEFAULT_DATA = {"format":"baking-recipe-dashboard","version":1,"title":"나의 레시피 대시보드","description":"베이킹 레시피 책 사진 3장(December 2026)을 전사한 데이터 원본. 같은 내용이 HTML 대시보드에 내장되며, JSON 불러오기로 언제든 복원할 수 있습니다.","sourcePhotos":["IMG_8352.jpg — 피스타치오 맘모스 롤 (page 1/3, DECEMBER 2026)","IMG_8353.jpg — 딸기 로즈마리 케이크 (page 74, DECEMBER 2026)","IMG_8351.jpg — 페루 레이어 케이크 (page 147, DECEMBER 2026)"],"updatedAt":"2026-12-29","settings":{"eggPieceGrams":50},"libraryGroups":[{"id":"dairy","name":"유제품·액체"},{"id":"flour","name":"밀가루·가루"},{"id":"leaven","name":"팽창제·응고제"},{"id":"choco","name":"초콜릿"},{"id":"fat","name":"지방·당·달걀·향료"},{"id":"extra","name":"과일·허브·기타"}],"ingredientLibrary":[{"name":"생크림","group":"유제품·액체","aliases":["휘핑크림","생 크림","fresh cream","whipping cream"]},{"name":"사워크림","group":"유제품·액체","aliases":["사워 크림","sour cream"]},{"name":"크림치즈","group":"유제품·액체","aliases":["크림 치즈","cream cheese"]},{"name":"마스카포네","group":"유제품·액체","aliases":["마스카포네 치즈","mascarpone"]},{"name":"우유","group":"유제품·액체","aliases":["생우유","milk"]},{"name":"두유","group":"유제품·액체","aliases":["soy milk","두유(무가당)"]},{"name":"버터밀크","group":"유제품·액체","aliases":["buttermilk"]},{"name":"연유","group":"유제품·액체","aliases":["가당연유","condensed milk"]},{"name":"물","group":"유제품·액체","aliases":["생수","정수","상온수"]},{"name":"요거트","group":"유제품·액체","aliases":["플레인 요거트","그릭요거트","요구르트"]},{"name":"코코넛밀크","group":"유제품·액체","aliases":["coconut milk"]},{"name":"강력분","group":"밀가루·가루","aliases":["강력 밀가루","bread flour","고글루텐분"]},{"name":"중력분","group":"밀가루·가루","aliases":["중력 밀가루","all purpose flour","박력분 중력분"]},{"name":"박력분","group":"밀가루·가루","aliases":["박력 밀가루","cake flour","박력분(체 친)"]},{"name":"T45","group":"밀가루·가루","aliases":["T45 밀가루","프렌치 T45","type 45"]},{"name":"T55","group":"밀가루·가루","aliases":["T55 밀가루","프렌치 T55","type 55"]},{"name":"T65","group":"밀가루·가루","aliases":["T65 밀가루","프렌치 T65","type 65"]},{"name":"T115","group":"밀가루·가루","aliases":["T115 밀가루","통밀가루","통밀분","type 115"]},{"name":"아몬드 파우더","group":"밀가루·가루","aliases":["아몬드 가루","아몬드분","almond flour"]},{"name":"헤이즐넛 파우더","group":"밀가루·가루","aliases":["헤이즐넛 가루","hazelnut flour"]},{"name":"코코아 파우더","group":"밀가루·가루","aliases":["코코아가루","카카오 파우더","cocoa powder"]},{"name":"찹쌀가루","group":"밀가루·가루","aliases":["찹쌀 분말"]},{"name":"쌀가루","group":"밀가루·가루","aliases":["멥쌀가루","쌀 분말"]},{"name":"오트밀","group":"밀가루·가루","aliases":["귀리","귀리가루"]},{"name":"옥수수 전분","group":"밀가루·가루","aliases":["옥수수전분","콘스타치","corn starch"]},{"name":"감자 전분","group":"밀가루·가루","aliases":["감자전분","potato starch"]},{"name":"타피오카 전분","group":"밀가루·가루","aliases":["타피오카 스타치","카사바 전분"]},{"name":"탈지분유","group":"밀가루·가루","aliases":["스킴 밀크 파우더","분유"]},{"name":"홋카이도 브레드 믹스","group":"밀가루·가루","aliases":["브레드 믹스","베이커리 믹스","홋카이도 브레드믹스"]},{"name":"호밀가루","group":"밀가루·가루","aliases":["라이밀가루","통호밀가루"]},{"name":"베이킹파우더","group":"팽창제·응고제","aliases":["베이킹 파우더","baking powder"]},{"name":"베이킹소다","group":"팽창제·응고제","aliases":["베이킹 소다","baking soda","중조"]},{"name":"드라이이스트","group":"팽창제·응고제","aliases":["이스트","드라이 이스트","인스턴트 이스트","dry yeast"]},{"name":"젤라틴 매스","group":"팽창제·응고제","aliases":["젤라틴매스","gelatin mass"]},{"name":"가루/판 젤라틴","group":"팽창제·응고제","aliases":["가루젤라틴","판젤라틴","가루 젤라틴","판 젤라틴","젤라틴","gelatin"]},{"name":"NH 펙틴","group":"팽창제·응고제","aliases":["NH펙틴","펙틴","pectin"]},{"name":"생이스트","group":"팽창제·응고제","aliases":["생 이스트","프레시 이스트"]},{"name":"사워도우 스타터","group":"팽창제·응고제","aliases":["스타터","천연발효종"]},{"name":"다크 초콜릿 100%","group":"초콜릿","aliases":["다크 100%","커버춰 100%","카카오 100%"]},{"name":"다크 초콜릿 70%","group":"초콜릿","aliases":["다크 70%","커버춰 70%"]},{"name":"다크 초콜릿 64%","group":"초콜릿","aliases":["다크 64%","커버춰 64%","다크 초콜릿","다크 커버춰"]},{"name":"다크 초콜릿 55%","group":"초콜릿","aliases":["다크 55%","커버춰 55%"]},{"name":"밀크 초콜릿","group":"초콜릿","aliases":["밀크 커버춰","milk chocolate"]},{"name":"화이트 초콜릿","group":"초콜릿","aliases":["화이트 커버춰","화이트초콜릿","white chocolate"]},{"name":"블론드 초콜릿","group":"초콜릿","aliases":["블론드 커버춰","카라멜 초콜릿","blonde chocolate"]},{"name":"코팅용/크리스토필 화이트","group":"초콜릿","aliases":["크리스토필 화이트","크리스토필","코팅 초콜릿","코팅용 초콜릿"]},{"name":"무염버터","group":"지방·당·달걀·향료","aliases":["버터","무염 버터","unsalted butter"]},{"name":"발효버터","group":"지방·당·달걀·향료","aliases":["발효 버터","cultured butter"]},{"name":"설탕","group":"지방·당·달걀·향료","aliases":["백설탕","그래뉴당","sugar","설탕a","설탕b"]},{"name":"황설탕","group":"지방·당·달걀·향료","aliases":["브라운 슈가","흑설탕","brown sugar"]},{"name":"슈가파우더","group":"지방·당·달걀·향료","aliases":["분당","가루설탕","powdered sugar","icing sugar"]},{"name":"트리몰린","group":"지방·당·달걀·향료","aliases":["트리몰린당","전화당","trimoline","invert sugar"]},{"name":"꿀","group":"지방·당·달걀·향료","aliases":["벌꿀","honey"]},{"name":"달걀(전란)","group":"지방·당·달걀·향료","aliases":["달걀","계란","전란","egg"],"pieceGrams":50,"pieceNote":"달걀 1개 ≈ 50g(껍질 제외) 기준"},{"name":"달걀 노른자","group":"지방·당·달걀·향료","aliases":["노른자","난황","egg yolk"]},{"name":"달걀 흰자","group":"지방·당·달걀·향료","aliases":["흰자","난백","egg white"]},{"name":"레몬즙","group":"지방·당·달걀·향료","aliases":["레몬 주스","lemon juice"]},{"name":"유자즙","group":"지방·당·달걀·향료","aliases":["유자 주스","yuzu juice"]},{"name":"오렌지 리큐르(쿠앵트로)","group":"지방·당·달걀·향료","aliases":["쿠앵트로","오렌지 리큐르","cointreau"]},{"name":"오렌지 리큐르(그랑 마르니에)","group":"지방·당·달걀·향료","aliases":["그랑 마르니에","오렌지 리큐르","grand marnier"]},{"name":"피스타치오 페이스트/크림","group":"지방·당·달걀·향료","aliases":["피스타치오 페이스트","피스타치오 크림","피스타치오 프랄린"]},{"name":"헤이즐넛 페이스트","group":"지방·당·달걀·향료","aliases":["헤이즐넛 프랄린","헤이즐넛 크림"]},{"name":"컴파운드 바닐라","group":"지방·당·달걀·향료","aliases":["바닐라 컴파운드","컴파운드바닐라"]},{"name":"소금","group":"지방·당·달걀·향료","aliases":["솔트","salt","꽃소금"]},{"name":"바닐라 익스트랙트","group":"지방·당·달걀·향료","aliases":["바닐라 액","바닐라 엑기스","vanilla extract"]},{"name":"바닐라 오일","group":"지방·당·달걀·향료","aliases":["vanilla oil"]},{"name":"바닐라 빈","group":"지방·당·달걀·향료","aliases":["바닐라 빈스","바닐라 포드"]},{"name":"럼","group":"지방·당·달걀·향료","aliases":["럼주","다크 럼","rum"]},{"name":"브랜디","group":"지방·당·달걀·향료","aliases":["코냑","brandy"]},{"name":"커피","group":"지방·당·달걀·향료","aliases":["에스프레소","커피 가루","instant coffee"]},{"name":"올리브 오일","group":"지방·당·달걀·향료","aliases":["올리브유","olive oil"]},{"name":"식용유","group":"지방·당·달걀·향료","aliases":["카놀라유","해바라기유","포도씨유"]},{"name":"코코넛 오일","group":"지방·당·달걀·향료","aliases":["coconut oil"]},{"name":"물엿","group":"지방·당·달걀·향료","aliases":["올리고당","쌀물엿"]},{"name":"메이플시럽","group":"지방·당·달걀·향료","aliases":["maple syrup"]},{"name":"딸기","group":"과일·허브·기타","aliases":["생딸기","냉동딸기","strawberry"]},{"name":"블루베리","group":"과일·허브·기타","aliases":["blueberry"]},{"name":"바나나","group":"과일·허브·기타","aliases":["banana"]},{"name":"망고","group":"과일·허브·기타","aliases":["mango"]},{"name":"레몬","group":"과일·허브·기타","aliases":["레몬 제스트","레몬 껍질"]},{"name":"로즈마리","group":"과일·허브·기타","aliases":["로즈마리 잎","rosemary"]},{"name":"말차 가루","group":"과일·허브·기타","aliases":["녹차 가루","말차","matcha"]},{"name":"흑임자 가루","group":"과일·허브·기타","aliases":["흑임자","검은깨 가루"]},{"name":"아몬드 슬라이스","group":"과일·허브·기타","aliases":["슬라이스 아몬드"]},{"name":"아몬드 다이스","group":"과일·허브·기타","aliases":["아몬드"]},{"name":"호두","group":"과일·허브·기타","aliases":["월넛","walnut"]},{"name":"피칸","group":"과일·허브·기타","aliases":["pecan"]},{"name":"건포도","group":"과일·허브·기타","aliases":["레이즌","raisin"]},{"name":"코코아 닙스","group":"과일·허브·기타","aliases":["카카오 닙스"]},{"name":"시나몬 가루","group":"과일·허브·기타","aliases":["계핏가루","시나몬"]},{"name":"단팥","group":"과일·허브·기타","aliases":["팥앙금","앙금","통단팥"]},{"name":"밤 다이스","group":"과일·허브·기타","aliases":["마롱 글라세","밤 조림","밤"]},{"name":"초코 케이크 크럼","group":"과일·허브·기타","aliases":["카스텔라 가루","스펀지 가루","초코 스펀지 크럼"]},{"name":"소보로","group":"과일·허브·기타","aliases":["소보로 가루","스트로이젤"]},{"name":"마시멜로","group":"과일·허브·기타","aliases":["marshmallow"]},{"name":"그래놀라","group":"과일·허브·기타","aliases":["granola"]},{"name":"오레오","group":"과일·허브·기타","aliases":["오레오 쿠키","초코 쿠키 가루"]}],"recipes":[{"id":"pistachio-mammoth-roll","title":"피스타치오 맘모스 롤","category":"빵·롤","chef":"","source":"seminar+ · DECEMBER 2026 · 1/3","yield":"반죽 850g × 2개 분량 (40×60cm 철판 1판)","description":"40×60cm 철판 가득 펴 구운 홋카이도 브레드에 피스타치오 크림, 버터크림, 밤 다이스를 채워 돌돌 말아내는 맘모스 롤. 스트로이젤을 올려 30℃·습도 80%에서 2차 발효한 뒤 윗불 210℃·밑불 180℃로 굽는다.","basePan":{"id":"rect-40x60","shape":"rect","w":40,"h":60},"highlights":[{"kind":"proof","label":"2차 발효","value":"30℃ · 습도 80% · 20분"},{"kind":"oven","label":"오븐","value":"윗불 210℃ / 밑불 180℃ · 15분"},{"kind":"temp","label":"반죽 온도","value":"28℃"},{"kind":"time","label":"휴지 · 중간발효","value":"실온 10분 + 실온 10분 · 850g씩 2분할"}],"notes":["완성하기: '홋카이도 브레드'에 피스타치오 크림 400g을 펴 바르고 '버터크림' 800g을 펴 바른 다음 밤 다이스 400g을 넣고 돌돌 말아 마무리한다.","♠ 표시는 (주)퓨라토스코리아에서 취급하는 제품이다.","컴파운드 바닐라: 무스 및 아이스크림, 커스터드 크림에 사용할 수 있는 컴파운드 바닐라 크림 제품이다."],"components":[{"id":"pm-stroitzel","name":"스트로이젤","type":"코팅/토핑","badges":["냉장실 보관","소보로 상태"],"ingredients":[{"id":"pm-stroitzel-i1","name":"버터","key":"버터","qty":150,"unit":"g","tags":["무염버터"],"note":"실온에서 부드럽게 풀어둔"},{"id":"pm-stroitzel-i2","name":"설탕","key":"설탕","qty":180,"unit":"g"},{"id":"pm-stroitzel-i3","name":"헤이즐넛 페이스트","key":"헤이즐넛 페이스트","qty":24,"unit":"g"},{"id":"pm-stroitzel-i4","name":"달걀","key":"달걀(전란)","qty":60,"unit":"g","tags":["달걀"]},{"id":"pm-stroitzel-i5","name":"박력분","key":"박력분","qty":390,"unit":"g"},{"id":"pm-stroitzel-i6","name":"베이킹파우더","key":"베이킹파우더","qty":4,"unit":"g"}],"steps":["볼에 실온에서 부드럽게 풀어둔 버터, 설탕을 넣고 고르게 섞는다","①에 헤이즐넛 페이스트를 넣고 섞은 후 달걀을 나눠 넣으며 섞는다","②에 체 친 박력분, 베이킹파우더를 넣고 가볍게 섞는다","③이 작은 덩어리의 소보로 상태가 되도록 만든 후 냉장실에서 보관한다"],"tips":[]},{"id":"pm-hokkaido","name":"홋카이도 브레드","type":"시트/반죽","badges":["28℃ 반죽 · 실온 휴지 10분","실온 중간발효 10분 · 850g씩 2분할","2차 발효 30℃ · 습도 80% · 20분","윗불 210℃ / 밑불 180℃ · 15분"],"ingredients":[{"id":"pm-hokkaido-i1","name":"강력분","key":"강력분","qty":850,"unit":"g"},{"id":"pm-hokkaido-i2","name":"홋카이도 브레드 믹스","key":"홋카이도 브레드 믹스","qty":150,"unit":"g","brand":true},{"id":"pm-hokkaido-i3","name":"설탕","key":"설탕","qty":120,"unit":"g"},{"id":"pm-hokkaido-i4","name":"마우리판 드라이 이스트(고배합용)","key":"드라이이스트","qty":15,"unit":"g","brand":true},{"id":"pm-hokkaido-i5","name":"달걀","key":"달걀(전란)","qty":80,"unit":"g","tags":["달걀"]},{"id":"pm-hokkaido-i6","name":"물","key":"물","qty":480,"unit":"g"},{"id":"pm-hokkaido-i7","name":"버터","key":"버터","qty":120,"unit":"g","tags":["무염버터"]},{"id":"pm-hokkaido-i8","name":"단팥","key":"단팥","qty":null,"unit":""},{"id":"pm-hokkaido-i9","name":"스트로이젤","key":"스트로이젤","qty":null,"unit":"","note":"*스트로이젤 적당량 (스트로이젤 구성품 사용)"}],"steps":["믹싱볼에 버터, 단팥, 스트로이젤을 제외한 모든 재료를 넣고 저속으로 3분, 중속으로 4분 정도 믹싱한다","①에 버터를 넣고 저속으로 2분, 중속으로 4분 정도 믹싱한다","②의 반죽 온도를 28℃로 맞추고 실온에서 10분 정도 휴지한다","③을 850g씩 분할한 후 실온에서 10분 정도 중간 발효한다","④ 가운데에 단팥을 넣고 밀어 편 후 가로 40cm×세로 60cm 철판에 팬닝한다","⑤ 윗면에 스트로이젤을 고르게 올리고 30℃, 습도 80%에서 20분 정도 2차 발효한다","⑥을 윗불 210℃, 밑불 180℃에서 15분 정도 구운 후 충분히 식힌다"],"tips":["홋카이도 브레드 믹스는 홋카이도산 밀크 파우더를 사용하여 탕종법 없이도 부드러운 식감을 완성할 수 있는 지성비엔씨의 베이커리 믹스 제품이다"]},{"id":"pm-buttercream","name":"버터크림","type":"크림/가나슈","badges":["실온 버터 휘핑","연유는 조금씩"],"ingredients":[{"id":"pm-buttercream-i1","name":"버터","key":"버터","qty":600,"unit":"g","tags":["무염버터"],"note":"실온에서 부드럽게 풀어둔"},{"id":"pm-buttercream-i2","name":"연유","key":"연유","qty":200,"unit":"g"},{"id":"pm-buttercream-i3","name":"컴파운드 바닐라","key":"컴파운드 바닐라","qty":12,"unit":"g","brand":true}],"steps":["볼에 실온에서 부드럽게 풀어둔 버터를 넣고 충분히 휘핑한다","①에 연유를 조금씩 넣으며 매끄럽게 섞는다","②에 컴파운드 바닐라를 넣고 고르게 섞는다"],"tips":[]},{"id":"pm-assemble","name":"완성하기","type":"완성하기","badges":["피스타치오 크림 400g → 버터크림 800g → 밤 다이스 400g → 돌돌 말기"],"ingredients":[{"id":"pm-assemble-i1","name":"이깜 피스타치오 크림 프리미엄","key":"피스타치오 페이스트/크림","qty":400,"unit":"g","brand":true},{"id":"pm-assemble-i2","name":"밤 다이스","key":"밤 다이스","qty":null,"unit":""}],"steps":["'홋카이도 브레드'에 피스타치오 크림을 400g 펴 바른 후 '버터크림' 800g 펴 바른 다음 밤 다이스 400g을 넣고 돌돌 말아 마무리한다"],"tips":[]}]},{"id":"strawberry-rosemary-cake","title":"딸기 로즈마리 케이크","category":"케이크","chef":"김태선 / 이로","source":"DECEMBER 2026 · p.74 · B Special Strawberry with Christmas","yield":"1호(지름 15cm 원형) 1개 분량","description":"겨울 딸기와 로즈마리를 겹겹이 쌓은 1호 케이크. 제누아즈에 쿠앵트로 로즈마리 시럽을 바르고 콩피튀르, 몽떼 크림, 유자 올리브 오일 커드, 샹티이 크림을 차례로 올린다.","basePan":{"id":"round-15","shape":"round","d":15},"highlights":[{"kind":"oven","label":"오븐","value":"170℃ 컨벡션오븐 · 24분 (지름 15cm 1호 원형 틀)"},{"kind":"temp","label":"유자 커드","value":"약불에서 저으며 80℃"},{"kind":"time","label":"시럽 · 콩피튀르","value":"시럽 끓인 뒤 불 끄고 리큐르 / 콩피튀르 1~2분"},{"kind":"proof","label":"크림","value":"몽떼 크림은 체에 걸러 밀폐 보관"}],"notes":["TIP 젤라틴 매스 비율 = 물 5 : 가루 젤라틴 1","완성 순서: 시럽 → 콩피튀르 → 몽떼 크림 → 슬라이스 딸기 → 유자 올리브 오일 커드 → 제누아즈를 한 번 더 반복한 뒤 샹티이 크림으로 아이싱."],"components":[{"id":"sr-genoise","name":"제누아즈","type":"시트/반죽","badges":["170℃ 컨벡션오븐 · 24분","지름 15cm 1호 원형 틀"],"ingredients":[{"id":"sr-genoise-i1","name":"달걀","key":"달걀(전란)","qty":150,"unit":"g","tags":["달걀"]},{"id":"sr-genoise-i2","name":"설탕","key":"설탕","qty":88,"unit":"g"},{"id":"sr-genoise-i3","name":"버터","key":"버터","qty":20,"unit":"g","tags":["무염버터"]},{"id":"sr-genoise-i4","name":"우유","key":"우유","qty":10,"unit":"g"},{"id":"sr-genoise-i5","name":"박력분","key":"박력분","qty":88,"unit":"g"}],"steps":["믹싱볼에 달걀을 넣고 고속으로 섞어 푼 후 설탕을 3번에 나눠 넣으며 고속으로 믹싱한다","냄비에 버터, 우유를 넣고 데워 녹인다","①의 달걀 거품이 부풀어 되직하고 휘퍼 자국이 남을 정도가 되면 중속으로 섞어 기포를 안정화 한다","③에 체 친 박력분을 넣고 스파출라로 섞는다","②에 ④를 한 국자 정도 덜어 넣고 섞은 후 다시 믹싱볼에 옮겨 담고 고르게 섞는다","⑤를 지름 15cm 1호 원형 케이크 틀에 채워 넣고 170℃ 컨벡션오븐에서 24분 정도 굽는다"],"tips":[]},{"id":"sr-syrup","name":"쿠앵트로 로즈마리 시럽","type":"시럽","badges":["끓인 후 불을 끄고 오렌지 리큐르 투입"],"ingredients":[{"id":"sr-syrup-i1","name":"물","key":"물","qty":50,"unit":"g"},{"id":"sr-syrup-i2","name":"로즈마리","key":"로즈마리","qty":0.3333,"unit":"줄기","qtyText":"1/3"},{"id":"sr-syrup-i3","name":"설탕","key":"설탕","qty":27,"unit":"g"},{"id":"sr-syrup-i4","name":"오렌지 리큐르(쿠앵트로)","key":"오렌지 리큐르(쿠앵트로)","qty":4,"unit":"g"}],"steps":["냄비에 오렌지 리큐르를 제외한 모든 재료를 넣고 끓인다","①의 불을 끈 후 오렌지 리큐르를 넣는다"],"tips":[]},{"id":"sr-confiture","name":"딸기 로즈마리 콩피튀르","type":"콩피튀르/커드","badges":["1~2분 정도 끓인다"],"ingredients":[{"id":"sr-confiture-i1","name":"로즈마리","key":"로즈마리","qty":0.5,"unit":"줄기","qtyText":"1/2"},{"id":"sr-confiture-i2","name":"딸기","key":"딸기","qty":100,"unit":"g"},{"id":"sr-confiture-i3","name":"설탕a","key":"설탕","qty":10,"unit":"g","note":"설탕a — 딸기와 함께 으깨며 졸이기"},{"id":"sr-confiture-i4","name":"설탕b","key":"설탕","qty":5,"unit":"g","note":"설탕b — NH 펙틴과 미리 섞어두기"},{"id":"sr-confiture-i5","name":"NH 펙틴","key":"NH 펙틴","qty":1,"unit":"g"},{"id":"sr-confiture-i6","name":"레몬즙","key":"레몬즙","qty":3,"unit":"g"}],"steps":["로즈마리를 다진다","냄비에 딸기, 설탕a를 넣고 으깨며 졸인다","②에 미리 섞어둔 설탕b, NH 펙틴을 저으며 넣은 후 ①을 넣고 1~2분 정도 끓인다","③의 불을 끈 후 레몬즙을 넣고 식힌다"],"tips":[]},{"id":"sr-monthe","name":"로즈마리 몽떼 크림","type":"크림/가나슈","badges":["냄비 뚜껑 덮어 3분","체에 거른 뒤 밀폐 보관"],"ingredients":[{"id":"sr-monthe-i1","name":"생크림","key":"생크림","qty":110,"unit":"g"},{"id":"sr-monthe-i2","name":"로즈마리","key":"로즈마리","qty":1,"unit":"줄기","note":"잎만 사용, 생크림 1/2와 함께 데우기"},{"id":"sr-monthe-i3","name":"젤라틴 매스","key":"젤라틴 매스","qty":3,"unit":"g"},{"id":"sr-monthe-i4","name":"화이트 초콜릿","key":"화이트 초콜릿","qty":27,"unit":"g"}],"steps":["냄비에 생크림 1/2, 로즈마리 잎만 넣고 데운다","①의 가장자리에 기포가 올라오면 불을 끈 후 젤라틴 매스, 화이트 초콜릿을 넣고 냄비 뚜껑을 덮은 다음 3분 정도 녹인다","②에 나머지 생크림을 넣고 섞은 후 체에 거른 다음 밀폐 보관한다"],"tips":["젤라틴 매스 비율 = 물 5 : 가루 젤라틴 1"]},{"id":"sr-curd","name":"유자 올리브 오일 커드","type":"콩피튀르/커드","badges":["약불에서 저으며 80℃"],"ingredients":[{"id":"sr-curd-i1","name":"달걀","key":"달걀(전란)","qty":48,"unit":"g","tags":["달걀"]},{"id":"sr-curd-i2","name":"설탕","key":"설탕","qty":42,"unit":"g"},{"id":"sr-curd-i3","name":"레몬즙","key":"레몬즙","qty":18,"unit":"g"},{"id":"sr-curd-i4","name":"유자즙","key":"유자즙","qty":28,"unit":"g"},{"id":"sr-curd-i5","name":"젤라틴 매스","key":"젤라틴 매스","qty":5,"unit":"g"},{"id":"sr-curd-i6","name":"올리브 오일","key":"올리브 오일","qty":8,"unit":"g"}],"steps":["믹싱볼에 달걀, 설탕, 레몬즙, 유자즙을 넣고 휘퍼로 믹싱한 후 냄비에 옮겨 담는다","①을 약불에서 저어가며 80℃가 되면 불을 끈 후 젤라틴 매스, 올리브 오일을 넣고 섞는다"],"tips":[]},{"id":"sr-chantilly","name":"샹티이 크림","type":"크림/가나슈","badges":["휘핑"],"ingredients":[{"id":"sr-chantilly-i1","name":"생크림","key":"생크림","qty":300,"unit":"g"},{"id":"sr-chantilly-i2","name":"설탕","key":"설탕","qty":9,"unit":"g"}],"steps":["믹싱볼에 모든 재료를 넣고 휘핑한다"],"tips":[]},{"id":"sr-assemble","name":"완성하기","type":"완성하기","badges":["아이싱 · 윗면 물결 짜기 · 슬라이스 딸기 장식"],"ingredients":[{"id":"sr-assemble-i1","name":"딸기","key":"딸기","qty":null,"unit":""}],"steps":["'제누아즈'에 '쿠앵트로 로즈마리 시럽'을 바른다","① 위에 '딸기 로즈마리 콩피튀르', 휘핑한 '로즈마리 몽떼 크림', 슬라이스한 딸기, '유자 올리브 오일 커드', '제누아즈'를 순서대로 쌓아 올린다","② 공정을 한 번 더 반복한다","③ 겉면에 휘핑한 '샹티이 크림'으로 아이싱한 후 윗면에 물결 모양으로 짜 올린 다음 슬라이스한 딸기를 장식으로 올려 마무리한다"],"tips":[]}]},{"id":"peru-layer-cake","title":"페루 레이어 케이크","category":"케이크","chef":"요리스 반희","source":"Puratos Korea — 벨코라데 · seminar+ · p.147","intro":"지난 10월 22일과 23일, 퓨라토스코리아에서 요리스 반희 셰프의 초콜릿 세미나가 열렸다. 퓨라토스재팬 소속의 요리스 반희 셰프는 벨코라데의 다양한 초콜릿을 활용해 무스케이크, 타르트 등 다양한 제품을 선보였으며 부드러운 크림과 바삭한 크럼블을 겹쳐 맛과 식감에 변화를 주는 등 초콜릿을 다채롭게 풀어냈다. (진행 송민아 · 사진 이상우)","yield":"철판 1판 분량 · 완성 시 3단 레이어(높이 5cm 카도르 사용)","description":"벨코라데 다크 오리진 페루 64%로 구운 쇼콜라 쇼콜라 시트 사이에 가나슈 그랑 마르니에를 540g씩 샌드하고, 맨 위에 300g을 부어 코팅을 덮는 초콜릿 레이어 케이크.","basePan":{"id":"rect-40x60","shape":"rect","w":40,"h":60},"basePanNote":"원문에는 '철판'으로만 표기 — 40×60cm 철판 기준으로 환산합니다. 실제 철판 크기에 맞게 기준 틀을 바꿔 주세요.","highlights":[{"kind":"oven","label":"오븐","value":"180℃ 컨벡션오븐 · 35분"},{"kind":"info","label":"반죽 비중","value":"0.82 정도"},{"kind":"temp","label":"가나슈","value":"35~40℃에서 버터 투입 · 핸드 블렌더 유화"},{"kind":"temp","label":"코팅","value":"크리스토필 화이트 28℃에서 녹여 사용"}],"notes":["♠ 표시는 (주)퓨라토스코리아에서 취급하는 제품이다.","벨코라데 다크 오리진 페루 64% — 페루가 지닌 깊은 카카오 유산과 아마존의 야생적 특징이 잘 어우러진 독특한 맛의 초콜릿.","벨코라데 크리스토필 화이트 — 화이트 초콜릿을 55% 함유하며, 28℃에서 녹여 바로 사용할 수 있는 가나슈 초콜릿 필링.","벨코라데 코코아 파우더 카카오 트레이스 — 카카오 버터를 23% 함유한 레드 브라운 색상의 네덜란드산 프리미엄 코코아 파우더."],"components":[{"id":"pl-chocolat","name":"쇼콜라 쇼콜라","type":"시트/반죽","badges":["180℃ 컨벡션오븐 · 35분","반죽 비중 0.82"],"ingredients":[{"id":"pl-chocolat-i1","name":"버터","key":"버터","qty":385,"unit":"g","tags":["무염버터"]},{"id":"pl-chocolat-i2","name":"설탕","key":"설탕","qty":240,"unit":"g"},{"id":"pl-chocolat-i3","name":"황설탕","key":"황설탕","qty":190,"unit":"g"},{"id":"pl-chocolat-i4","name":"소금","key":"소금","qty":1,"unit":"g"},{"id":"pl-chocolat-i5","name":"달걀","key":"달걀(전란)","qty":380,"unit":"g","tags":["달걀"]},{"id":"pl-chocolat-i6","name":"생크림","key":"생크림","qty":145,"unit":"g"},{"id":"pl-chocolat-i7","name":"오렌지 리큐르","key":"오렌지 리큐르(그랑 마르니에)","qty":95,"unit":"g"},{"id":"pl-chocolat-i8","name":"초코 케이크 크럼","key":"초코 케이크 크럼","qty":360,"unit":"g"},{"id":"pl-chocolat-i9","name":"아몬드 파우더","key":"아몬드 파우더","qty":120,"unit":"g"},{"id":"pl-chocolat-i10","name":"박력분","key":"박력분","qty":95,"unit":"g"},{"id":"pl-chocolat-i11","name":"베이킹파우더","key":"베이킹파우더","qty":2.4,"unit":"g"},{"id":"pl-chocolat-i12","name":"벨코라데 코코아 파우더","key":"코코아 파우더","qty":60,"unit":"g","brand":true},{"id":"pl-chocolat-i13","name":"베이킹소다","key":"베이킹소다","qty":1.2,"unit":"g"}],"steps":["믹싱볼에 버터, 설탕, 황설탕, 소금을 넣고 크림화 한 후 달걀을 조금씩 나누어 넣으며 혼합한다","①에 생크림과 오렌지 리큐르를 넣고 섞은 후 초코 케이크 크럼과 가루류를 함께 체쳐 넣은 다음 혼합한다","철판에 ②를 붓고 평평하게 편 후 180℃ 컨벡션 오븐에서 35분 정도 굽는다"],"tips":["초코 케이크 크럼은 제품을 제조하며 남는 스펀지 또는 시중에서 판매되는 카스텔라 가루를 사용한다","비중은 0.82 정도로 맞춘다"]},{"id":"pl-ganache","name":"가나슈 그랑 마르니에","type":"크림/가나슈","badges":["35~40℃에서 버터 투입","핸드 블렌더로 유화"],"ingredients":[{"id":"pl-ganache-i1","name":"우유","key":"우유","qty":240,"unit":"g"},{"id":"pl-ganache-i2","name":"생크림","key":"생크림","qty":230,"unit":"g"},{"id":"pl-ganache-i3","name":"트리몰린","key":"트리몰린","qty":110,"unit":"g"},{"id":"pl-ganache-i4","name":"벨코라데 다크 오리진 페루 64%","key":"다크 초콜릿 64%","qty":670,"unit":"g","brand":true},{"id":"pl-ganache-i5","name":"버터","key":"버터","qty":130,"unit":"g","tags":["무염버터"]},{"id":"pl-ganache-i6","name":"오렌지 리큐르","key":"오렌지 리큐르(그랑 마르니에)","qty":60,"unit":"g","note":"그랑 마르니에"}],"steps":["냄비에 우유, 생크림, 트리몰린을 넣고 끓인 후 초콜릿에 조금씩 나누어 넣으며 섞은 다음 핸드 블렌더로 공기가 들어가지 않도록 유화한다","①이 35~40℃가 되면 버터를 넣고 더욱 매끄럽게 섞은 후 오렌지 리큐르를 넣고 핸드 블렌더로 유화한다"],"tips":[]},{"id":"pl-coating","name":"코팅","type":"코팅/토핑","badges":["크리스토필 화이트 28℃에서 녹여 사용"],"ingredients":[{"id":"pl-coating-i1","name":"벨코라데 다크 오리진 페루 64%","key":"다크 초콜릿 64%","qty":500,"unit":"g","brand":true},{"id":"pl-coating-i2","name":"벨코라데 크리스토필 화이트","key":"코팅용/크리스토필 화이트","qty":500,"unit":"g","brand":true}],"steps":["볼에 초콜릿을 넣고 녹인 후 크리스토필과 혼합한다"],"tips":[]},{"id":"pl-assemble","name":"완성하기","type":"완성하기","badges":["냉장실 냉각 후 재단","가나슈 540g씩 샌드 + 맨 위 300g","높이 5cm 카도르 사용"],"ingredients":[],"steps":["'쇼콜라 쇼콜라'의 긴 변을 1/3씩 잘라 3단을 준비한다","①의 사이사이에 '가나슈 그랑 마르니에'를 540g씩 샌드한 후 맨 위에 '가나슈 그랑 마르니에'를 300g 붓고 평평하게 편다","②를 냉장실에서 냉각한 후 다음 재단한 다음 '코팅'을 덮어 마무리한다"],"tips":["높이 5cm 카도르를 사용하면 작업하기 쉽다"]}]}]};
+
+</script>
+<script>
+(function () {
+'use strict';
+
+/* ==========================================================================
+   나의 레시피 대시보드 — logic (DOM-free, unit-testable)
+   ========================================================================== */
+
+var STORAGE_DATA = 'bakingDashboard.data.v2';
+var STORAGE_USER = 'bakingDashboard.user.v2';
+
+var CATEGORIES = ['전체', '케이크', '쿠키', '빵·롤', '한식'];
+var QUICK_TAGS = ['생크림', '달걀', '박력분', '버터', '코코아 파우더', '딸기', '설탕', '우유'];
+var COMP_TYPES = ['시트/반죽', '크림/가나슈', '시럽', '콩피튀르/커드', '코팅/토핑', '완성하기'];
+var TYPE_SLUG = { '시트/반죽': 'sheet', '크림/가나슈': 'cream', '시럽': 'syrup', '콩피튀르/커드': 'confit', '코팅/토핑': 'coating', '완성하기': 'assemble' };
+var CAT_SLUG = { '케이크': 'cake', '쿠키': 'cookie', '빵·롤': 'bread', '한식': 'korean' };
+var HL_KINDS = [
+  { id: 'oven', label: '오븐' },
+  { id: 'proof', label: '발효·습도' },
+  { id: 'temp', label: '온도' },
+  { id: 'time', label: '시간' },
+  { id: 'info', label: '정보' }
+];
+var UNITS = ['g', 'ml', '개', '줄기', '장', '큰술', '작은술'];
+
+var PANS = [
+  { id: 'round-12', label: '원형 12cm (미니)', shape: 'round', d: 12 },
+  { id: 'round-15', label: '원형 15cm (1호)', shape: 'round', d: 15 },
+  { id: 'round-18', label: '원형 18cm (2호)', shape: 'round', d: 18 },
+  { id: 'round-21', label: '원형 21cm (3호)', shape: 'round', d: 21 },
+  { id: 'round-24', label: '원형 24cm (4호)', shape: 'round', d: 24 },
+  { id: 'square-15', label: '정사각 15×15cm', shape: 'rect', w: 15, h: 15 },
+  { id: 'square-18', label: '정사각 18×18cm', shape: 'rect', w: 18, h: 18 },
+  { id: 'square-20', label: '정사각 20×20cm', shape: 'rect', w: 20, h: 20 },
+  { id: 'rect-20x30', label: '직사각 20×30cm', shape: 'rect', w: 20, h: 30 },
+  { id: 'rect-40x60', label: '직사각 40×60cm (철판)', shape: 'rect', w: 40, h: 60 },
+  { id: 'pound-18x8', label: '파운드 18×8cm', shape: 'rect', w: 18, h: 8 }
+];
+
+var ICONS = {
+  oven: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M8 8V5h8v3"/><circle cx="12" cy="14" r="3"/><path d="M7 11h.5M16.5 11h.5"/></svg>',
+  proof: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a4 4 0 0 1 .6-7.9A5.5 5.5 0 0 1 17 8.6 3.6 3.6 0 0 1 17 15z"/><path d="M9 18.5l-.5 2M13 18.5l-.5 2M17 18.5l-.5 2"/></svg>',
+  temp: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.5V5a2 2 0 0 0-4 0v9.5a4 4 0 1 0 4 0z"/><path d="M12 9v7"/></svg>',
+  time: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>',
+  info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M18 16l.8 2.2L21 19l-2.2.8L18 22l-.8-2.2L15 19l2.2-.8z"/></svg>'
+};
+
+var EMPTY_ART = '<svg class="empty-art" viewBox="0 0 120 120" fill="none" stroke="#b26a33" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+  '<path d="M20 56h80c0 20-14 34-40 34S20 76 20 56z" fill="#fdf3e3"/>' +
+  '<path d="M28 56c4-10 14-16 32-16s28 6 32 16"/>' +
+  '<path d="M60 40V22"/><path d="M60 22l18-8v20l-18-6" fill="#f2dfc8"/>' +
+  '<circle cx="44" cy="70" r="2.5" fill="#b26a33" stroke="none"/><circle cx="70" cy="76" r="3" fill="#bf8f33" stroke="none"/><circle cx="82" cy="64" r="2" fill="#b4485e" stroke="none"/>' +
+  '</svg>';
+
+/* ------------------------------------------------------------ tiny utils */
+function esc(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+function clone(obj) { return JSON.parse(JSON.stringify(obj)); }
+function norm(s) {
+  return String(s == null ? '' : s).toLowerCase().replace(/[\s()\/·,\-+%\[\]{}]/g, '');
+}
+function fmtQty(v) {
+  if (v == null || !isFinite(v)) return '';
+  var a = Math.abs(v);
+  var out;
+  if (a >= 100) out = Math.round(v);
+  else if (a >= 1) out = Math.round(v * 10) / 10;
+  else out = Math.round(v * 100) / 100;
+  return String(out);
+}
+function formatArea(a) {
+  if (!isFinite(a)) return '';
+  return String(Math.round(a * 10) / 10) + ' cm²';
+}
+function todayStr() {
+  var d = new Date();
+  var m = d.getMonth() + 1, day = d.getDate();
+  return d.getFullYear() + '-' + (m < 10 ? '0' + m : m) + '-' + (day < 10 ? '0' + day : day);
+}
+
+/* ------------------------------------------------------------ pans */
+function panById(id) {
+  for (var i = 0; i < PANS.length; i++) if (PANS[i].id === id) return PANS[i];
+  return null;
+}
+function resolvePan(pan) {
+  if (!pan) return null;
+  if (pan.id && pan.id !== 'custom') {
+    var f = panById(pan.id);
+    if (f) return f;
+  }
+  if (pan.shape === 'round') {
+    var d = Number(pan.d);
+    if (d > 0) return { id: 'custom', shape: 'round', d: d, label: '원형 ' + fmtQty(d) + 'cm (직접 입력)' };
+  } else if (pan.shape === 'rect') {
+    var w = Number(pan.w), h = Number(pan.h);
+    if (w > 0 && h > 0) return { id: 'custom', shape: 'rect', w: w, h: h, label: '직사각 ' + fmtQty(w) + '×' + fmtQty(h) + 'cm (직접 입력)' };
+  }
+  return null;
+}
+function panArea(pan) {
+  var p = resolvePan(pan);
+  if (!p) return 0;
+  if (p.shape === 'round') { var r = p.d / 2; return Math.PI * r * r; }
+  if (p.shape === 'rect') return p.w * p.h;
+  return 0;
+}
+function panLabel(pan) {
+  var p = resolvePan(pan);
+  if (!p) return '기준 틀 미지정';
+  return p.label || p.id;
+}
+function panValueOf(pan) {
+  if (!pan) return '';
+  if (pan.id && pan.id !== 'custom' && panById(pan.id)) return pan.id;
+  if (pan.shape === 'round' && Number(pan.d) > 0) return 'custom';
+  if (pan.shape === 'rect' && Number(pan.w) > 0 && Number(pan.h) > 0) return 'custom';
+  return '';
+}
+
+/* ------------------------------------------------------------ scale & pan conversion */
+function defaultScaleState(recipe) {
+  return {
+    manual: 1,
+    basePan: recipe && recipe.basePan ? clone(recipe.basePan) : { id: 'round-15' },
+    targetPanId: 'same',
+    targetCustom: { shape: 'round', d: 15 }
+  };
+}
+function getScaleState(state, recipe) {
+  var saved = state.user && state.user.scale ? state.user.scale[recipe.id] : null;
+  if (!saved) return defaultScaleState(recipe);
+  var ss = clone(saved);
+  if (ss.manual == null || !isFinite(Number(ss.manual)) || Number(ss.manual) <= 0) ss.manual = 1;
+  ss.manual = Number(ss.manual);
+  if (!ss.basePan) ss.basePan = recipe.basePan ? clone(recipe.basePan) : { id: 'round-15' };
+  if (!ss.targetPanId) ss.targetPanId = 'same';
+  if (!ss.targetCustom) ss.targetCustom = { shape: 'round', d: 15 };
+  return ss;
+}
+function scaleInfo(ss) {
+  var manual = Number(ss.manual);
+  if (!isFinite(manual) || manual <= 0) manual = 1;
+  var base = resolvePan(ss.basePan);
+  var target = null;
+  var ratio = 1;
+  var warn = '';
+  var targetId = ss.targetPanId || 'same';
+  if (targetId !== 'same') {
+    if (targetId === 'custom') target = resolvePan(ss.targetCustom);
+    else target = resolvePan({ id: targetId });
+    if (!target) {
+      warn = '목표 틀의 치수를 입력해 주세요. (예: 지름 18cm / 가로 20 · 세로 30)';
+    } else if (!base) {
+      warn = '기준 틀을 먼저 선택하거나 치수를 입력해 주세요.';
+    } else {
+      var a1 = panArea(base);
+      var a2 = panArea(target);
+      if (a1 > 0 && a2 > 0) ratio = a2 / a1;
+    }
+  }
+  return {
+    manual: manual,
+    base: base,
+    target: target,
+    targetId: targetId,
+    ratio: ratio,
+    effective: manual * ratio,
+    warn: warn,
+    baseArea: base ? panArea(base) : 0,
+    targetArea: target ? panArea(target) : 0
+  };
+}
+
+/* ------------------------------------------------------------ recipe stats & qty display */
+function recipeStats(recipe) {
+  var comps = (recipe.components || []).length, ings = 0, steps = 0, totalG = 0;
+  (recipe.components || []).forEach(function (c) {
+    (c.ingredients || []).forEach(function (r) {
+      ings += 1;
+      if (r.qty != null && (r.unit === 'g' || r.unit === '')) totalG += Number(r.qty);
+    });
+    steps += (c.steps || []).length;
+  });
+  return { comps: comps, ings: ings, steps: steps, totalG: Math.round(totalG * 10) / 10 };
+}
+function ingQtyDisplay(row, scale) {
+  if (row.qty == null) return { main: '적당량', orig: null };
+  var origText = (row.qtyText != null && String(row.qtyText) !== '') ? String(row.qtyText) : fmtQty(Number(row.qty));
+  origText += (row.unit || '');
+  if (!scale || Math.abs(scale - 1) < 1e-9) return { main: origText, orig: null };
+  var scaled = Number(row.qty) * scale;
+  return { main: fmtQty(scaled) + (row.unit || ''), orig: origText };
+}
+
+/* ------------------------------------------------------------ index */
+function buildIndex(data) {
+  var libMap = {};
+  (data.ingredientLibrary || []).forEach(function (it) { libMap[it.name] = it; });
+  var identities = {};
+  (data.recipes || []).forEach(function (recipe) {
+    (recipe.components || []).forEach(function (comp) {
+      var seenKeys = {};
+      (comp.ingredients || []).forEach(function (row) {
+        var key = row.key || row.name;
+        var idn = identities[key];
+        if (!idn) {
+          var lib = libMap[key];
+          idn = identities[key] = {
+            key: key,
+            group: lib ? lib.group : '기타',
+            pieceGrams: lib && lib.pieceGrams ? Number(lib.pieceGrams) : null,
+            pieceNote: lib ? (lib.pieceNote || null) : null,
+            aliases: lib ? (lib.aliases || []).slice() : [],
+            names: [], tags: [], recipes: [], comps: 0, rows: 0,
+            exact: {}, searchText: '', label: key
+          };
+        }
+        if (idn.names.indexOf(row.name) < 0) idn.names.push(row.name);
+        (row.tags || []).forEach(function (t) { if (idn.tags.indexOf(t) < 0) idn.tags.push(t); });
+        if (idn.recipes.indexOf(recipe.id) < 0) idn.recipes.push(recipe.id);
+        idn.rows += 1;
+        if (!seenKeys[key]) { seenKeys[key] = true; idn.comps += 1; }
+      });
+    });
+  });
+  Object.keys(identities).forEach(function (key) {
+    var idn = identities[key];
+    var pieces = [idn.key].concat(idn.aliases, idn.names, idn.tags);
+    pieces.forEach(function (p) {
+      var n = norm(p);
+      if (n) idn.exact[n] = true;
+    });
+    idn.searchText = norm(pieces.join(' '));
+    idn.label = idn.key;
+  });
+  return { libMap: libMap, identities: identities };
+}
+
+function findActiveKeys(index, query, selectedKey) {
+  if (selectedKey) {
+    if (index.identities[selectedKey]) return [selectedKey];
+    return [];
+  }
+  var nq = norm(query);
+  if (!nq) return [];
+  var exact = [], related = [];
+  Object.keys(index.identities).forEach(function (key) {
+    var idn = index.identities[key];
+    if (idn.exact[nq]) exact.push(key);
+    else if (idn.searchText.indexOf(nq) >= 0) related.push(key);
+  });
+  related.sort(function (a, b) {
+    return index.identities[b].recipes.length - index.identities[a].recipes.length;
+  });
+  return exact.length ? exact : related;
+}
+
+function searchSuggestions(data, index, query) {
+  var nq = norm(query);
+  if (!nq) return [];
+  var list = [];
+  Object.keys(index.identities).forEach(function (key) {
+    var idn = index.identities[key];
+    list.push({
+      key: key, label: idn.label, group: idn.group,
+      count: idn.recipes.length, used: true,
+      exact: idn.exact, searchText: idn.searchText
+    });
+  });
+  (data.ingredientLibrary || []).forEach(function (it) {
+    if (index.identities[it.name]) return;
+    var pieces = [it.name].concat(it.aliases || []);
+    var exact = {};
+    pieces.forEach(function (p) { var n = norm(p); if (n) exact[n] = true; });
+    list.push({
+      key: it.name, label: it.name, group: it.group,
+      count: 0, used: false,
+      exact: exact, searchText: norm(pieces.join(' '))
+    });
+  });
+  var exactList = [], prefixList = [], containsList = [];
+  list.forEach(function (c) {
+    if (c.exact[nq]) exactList.push(c);
+    else if (norm(c.label).indexOf(nq) === 0 || c.searchText.indexOf(nq) === 0) prefixList.push(c);
+    else if (c.searchText.indexOf(nq) >= 0) containsList.push(c);
+  });
+  function rank(a, b) {
+    return (b.used ? 1 : 0) - (a.used ? 1 : 0) || b.count - a.count || a.label.localeCompare(b.label);
+  }
+  exactList.sort(rank);
+  prefixList.sort(rank);
+  containsList.sort(rank);
+  return exactList.concat(prefixList, containsList).slice(0, 9);
+}
+
+function libraryNameSuggestions(data, query, limit) {
+  var nq = norm(query);
+  if (!nq) return [];
+  var out = [];
+  (data.ingredientLibrary || []).forEach(function (it) {
+    var pieces = [it.name].concat(it.aliases || []);
+    var hay = norm(pieces.join(' '));
+    if (hay.indexOf(nq) >= 0) out.push(it.name);
+  });
+  return out.slice(0, limit || 6);
+}
+
+/* ------------------------------------------------------------ pantry matching */
+function aggregateRows(rows) {
+  var byUnit = {}, order = [], nullRows = 0;
+  rows.forEach(function (r) {
+    if (r.qty == null) { nullRows += 1; return; }
+    var u = r.unit || '';
+    if (!byUnit[u]) { byUnit[u] = 0; order.push(u); }
+    byUnit[u] += Number(r.qty);
+  });
+  var text = order.map(function (u) { return fmtQty(byUnit[u]) + u; }).join(' + ');
+  return { byUnit: byUnit, units: order, nullRows: nullRows, text: text };
+}
+
+function compareToStock(agg, idn, amt, unit, hasAmount) {
+  if (!agg.units.length) return { comparable: false, ok: null, text: '', note: '적당량 — 수량 비교 없음' };
+  if (agg.units.length > 1) return { comparable: false, ok: null, text: '', note: '단위가 섞여 있어 비교할 수 없어요' };
+  var u = agg.units[0];
+  var need = agg.byUnit[u];
+  var availBase = null;
+  var baseName = '';
+  if (u === 'g' || u === 'ml') {
+    if (unit === 'g') { availBase = amt; baseName = u; }
+    else if (unit === '개') {
+      if (idn.pieceGrams) { availBase = amt * idn.pieceGrams; baseName = u; }
+      else return { comparable: false, ok: null, text: '', note: '개 단위로 환산할 수 없는 재료예요 — g으로 입력해 주세요' };
+    }
+  } else if (u === '개') {
+    if (unit === '개') { availBase = amt; baseName = '개'; }
+    else if (unit === 'g' && idn.pieceGrams) { availBase = amt / idn.pieceGrams; baseName = '개'; }
+    else return { comparable: false, ok: null, text: '', note: 'g으로 환산할 수 없는 재료예요 — 개로 입력해 주세요' };
+  } else {
+    if (unit === u) { availBase = amt; baseName = u; }
+    else return { comparable: false, ok: null, text: '', note: u + ' 단위는 ' + unit + '으로 비교할 수 없어요' };
+  }
+  if (!hasAmount) return { comparable: true, ok: null, text: '', note: '' };
+  var diff = need - availBase;
+  if (diff <= 1e-9) return { comparable: true, ok: true, text: '', note: '' };
+  var text = '약 ' + fmtQty(diff) + baseName + ' 부족';
+  if (baseName === 'g' && unit === '개' && idn.pieceGrams) text += ' (달걀 기준 약 ' + fmtQty(diff / idn.pieceGrams) + '개)';
+  if (baseName === '개' && unit === 'g' && idn.pieceGrams) text += ' (약 ' + fmtQty(diff * idn.pieceGrams) + 'g)';
+  return { comparable: true, ok: false, text: text, note: '' };
+}
+
+function computeMatches(data, index, query, selectedKey, amount, unit) {
+  var nq = norm(query);
+  if (!nq && !selectedKey) return null;
+  var keys = findActiveKeys(index, query, selectedKey);
+  var amt = parseFloat(amount);
+  var hasAmount = isFinite(amt) && amt > 0;
+  unit = unit === '개' ? '개' : 'g';
+  var byRecipe = {};
+  var activeInfos = [];
+  keys.forEach(function (key) {
+    var idn = index.identities[key];
+    if (!idn) return;
+    activeInfos.push({ key: key, label: idn.label, group: idn.group, pieceGrams: idn.pieceGrams, comps: idn.comps });
+    (data.recipes || []).forEach(function (recipe) {
+      var comps = [];
+      var allRows = [];
+      (recipe.components || []).forEach(function (comp) {
+        var rows = [];
+        (comp.ingredients || []).forEach(function (r) {
+          if ((r.key || r.name) === key) rows.push(r);
+        });
+        if (!rows.length) return;
+        for (var i = 0; i < rows.length; i++) allRows.push(rows[i]);
+        var agg = aggregateRows(rows);
+        var cmp = compareToStock(agg, idn, amt, unit, hasAmount);
+        comps.push({
+          compId: comp.id, compName: comp.name, compType: comp.type,
+          rowIds: rows.map(function (r) { return r.id; }),
+          amountText: agg.text || (agg.nullRows ? '적당량' : ''),
+          comparable: cmp.comparable, ok: cmp.ok, verdictText: cmp.text, note: cmp.note,
+          status: !hasAmount ? 'info' : (cmp.comparable ? (cmp.ok ? 'ok' : 'no') : 'info')
+        });
+      });
+      if (!comps.length) return;
+      var totalAgg = aggregateRows(allRows);
+      var totalCmp = compareToStock(totalAgg, idn, amt, unit, hasAmount);
+      var status = 'info';
+      if (hasAmount && totalCmp.comparable) status = totalCmp.ok ? 'ok' : 'no';
+      if (!byRecipe[recipe.id]) byRecipe[recipe.id] = { recipeId: recipe.id, identities: [], status: 'info' };
+      byRecipe[recipe.id].identities.push({
+        key: key, label: idn.label, group: idn.group, pieceGrams: idn.pieceGrams,
+        amountText: totalAgg.text || (totalAgg.nullRows ? '적당량' : ''),
+        comparable: totalCmp.comparable, ok: totalCmp.ok,
+        verdictText: totalCmp.text, note: totalCmp.note,
+        status: status, comps: comps
+      });
+    });
+  });
+  Object.keys(byRecipe).forEach(function (rid) {
+    var rm = byRecipe[rid];
+    var comparableOnes = rm.identities.filter(function (x) { return x.comparable; });
+    if (!hasAmount || !comparableOnes.length) rm.status = 'info';
+    else if (comparableOnes.every(function (x) { return x.ok; })) rm.status = 'ok';
+    else if (comparableOnes.some(function (x) { return x.ok; })) rm.status = 'partial';
+    else rm.status = 'no';
+  });
+  return { keys: keys, activeInfos: activeInfos, hasAmount: hasAmount, amount: amt, unit: unit, byRecipe: byRecipe };
+}
+
+/* ------------------------------------------------------------ normalize / validate / library */
+function mergeLibrary(base, extra) {
+  var out = (base || []).slice();
+  var seen = {};
+  out.forEach(function (it) { if (it && it.name) seen[it.name] = true; });
+  (extra || []).forEach(function (it) {
+    if (it && it.name && !seen[it.name]) { out.push(it); seen[it.name] = true; }
+  });
+  return out;
+}
+
+function resolveKeyFromName(name, libMap) {
+  var n = norm(name);
+  if (!n) return name;
+  var names = Object.keys(libMap || {});
+  var i, k;
+  for (i = 0; i < names.length; i++) {
+    if (norm(names[i]) === n) return names[i];
+  }
+  for (i = 0; i < names.length; i++) {
+    var al = (libMap[names[i]].aliases || []);
+    for (k = 0; k < al.length; k++) if (norm(al[k]) === n) return names[i];
+  }
+  return name;
+}
+
+function normalizeRecipe(r, idx, libMap) {
+  if (!r || typeof r !== 'object') return null;
+  var id = (typeof r.id === 'string' && r.id) ? r.id : ('recipe-' + Date.now().toString(36) + '-' + idx);
+  var title = String(r.title || r.name || ('이름 없는 레시피 ' + (idx + 1))).trim();
+  var category = (CATEGORIES.indexOf(r.category) >= 0 && r.category !== '전체') ? r.category : '케이크';
+  var compsIn = Array.isArray(r.components) ? r.components : [];
+  var usedIds = {};
+  var components = compsIn.map(function (c, ci) {
+    if (!c || typeof c !== 'object') return null;
+    var cid = (typeof c.id === 'string' && c.id && !usedIds[c.id]) ? c.id : (id + '__c' + (ci + 1) + Math.random().toString(36).slice(2, 5));
+    usedIds[cid] = true;
+    var ingsIn = Array.isArray(c.ingredients) ? c.ingredients : [];
+    var ingredients = [];
+    ingsIn.forEach(function (row, ri) {
+      if (!row) return;
+      var nm = String(row.name || row.key || '').trim();
+      if (!nm) return;
+      var qty = row.qty;
+      if (qty === '' || qty == null) qty = null;
+      else { qty = Number(qty); if (!isFinite(qty)) qty = null; }
+      var unit = (qty == null) ? (row.unit || '') : (row.unit || 'g');
+      var key = row.key ? String(row.key) : resolveKeyFromName(nm, libMap);
+      var ing = {
+        id: (typeof row.id === 'string' && row.id) ? row.id : (cid + '-i' + (ri + 1)),
+        name: nm,
+        key: key,
+        qty: qty,
+        unit: unit
+      };
+      if (row.qtyText != null && String(row.qtyText) !== '') ing.qtyText = String(row.qtyText);
+      if (Array.isArray(row.tags) && row.tags.length) ing.tags = row.tags.map(String);
+      else {
+        var lib = libMap[key];
+        var derived = [];
+        if (lib) {
+          (lib.aliases || []).forEach(function (a) { if (derived.indexOf(a) < 0) derived.push(a); });
+        }
+        if (derived.length) ing.tags = derived.slice(0, 6);
+      }
+      if (row.note) ing.note = String(row.note);
+      if (row.brand) ing.brand = true;
+      ingredients.push(ing);
+    });
+    var steps = (Array.isArray(c.steps) ? c.steps : []).map(function (s) { return String(s).trim(); }).filter(Boolean);
+    var tips = (Array.isArray(c.tips) ? c.tips : []).map(function (s) { return String(s).trim(); }).filter(Boolean);
+    var badges = (Array.isArray(c.badges) ? c.badges : []).map(function (s) { return String(s).trim(); }).filter(Boolean);
+    var type = COMP_TYPES.indexOf(c.type) >= 0 ? c.type : '완성하기';
+    return { id: cid, name: String(c.name || '구성품'), type: type, badges: badges, ingredients: ingredients, steps: steps, tips: tips };
+  }).filter(Boolean);
+
+  var highlights = [];
+  (Array.isArray(r.highlights) ? r.highlights : []).forEach(function (h) {
+    if (!h) return;
+    if (typeof h === 'string') { if (h.trim()) highlights.push({ kind: 'info', label: '정보', value: h.trim() }); return; }
+    var v = String(h.value || '').trim();
+    if (!v) return;
+    var kind = 'info';
+    HL_KINDS.forEach(function (k) { if (k.id === h.kind) kind = k.id; });
+    var label = String(h.label || '');
+    if (!label) HL_KINDS.forEach(function (k) { if (k.id === kind) label = k.label; });
+    highlights.push({ kind: kind, label: label, value: v });
+  });
+
+  var notes = (Array.isArray(r.notes) ? r.notes : []).map(function (s) { return String(s).trim(); }).filter(Boolean);
+
+  return {
+    id: id,
+    title: title,
+    category: category,
+    chef: String(r.chef || ''),
+    source: String(r.source || ''),
+    intro: String(r.intro || ''),
+    yield: String(r.yield || ''),
+    description: String(r.description || ''),
+    basePan: (r.basePan && typeof r.basePan === 'object') ? r.basePan : null,
+    basePanNote: String(r.basePanNote || ''),
+    highlights: highlights,
+    notes: notes,
+    components: components
+  };
+}
+
+function validateImportData(obj, baseLibrary) {
+  if (obj == null) return { ok: false, error: '파일이 비어 있어요.' };
+  if (Array.isArray(obj)) obj = { recipes: obj };
+  if (typeof obj !== 'object') return { ok: false, error: 'JSON 형식이 올바르지 않아요.' };
+  if (!Array.isArray(obj.recipes)) return { ok: false, error: 'recipes(레시피 목록)를 찾을 수 없어요. 이 대시보드에서 내보낸 JSON인지 확인해 주세요.' };
+  var library = mergeLibrary(baseLibrary, obj.ingredientLibrary);
+  var libMap = {};
+  library.forEach(function (it) { libMap[it.name] = it; });
+  var recipes = [];
+  var names = {};
+  obj.recipes.forEach(function (r, i) {
+    var nr = normalizeRecipe(r, i, libMap);
+    if (!nr) return;
+    if (names[nr.id]) nr.id = nr.id + '-' + (i + 1);
+    names[nr.id] = true;
+    recipes.push(nr);
+  });
+  if (!recipes.length) return { ok: false, error: '불러올 수 있는 레시피가 없어요.' };
+  var userData = null;
+  if (obj.userData && typeof obj.userData === 'object') {
+    userData = {
+      memos: (obj.userData.memos && typeof obj.userData.memos === 'object') ? obj.userData.memos : {},
+      checks: (obj.userData.checks && typeof obj.userData.checks === 'object') ? obj.userData.checks : {},
+      pantry: (obj.userData.pantry && typeof obj.userData.pantry === 'object') ? obj.userData.pantry : {},
+      scale: (obj.userData.scale && typeof obj.userData.scale === 'object') ? obj.userData.scale : {}
+    };
+  }
+  var settings = obj.settings && typeof obj.settings === 'object' ? obj.settings : null;
+  return { ok: true, recipes: recipes, library: library, userData: userData, settings: settings };
+}
+
+/* ------------------------------------------------------------ CSV */
+function csvCell(v) {
+  var s = String(v == null ? '' : v);
+  if (/[",\n\r]/.test(s)) return '"' + s.replace(/"/g, '""') + '"';
+  return s;
+}
+function buildCSV(data, user) {
+  var rows = [['카테고리', '레시피', '셰프', '출처', '완성 분량', '구성품', '구성품유형', '구분', '순서', '이름/내용', '수량', '단위', '비고']];
+  (data.recipes || []).forEach(function (recipe) {
+    (recipe.components || []).forEach(function (comp) {
+      (comp.ingredients || []).forEach(function (row) {
+        var memo = '';
+        if (row.brand) memo = '♠ 퓨라토스코리아 취급 제품';
+        if (row.note) memo = row.note + (memo ? ' / ' + memo : '');
+        rows.push([recipe.category, recipe.title, recipe.chef, recipe.source, recipe.yield, comp.name, comp.type, '재료', '', (row.brand ? '♠ ' : '') + row.name, row.qty == null ? '적당량' : row.qty, row.qty == null ? '' : row.unit, memo]);
+      });
+      (comp.steps || []).forEach(function (s, i) {
+        rows.push([recipe.category, recipe.title, recipe.chef, recipe.source, recipe.yield, comp.name, comp.type, '공정', String(i + 1), s, '', '', '']);
+      });
+      (comp.tips || []).forEach(function (t) {
+        rows.push([recipe.category, recipe.title, recipe.chef, recipe.source, recipe.yield, comp.name, comp.type, 'TIP', '', t, '', '', '']);
+      });
+      if (user && user.memos && user.memos[comp.id]) {
+        rows.push([recipe.category, recipe.title, recipe.chef, recipe.source, recipe.yield, comp.name, comp.type, '식감 메모', '', user.memos[comp.id], '', '', '']);
+      }
+    });
+    (recipe.highlights || []).forEach(function (h) {
+      rows.push([recipe.category, recipe.title, recipe.chef, recipe.source, recipe.yield, '', '', '배지', h.label, h.value, '', '', '']);
+    });
+    (recipe.notes || []).forEach(function (n) {
+      rows.push([recipe.category, recipe.title, recipe.chef, recipe.source, recipe.yield, '', '', '참고', '', n, '', '', '']);
+    });
+  });
+  return '\uFEFF' + rows.map(function (r) { return r.map(csvCell).join(','); }).join('\r\n') + '\r\n';
+}
+
+
+/* ==========================================================================
+   나의 레시피 대시보드 — UI layer (DOM rendering + events)
+   ========================================================================== */
+
+var state = null;      // { data, user, ui }
+var index = null;      // buildIndex(state.data)
+var modalCtx = null;   // { mode, recipeId, formDirty }
+var pendingScrollComp = null;
+var memoTimer = null;
+var toastTimer = null;
+var storageWarned = false;
+
+function defaultUI() {
+  return { view: 'list', detailId: null, category: '전체', query: '', selectedKey: null, amount: '', unit: 'g', suggestOpen: false };
+}
+function defaultUser() {
+  return { memos: {}, checks: {}, pantry: {}, scale: {} };
+}
+function normalizeUser(u) {
+  var out = defaultUser();
+  if (!u || typeof u !== 'object') return out;
+  if (u.memos && typeof u.memos === 'object') out.memos = u.memos;
+  if (u.checks && typeof u.checks === 'object') out.checks = u.checks;
+  if (u.pantry && typeof u.pantry === 'object') out.pantry = u.pantry;
+  if (u.scale && typeof u.scale === 'object') out.scale = u.scale;
+  return out;
+}
+function fmtRatio(v) {
+  if (!isFinite(v)) return '1';
+  return String(Math.round(v * 100) / 100);
+}
+
+/* ------------------------------------------------------------ persistence */
+function safeSet(key, value) {
+  try {
+    localStorage.setItem(key, value);
+    return true;
+  } catch (err) {
+    if (!storageWarned) {
+      storageWarned = true;
+      showToast('브라우저 저장 공간이 부족하거나 저장이 막혀 있어요 — JSON 내보내기로 백업해 주세요.');
+    }
+    return false;
+  }
+}
+function loadState() {
+  var data = clone(DEFAULT_DATA);
+  var user = defaultUser();
+  try {
+    var rawD = localStorage.getItem(STORAGE_DATA);
+    if (rawD) {
+      var parsed = JSON.parse(rawD);
+      if (parsed && Array.isArray(parsed.recipes)) {
+        var lib = mergeLibrary(DEFAULT_DATA.ingredientLibrary, parsed.ingredientLibrary);
+        var libMap = {};
+        lib.forEach(function (it) { libMap[it.name] = it; });
+        var recipes = parsed.recipes.map(function (r, i) { return normalizeRecipe(r, i, libMap); }).filter(Boolean);
+        data = {
+          format: DEFAULT_DATA.format,
+          version: DEFAULT_DATA.version,
+          title: parsed.title || DEFAULT_DATA.title,
+          description: parsed.description || DEFAULT_DATA.description,
+          settings: parsed.settings || DEFAULT_DATA.settings,
+          libraryGroups: DEFAULT_DATA.libraryGroups,
+          ingredientLibrary: lib,
+          recipes: recipes
+        };
+      }
+    }
+    var rawU = localStorage.getItem(STORAGE_USER);
+    if (rawU) user = normalizeUser(JSON.parse(rawU));
+  } catch (err) {
+    /* 손상된 저장값은 기본값으로 대체 */
+  }
+  state = { data: data, user: user, ui: defaultUI() };
+  index = buildIndex(state.data);
+}
+function saveData() {
+  var d = state.data;
+  return safeSet(STORAGE_DATA, JSON.stringify({
+    format: d.format, version: d.version, title: d.title, description: d.description,
+    settings: d.settings, libraryGroups: d.libraryGroups,
+    ingredientLibrary: d.ingredientLibrary, recipes: d.recipes
+  }));
+}
+function saveUser() {
+  return safeSet(STORAGE_USER, JSON.stringify(state.user));
+}
+function rebuildIndex() { index = buildIndex(state.data); }
+
+/* ------------------------------------------------------------ toast / datalist */
+function showToast(msg) {
+  var el = document.getElementById('toast');
+  if (!el) return;
+  el.textContent = msg;
+  el.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () { el.hidden = true; }, 2800);
+}
+function renderDatalist() {
+  var el = document.getElementById('ingredientOptions');
+  if (!el) return;
+  el.innerHTML = (state.data.ingredientLibrary || []).map(function (it) { return '<option value="' + esc(it.name) + '"></option>'; }).join('');
+}
+
+/* ------------------------------------------------------------ routing */
+function parseHash() {
+  var h = (typeof location !== 'undefined' && location.hash) ? location.hash : '';
+  if (h.indexOf('#/r/') === 0) return decodeURIComponent(h.slice(4));
+  return null;
+}
+function applyRoute() {
+  var id = parseHash();
+  var exists = false;
+  if (id) {
+    for (var i = 0; i < state.data.recipes.length; i++) if (state.data.recipes[i].id === id) exists = true;
+  }
+  if (id && exists) {
+    state.ui.view = 'detail';
+    state.ui.detailId = id;
+    renderDetail();
+  } else {
+    state.ui.view = 'list';
+    state.ui.detailId = null;
+    renderList();
+  }
+  if (typeof window !== 'undefined' && window.scrollTo) window.scrollTo(0, 0);
+}
+function goList() {
+  if (typeof location !== 'undefined' && location.hash && location.hash !== '#/' && location.hash !== '#') location.hash = '#/';
+  else applyRoute();
+}
+function openDetail(id, compId) {
+  pendingScrollComp = compId || null;
+  var target = '#/r/' + encodeURIComponent(id);
+  if (typeof location !== 'undefined' && location.hash === target) applyRoute();
+  else location.hash = target;
+}
+
+/* ------------------------------------------------------------ list view rendering */
+function renderList() {
+  var lv = document.getElementById('listView');
+  var dv = document.getElementById('detailView');
+  if (lv) lv.hidden = false;
+  if (dv) dv.hidden = true;
+  renderListSection();
+}
+
+function categoryCounts() {
+  var counts = { '전체': state.data.recipes.length };
+  CATEGORIES.slice(1).forEach(function (c) { counts[c] = 0; });
+  state.data.recipes.forEach(function (r) {
+    if (counts[r.category] == null) counts[r.category] = 0;
+    counts[r.category] += 1;
+  });
+  return counts;
+}
+
+function renderTabs() {
+  var el = document.getElementById('categoryTabs');
+  if (!el) return;
+  var counts = categoryCounts();
+  el.innerHTML = CATEGORIES.map(function (c) {
+    var active = state.ui.category === c;
+    return '<button type="button" class="tab' + (active ? ' active' : '') + '" data-action="tab" data-cat="' + esc(c) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
+      esc(c) + ' <span class="count">' + (counts[c] || 0) + '</span></button>';
+  }).join('');
+}
+
+function findPantryForTag(tag) {
+  var keys = findActiveKeys(index, tag, null);
+  if (keys.length !== 1) return null;
+  var p = state.user.pantry[keys[0]];
+  if (p && p.amount !== '' && p.amount != null && isFinite(Number(p.amount)) && Number(p.amount) > 0) return p;
+  return null;
+}
+
+function renderQuickTags() {
+  var el = document.getElementById('quickTags');
+  if (!el) return;
+  var html = '<span class="quick-label">빠른 소진</span>';
+  QUICK_TAGS.forEach(function (tag) {
+    var active = norm(state.ui.query) === norm(tag) && !state.ui.selectedKey;
+    var pantry = findPantryForTag(tag);
+    html += '<button type="button" class="tag-chip' + (active ? ' active' : '') + '" data-action="quick-tag" data-tag="' + esc(tag) + '">' +
+      esc(tag) + (pantry ? '<span class="pantry-dot" title="저장된 잔량"></span>' : '') + '</button>';
+  });
+  el.innerHTML = html;
+}
+
+function renderActiveFilter(matchInfo) {
+  var el = document.getElementById('activeFilter');
+  if (!el) return;
+  var ui = state.ui;
+  var hasQuery = !!(norm(ui.query) || ui.selectedKey);
+  var amtNum = parseFloat(ui.amount);
+  var hasAmt = isFinite(amtNum) && amtNum > 0;
+  if (!hasQuery && !hasAmt) { el.hidden = true; el.innerHTML = ''; return; }
+  el.hidden = false;
+  var parts = [];
+  if (hasQuery) {
+    var names = matchInfo ? matchInfo.activeInfos.map(function (a) { return a.label; }) : [];
+    parts.push('<span>🔍 ' + (names.length ? '<b>' + esc(names.join(', ')) + '</b>' : '‘' + esc(ui.query) + '’') + '</span>');
+    if (hasAmt) parts.push('<span>보유 <b>' + esc(ui.amount) + esc(ui.unit) + '</b> 이하</span>');
+    else parts.push('<span class="filter-hint">보유량을 입력하면 만들 수 있는 구성품만 표시해요</span>');
+    if (matchInfo) {
+      var ok = 0, partial = 0, no = 0, info = 0;
+      Object.keys(matchInfo.byRecipe).forEach(function (rid) {
+        var st = matchInfo.byRecipe[rid].status;
+        if (st === 'ok') ok++;
+        else if (st === 'partial') partial++;
+        else if (st === 'no') no++;
+        else info++;
+      });
+      if (hasAmt) {
+        parts.push('<span>가능 <b>' + ok + '</b>' + (partial ? ' · 일부 가능 <b>' + partial + '</b>' : '') + ' · 부족 <b>' + no + '</b>' + (info ? ' · 단위 비교불가 <b>' + info + '</b>' : '') + '</span>');
+      } else {
+        parts.push('<span>매칭 레시피 <b>' + Object.keys(matchInfo.byRecipe).length + '</b>개</span>');
+      }
+    }
+  } else {
+    parts.push('<span>보유량만 입력했어요 — <b>재료를 먼저 검색하거나 빠른 태그를 눌러 주세요</b></span>');
+  }
+  el.innerHTML = '<div class="af-main">' + parts.join('') + '</div><button type="button" class="btn btn-sm" data-action="clear-search">필터 지우기 ✕</button>';
+}
+
+function emptyStateHTML(matchInfo) {
+  var ui = state.ui;
+  if (matchInfo) {
+    var q = ui.selectedKey || ui.query || '';
+    var libSuggest = libraryNameSuggestions(state.data, q, 6);
+    var sugHtml = '';
+    if (libSuggest.length) {
+      sugHtml = '<div class="empty-suggest"><span class="filter-hint">혹시 이 재료인가요?</span>' + libSuggest.map(function (n) {
+        return '<button type="button" class="tag-chip" data-action="pick-suggest" data-key="' + esc(n) + '" data-label="' + esc(n) + '">' + esc(n) + '</button>';
+      }).join('') + '</div>';
+    }
+    var presetCat = ui.category !== '전체' ? ui.category : '케이크';
+    return '<div class="empty-state">' + EMPTY_ART +
+      '<h3>‘' + esc(q) + '’을(를) 쓰는 레시피가 없어요</h3>' +
+      '<p>아직 이 재료가 들어간 레시피가 없거나, 검색어가 재료 이름과 달라요. 아래 재료로 다시 찾아보거나 새 레시피를 직접 추가해 보세요.</p>' +
+      sugHtml +
+      '<button type="button" class="btn btn-primary" data-action="empty-add" data-cat="' + esc(presetCat) + '">＋ 새 레시피 직접 추가</button></div>';
+  }
+  var cat = ui.category;
+  var label = cat === '전체' ? '레시피' : cat + ' 레시피';
+  var preset = cat !== '전체' ? cat : '케이크';
+  return '<div class="empty-state">' + EMPTY_ART +
+    '<h3>아직 ' + esc(label) + '가 없어요</h3>' +
+    '<p>' + (cat === '전체' ? '첫 레시피를 추가해 보세요. ' : '책에서 본 ' + esc(cat) + ' 레시피를 추가해 두면 여기서 잔량 검색과 배율 계산까지 함께 쓸 수 있어요. ') +
+    '재료·공정·팬 크기·굽기 온도를 적어 두면 바로 검색되고, JSON 내보내기로 백업할 수도 있어요.</p>' +
+    '<button type="button" class="btn btn-primary" data-action="empty-add" data-cat="' + esc(preset) + '">＋ 새 레시피 직접 추가</button></div>';
+}
+
+function highlightBadgesHTML(highlights, max) {
+  if (!highlights || !highlights.length) return '';
+  var list = (max && highlights.length > max) ? highlights.slice(0, max) : highlights;
+  var h = '<div class="badge-row">';
+  list.forEach(function (hl) {
+    var kind = (hl.kind && ICONS[hl.kind]) ? hl.kind : 'info';
+    h += '<span class="badge k-' + kind + '">' + ICONS[kind] +
+      (hl.label ? '<span class="b-label">' + esc(hl.label) + '</span> ' : '') + esc(hl.value) + '</span>';
+  });
+  if (max && highlights.length > max) h += '<span class="badge k-info">+' + (highlights.length - max) + '</span>';
+  h += '</div>';
+  return h;
+}
+
+function verdictClassOf(idn) {
+  if (!idn.comparable || idn.ok == null) return 'mv-info';
+  return idn.ok ? 'mv-ok' : 'mv-no';
+}
+function verdictLabelOf(idn, hasAmount) {
+  if (!hasAmount) return idn.amountText || '사용';
+  if (!idn.comparable) return '비교 불가';
+  if (idn.ok) return '✓ 이 잔량으로 가능';
+  return idn.verdictText || '부족';
+}
+function compVerdictLabel(cp, hasAmount) {
+  if (!hasAmount) return '';
+  if (!cp.comparable) return '비교 불가';
+  return cp.ok ? '✓ 가능' : (cp.verdictText || '부족');
+}
+function compVerdictClass(cp, hasAmount) {
+  if (!hasAmount || !cp.comparable) return 'info';
+  return cp.ok ? 'ok' : 'no';
+}
+
+function matchBoxHTML(recipe, rm, ctx) {
+  var html = '';
+  rm.identities.forEach(function (idn) {
+    var st = (!ctx.hasAmount || !idn.comparable) ? 'info' : (idn.ok ? 'ok' : 'no');
+    html += '<div class="match-box st-' + st + '">';
+    html += '<div class="match-head"><span class="match-name">' + esc(idn.label) + '</span>';
+    if (ctx.hasAmount) html += '<span class="match-cond">보유 ' + esc(ctx.amount) + esc(ctx.unit) + ' 이하</span>';
+    html += '<span class="match-verdict ' + verdictClassOf(idn) + '">' + esc(verdictLabelOf(idn, ctx.hasAmount)) + '</span></div>';
+    html += '<div class="match-list">';
+    idn.comps.forEach(function (cp) {
+      html += '<button type="button" class="match-list-item" data-action="open-comp" data-id="' + esc(recipe.id) + '" data-comp="' + esc(cp.compId) + '">' +
+        '<span class="ml-name">' + esc(cp.compName) + '</span>' +
+        '<span class="ml-qty">' + esc(cp.amountText || '적당량') + '</span>' +
+        (ctx.hasAmount ? '<span class="ml-verdict ' + compVerdictClass(cp, ctx.hasAmount) + '">' + esc(compVerdictLabel(cp, ctx.hasAmount)) + '</span>' : '') +
+        '</button>';
+    });
+    html += '</div>';
+    html += '<div class="match-total">레시피 합계 <b>' + esc(idn.amountText || '적당량') + '</b>';
+    if (ctx.hasAmount) {
+      if (!idn.comparable) html += ' · ' + esc(idn.note || '단위 비교 불가');
+      else if (idn.ok) html += ' · 이 잔량으로 만들 수 있어요';
+      else html += ' · ' + esc(idn.verdictText || '부족');
+    }
+    html += '</div></div>';
+  });
+  return html;
+}
+
+function recipeCardHTML(recipe, ctx) {
+  var stats = recipeStats(recipe);
+  var rm = (ctx && ctx.matches) ? ctx.matches.byRecipe[recipe.id] : null;
+  var stateCls = '';
+  if (rm) stateCls = ' match-' + (rm.status === 'ok' ? 'ok' : rm.status === 'partial' ? 'partial' : rm.status === 'no' ? 'no' : 'info');
+  var h = '<article class="recipe-card cat-' + esc(recipe.category) + stateCls + '" data-id="' + esc(recipe.id) + '">';
+  h += '<div class="card-top"><span class="cat-chip ' + esc(CAT_SLUG[recipe.category] || '') + '">' + esc(recipe.category) + '</span><span class="src">' + esc(recipe.source || '') + '</span></div>';
+  h += '<h2 class="card-title"><button type="button" data-action="open-recipe" data-id="' + esc(recipe.id) + '">' + esc(recipe.title) + '</button></h2>';
+  if (recipe.chef) h += '<p class="card-chef">Chef ' + esc(recipe.chef) + '</p>';
+  if (recipe.description) h += '<p class="card-desc">' + esc(recipe.description) + '</p>';
+  h += highlightBadgesHTML(recipe.highlights, 3);
+  if (recipe.components && recipe.components.length) {
+    h += '<div class="comp-chips">' + recipe.components.map(function (c) { return '<span class="comp-chip">' + esc(c.name) + '</span>'; }).join('') + '</div>';
+  }
+  if (rm) h += matchBoxHTML(recipe, rm, ctx);
+  h += '<div class="card-foot"><span class="meta-stat">구성 ' + stats.comps + ' · 재료 ' + stats.ings + ' · 공정 ' + stats.steps + (stats.totalG ? ' · 약 ' + fmtQty(stats.totalG) + 'g' : '') + '</span>' +
+    '<span class="card-actions"><button type="button" class="icon-btn" data-action="edit-recipe" data-id="' + esc(recipe.id) + '">편집</button>' +
+    '<button type="button" class="icon-btn" data-action="delete-recipe" data-id="' + esc(recipe.id) + '">삭제</button>' +
+    '<button type="button" class="btn btn-sm btn-primary" data-action="open-recipe" data-id="' + esc(recipe.id) + '">레시피 열기 →</button></span></div>';
+  h += '</article>';
+  return h;
+}
+
+function renderSummaryAndList(matchInfo) {
+  var ui = state.ui;
+  var list = state.data.recipes.filter(function (r) { return ui.category === '전체' || r.category === ui.category; });
+  var searchActive = !!matchInfo;
+  if (searchActive) {
+    list = list.filter(function (r) { return matchInfo.byRecipe[r.id]; });
+    var order = { ok: 0, partial: 1, info: 2, no: 3 };
+    list.sort(function (a, b) { return order[matchInfo.byRecipe[a.id].status] - order[matchInfo.byRecipe[b.id].status]; });
+  }
+  var sumEl = document.getElementById('listSummary');
+  var totalMatched = searchActive ? Object.keys(matchInfo.byRecipe).length : list.length;
+  var html = '';
+  if (searchActive) {
+    var qLabel = matchInfo.activeInfos.length ? matchInfo.activeInfos.map(function (a) { return a.label; }).join(' · ') : (ui.query || '');
+    html += '<span><b>‘' + esc(qLabel) + '’</b> 검색 결과 · <b>' + list.length + '</b>개 레시피</span>';
+    var elsewhere = totalMatched - list.length;
+    if (elsewhere > 0) html += '<button type="button" class="btn-link" data-action="tab" data-cat="전체">다른 카테고리에 ' + elsewhere + '개 더 있어요 — 전체 보기</button>';
+    else html += '<span>카테고리: ' + esc(ui.category) + '</span>';
+  } else {
+    html += '<span><b>' + esc(ui.category) + '</b> · <b>' + list.length + '</b>개 레시피</span><span>제목을 누르면 상세 · 배율 계산으로 이동합니다</span>';
+  }
+  if (sumEl) sumEl.innerHTML = html;
+
+  var listEl = document.getElementById('recipeList');
+  if (!listEl) return;
+  if (!list.length) { listEl.innerHTML = emptyStateHTML(matchInfo); return; }
+  var ctx = {
+    matches: matchInfo,
+    hasAmount: matchInfo ? matchInfo.hasAmount : false,
+    amount: matchInfo ? fmtQty(matchInfo.amount) : '',
+    unit: matchInfo ? matchInfo.unit : ui.unit
+  };
+  listEl.innerHTML = list.map(function (r) { return recipeCardHTML(r, ctx); }).join('');
+}
+
+function renderListSection() {
+  var matchInfo = computeMatches(state.data, index, state.ui.query, state.ui.selectedKey, state.ui.amount, state.ui.unit);
+  renderTabs();
+  renderQuickTags();
+  renderActiveFilter(matchInfo);
+  renderSummaryAndList(matchInfo);
+  var st = document.getElementById('dataStats');
+  if (st) st.textContent = '레시피 ' + state.data.recipes.length + '개 · 표준 재료 라이브러리 ' + (state.data.ingredientLibrary || []).length + '종 · 자동 저장 켜짐';
+}
+
+/* ------------------------------------------------------------ suggestions */
+function renderSuggest() {
+  var box = document.getElementById('suggestBox');
+  if (!box) return;
+  var q = state.ui.query;
+  if (!q || norm(q) === '') { box.hidden = true; box.innerHTML = ''; return; }
+  var list = searchSuggestions(state.data, index, q);
+  if (!list.length) {
+    box.hidden = false;
+    box.innerHTML = '<div class="suggest-head">일치하는 재료가 없어요</div><div class="suggest-item"><span class="s-meta">이 단어가 들어간 재료가 라이브러리에 없어요. 새 레시피를 추가할 때 재료를 직접 입력할 수 있어요.</span></div>';
+    return;
+  }
+  var html = '<div class="suggest-head">재료 제안 — 누르면 정확히 선택돼요</div>';
+  html += list.map(function (c) {
+    return '<button type="button" class="suggest-item" role="option" data-action="pick-suggest" data-key="' + esc(c.key) + '" data-label="' + esc(c.label) + '">' +
+      '<span><span class="s-name">' + esc(c.label) + '</span><span class="s-meta">' + esc(c.group || '') + '</span></span>' +
+      '<span class="s-count' + (c.used ? '' : ' zero') + '">' + (c.used ? c.count + '개 레시피' : '레시피 없음') + '</span></button>';
+  }).join('');
+  box.hidden = false;
+  box.innerHTML = html;
+}
+function hideSuggest() {
+  var box = document.getElementById('suggestBox');
+  if (box) box.hidden = true;
+}
+
+/* ------------------------------------------------------------ detail view rendering */
+function findRecipe(id) {
+  for (var i = 0; i < state.data.recipes.length; i++) if (state.data.recipes[i].id === id) return state.data.recipes[i];
+  return null;
+}
+
+function customPanBlockHTML(which, pan) {
+  var p = pan || {};
+  var shape = p.shape === 'rect' ? 'rect' : 'round';
+  var html = '<div class="custom-pan-dims">';
+  html += '<label class="pan-field">모양<select data-pan-shape="' + which + '">' +
+    '<option value="round"' + (shape === 'round' ? ' selected' : '') + '>원형</option>' +
+    '<option value="rect"' + (shape === 'rect' ? ' selected' : '') + '>직사각/정사각</option></select></label>';
+  if (shape === 'round') {
+    html += '<label class="pan-field">지름(cm)<input type="number" inputmode="decimal" min="1" step="any" data-pan-d="' + which + '" value="' + esc(p.d != null && p.d !== '' ? p.d : 15) + '"></label>';
+  } else {
+    html += '<label class="pan-field">가로(cm)<input type="number" inputmode="decimal" min="1" step="any" data-pan-w="' + which + '" value="' + esc(p.w != null && p.w !== '' ? p.w : 20) + '"></label>';
+    html += '<label class="pan-field">세로(cm)<input type="number" inputmode="decimal" min="1" step="any" data-pan-h="' + which + '" value="' + esc(p.h != null && p.h !== '' ? p.h : 30) + '"></label>';
+  }
+  html += '</div>';
+  return html;
+}
+
+function detailControlsHTML(recipe, ss, si) {
+  var presets = [0.5, 1, 1.5, 2];
+  var manual = si.manual;
+  var isPreset = false;
+  var seg = presets.map(function (p) {
+    var act = Math.abs(manual - p) < 1e-9;
+    if (act) isPreset = true;
+    return '<button type="button" class="' + (act ? 'active' : '') + '" data-action="scale-set" data-value="' + p + '">' + p + 'x</button>';
+  }).join('');
+  var customVal = isPreset ? '' : String(manual);
+
+  var baseVal = panValueOf(ss.basePan);
+  var baseOpts = '<option value=""' + (baseVal === '' ? ' selected' : '') + ' disabled>기준 틀을 선택하세요</option>' + PANS.map(function (p) {
+    return '<option value="' + p.id + '"' + (baseVal === p.id ? ' selected' : '') + '>' + esc(p.label) + ' · ' + formatArea(panArea(p)) + '</option>';
+  }).join('') + '<option value="custom"' + (baseVal === 'custom' ? ' selected' : '') + '>직접 입력 (지름 / 가로×세로)</option>';
+
+  var tgtVal = ss.targetPanId || 'same';
+  var tgtOpts = '<option value="same"' + (tgtVal === 'same' ? ' selected' : '') + '>변환 없음 — 기준 틀 그대로</option>' + PANS.map(function (p) {
+    return '<option value="' + p.id + '"' + (tgtVal === p.id ? ' selected' : '') + '>' + esc(p.label) + ' · ' + formatArea(panArea(p)) + '</option>';
+  }).join('') + '<option value="custom"' + (tgtVal === 'custom' ? ' selected' : '') + '>직접 입력 (지름 / 가로×세로)</option>';
+
+  var h = '<div class="control-panel card-surface">';
+  h += '<div class="control-grid">';
+  h += '<div class="control-block"><div class="control-label">수동 배율 계산기</div>' +
+    '<div class="scale-row"><div class="seg">' + seg + '</div>' +
+    '<label class="custom-scale">직접 <input type="number" inputmode="decimal" step="0.05" min="0.05" placeholder="예: 1.2" data-scale-custom value="' + esc(customVal) + '"> ×</label></div>' +
+    '<div class="scale-note">버튼을 누르거나 원하는 배율을 직접 입력하세요 (예: 0.6, 1.25, 3).</div></div>';
+  h += '<div class="control-block"><div class="control-label">팬(틀) 변환 — 면적 비율로 배율 자동 계산</div>' +
+    '<div class="pan-row">' +
+    '<label class="pan-field">기준 틀 (이 레시피)<select data-pan-base>' + baseOpts + '</select></label>' +
+    '<span class="pan-arrow">→</span>' +
+    '<label class="pan-field">목표 틀<select data-pan-target>' + tgtOpts + '</select></label>' +
+    '</div>' +
+    (baseVal === 'custom' ? customPanBlockHTML('base', ss.basePan) : '') +
+    (tgtVal === 'custom' ? customPanBlockHTML('target', ss.targetCustom) : '') +
+    (recipe.basePanNote ? '<div class="scale-note">' + esc(recipe.basePanNote) + '</div>' : '') +
+    '</div>';
+  h += '</div>';
+
+  var resParts = '';
+  resParts += '<span class="pill">기준 ' + esc(panLabel(ss.basePan)) + (si.baseArea ? ' · ' + formatArea(si.baseArea) : '') + '</span>';
+  if (si.target) resParts += '<span>→</span><span class="pill">목표 ' + esc(panLabel(si.target)) + ' · ' + formatArea(si.targetArea) + '</span>';
+  resParts += '<span class="pill">틀 배율 ×' + fmtRatio(si.ratio) + '</span><span class="pill">수동 ×' + fmtRatio(si.manual) + '</span>';
+  resParts += '<span>최종 배율 <b>×' + fmtRatio(si.effective) + '</b></span>';
+  h += '<div class="scale-result"><div class="sr-main">' + resParts + '</div><button type="button" class="btn btn-sm" data-action="scale-reset">배율 초기화</button></div>';
+  if (si.warn) h += '<div class="warn-inline">⚠ ' + esc(si.warn) + '</div>';
+  h += '<div class="scale-note">재료 수량에 최종 배율이 적용됩니다' + (Math.abs(si.effective - 1) > 1e-9 ? ' — 지금 ×' + fmtRatio(si.effective) + '로 자동 변환 중' : '') + '. 공정 설명 속 숫자는 원문(1배치) 기준이에요.</div>';
+  h += '</div>';
+  return h;
+}
+
+function componentCardHTML(comp, recipe, dctx) {
+  var hits = dctx.compMatch[comp.id] || [];
+  var hitByKey = {};
+  hits.forEach(function (h) { hitByKey[h.key] = h; });
+  var slug = TYPE_SLUG[comp.type] || 'sheet';
+  var prefix = recipe.id + '|' + comp.id + '|';
+  var total = comp.ingredients.length + comp.steps.length;
+  var done = 0;
+
+  var ingHtml = '';
+  comp.ingredients.forEach(function (row) {
+    var ck = prefix + 'i|' + row.id;
+    var checked = !!dctx.checks[ck];
+    if (checked) done++;
+    var hit = hitByKey[row.key || row.name];
+    var cls = 'ing-row' + (checked ? ' checked' : '');
+    var flag = '';
+    if (hit) {
+      var vc = compVerdictClass(hit, dctx.hasAmount);
+      cls += ' hit' + (vc === 'ok' ? ' ok-hit' : vc === 'no' ? ' no-hit' : '');
+      if (dctx.hasAmount) {
+        flag = '<span class="hit-flag ' + vc + '">' + esc(vc === 'ok' ? '보유량 이하 ✓' : vc === 'no' ? (hit.verdictText || '부족') : '비교 불가') + '</span>';
+      }
+    }
+    var q = ingQtyDisplay(row, dctx.effective);
+    var note = row.note ? ' <span class="ing-note">' + esc(row.note) + '</span>' : '';
+    ingHtml += '<li class="' + cls + '"><label><input type="checkbox" data-check="' + esc(ck) + '"' + (checked ? ' checked' : '') + '>' +
+      '<span class="ing-name">' + esc(row.name) + (row.brand ? '<span class="brand-mark" title="♠ (주)퓨라토스코리아 취급 제품">♠</span>' : '') + '</span>' + note + flag +
+      '<span class="ing-qty">' + esc(q.main) + (q.orig ? ' <small class="orig">원문 ' + esc(q.orig) + '</small>' : '') + '</span></label></li>';
+  });
+
+  var stepsHtml = '';
+  comp.steps.forEach(function (s, idx) {
+    var ck = prefix + 's|' + idx;
+    var checked = !!dctx.checks[ck];
+    if (checked) done++;
+    stepsHtml += '<li class="step-row' + (checked ? ' checked' : '') + '"><label><input type="checkbox" data-check="' + esc(ck) + '"' + (checked ? ' checked' : '') + '>' +
+      '<span class="step-num">' + (idx + 1) + '</span><span class="step-text">' + esc(s) + '</span></label></li>';
+  });
+
+  var tipsHtml = (comp.tips || []).map(function (t) {
+    return '<div class="tip-box"><span class="tip-pill">TIP</span><span>' + esc(t) + '</span></div>';
+  }).join('');
+
+  var bannerHtml = '';
+  hits.forEach(function (h) {
+    if (!dctx.hasAmount) {
+      bannerHtml += '<div class="match-banner info">🔍 ' + esc(h.label) + ' ' + esc(h.amountText || '적당량') + ' 사용</div>';
+    } else if (!h.comparable) {
+      bannerHtml += '<div class="match-banner info">ℹ ' + esc(h.label) + ' ' + esc(h.amountText || '적당량') + ' — ' + esc(h.note || '단위를 비교할 수 없어요') + '</div>';
+    } else if (h.ok) {
+      bannerHtml += '<div class="match-banner ok">✓ ' + esc(h.label) + ' ' + esc(h.amountText) + ' — 보유 ' + esc(fmtQty(dctx.amount)) + esc(dctx.unit) + ' 이하로 만들 수 있어요</div>';
+    } else {
+      bannerHtml += '<div class="match-banner no">✗ ' + esc(h.label) + ' ' + esc(h.amountText) + ' — ' + esc(h.verdictText || '보유량이 부족해요') + '</div>';
+    }
+  });
+
+  var memo = dctx.memos[comp.id] || '';
+  var memoHtml = '<div class="memo-box"><label for="memo-' + esc(comp.id) + '">식감 · 질감 메모 <span class="memo-state" data-memo-state="' + esc(comp.id) + '">' + (memo ? '저장됨 ✓' : '입력하면 자동 저장') + '</span></label>' +
+    '<textarea id="memo-' + esc(comp.id) + '" data-memo="' + esc(comp.id) + '" rows="2" placeholder="예: 시트 촉촉함, 크림 묵직함 — 다음엔 설탕 5g 줄여보기">' + esc(memo) + '</textarea></div>';
+
+  return '<section class="comp-card type-' + slug + (hits.length ? ' is-hit' : '') + '" id="comp-' + esc(comp.id) + '">' +
+    '<div class="comp-head"><span class="type-chip">' + esc(comp.type) + '</span><h3 class="comp-title">' + esc(comp.name) + '</h3>' +
+    '<span class="comp-count" data-comp-count="' + esc(comp.id) + '">체크 ' + done + '/' + total + '</span></div>' +
+    (comp.badges && comp.badges.length ? '<div class="comp-badges">' + comp.badges.map(function (b) { return '<span class="c-badge">' + esc(b) + '</span>'; }).join('') + '</div>' : '') +
+    bannerHtml +
+    (ingHtml ? '<ul class="ing-list">' + ingHtml + '</ul>' : '') +
+    (stepsHtml ? '<ol class="step-list">' + stepsHtml + '</ol>' : '') +
+    tipsHtml + memoHtml + '</section>';
+}
+
+function detailHTML(recipe, matchInfo) {
+  var ss = getScaleState(state, recipe);
+  var si = scaleInfo(ss);
+  var rm = matchInfo ? matchInfo.byRecipe[recipe.id] : null;
+  var dctx = {
+    effective: si.effective,
+    hasAmount: matchInfo ? matchInfo.hasAmount : false,
+    amount: matchInfo ? matchInfo.amount : 0,
+    unit: matchInfo ? matchInfo.unit : state.ui.unit,
+    recipeId: recipe.id,
+    checks: state.user.checks,
+    memos: state.user.memos,
+    compMatch: {}
+  };
+  if (rm) {
+    rm.identities.forEach(function (idn) {
+      idn.comps.forEach(function (cp) {
+        if (!dctx.compMatch[cp.compId]) dctx.compMatch[cp.compId] = [];
+        dctx.compMatch[cp.compId].push({
+          key: idn.key, label: idn.label, amountText: cp.amountText,
+          comparable: cp.comparable, ok: cp.ok,
+          verdictText: cp.verdictText, note: cp.note || idn.note || ''
+        });
+      });
+    });
+  }
+
+  var totalChecks = 0, doneChecks = 0;
+  (recipe.components || []).forEach(function (comp) {
+    (comp.ingredients || []).forEach(function (row) {
+      totalChecks++;
+      if (dctx.checks[recipe.id + '|' + comp.id + '|i|' + row.id]) doneChecks++;
+    });
+    (comp.steps || []).forEach(function (s, idx) {
+      totalChecks++;
+      if (dctx.checks[recipe.id + '|' + comp.id + '|s|' + idx]) doneChecks++;
+    });
+  });
+
+  var h = '';
+  h += '<div class="detail-top"><button type="button" class="back-btn" data-action="back">← 레시피 목록</button>' +
+    '<div class="detail-actions">' +
+    '<button type="button" class="btn btn-sm btn-ghost" data-action="print">🖨 인쇄 · PDF</button>' +
+    '<button type="button" class="btn btn-sm btn-ghost" data-action="edit-recipe" data-id="' + esc(recipe.id) + '">편집</button>' +
+    '<button type="button" class="btn btn-sm btn-danger" data-action="delete-recipe" data-id="' + esc(recipe.id) + '">삭제</button>' +
+    '</div></div>';
+
+  h += '<header class="detail-head">';
+  h += '<div class="card-top"><span class="cat-chip ' + esc(CAT_SLUG[recipe.category] || '') + '">' + esc(recipe.category) + '</span><span class="src">' + esc(recipe.source || '') + '</span></div>';
+  h += '<h1 class="detail-title">' + esc(recipe.title) + '</h1>';
+  var meta = '';
+  if (recipe.chef) meta += '<span class="dm-item"><span>Chef</span> ' + esc(recipe.chef) + '</span>';
+  if (recipe.yield) meta += '<span class="dm-item"><span>분량</span> ' + esc(recipe.yield) + '</span>';
+  meta += '<span class="dm-item"><span>기준 틀</span> ' + esc(panLabel(recipe.basePan)) + (panArea(recipe.basePan) ? ' · ' + formatArea(panArea(recipe.basePan)) : '') + '</span>';
+  var stats = recipeStats(recipe);
+  meta += '<span class="dm-item"><span>재료</span> ' + stats.ings + '종' + (stats.totalG ? ' · 약 ' + fmtQty(stats.totalG) + 'g' : '') + '</span>';
+  h += '<div class="detail-meta">' + meta + '</div>';
+  if (recipe.description) h += '<p class="detail-desc">' + esc(recipe.description) + '</p>';
+  h += highlightBadgesHTML(recipe.highlights, 0);
+  if (recipe.intro) h += '<p class="detail-intro">' + esc(recipe.intro) + '</p>';
+  h += '</header>';
+
+  h += detailControlsHTML(recipe, ss, si);
+
+  var pct = totalChecks ? Math.round(doneChecks / totalChecks * 100) : 0;
+  h += '<div class="detail-progress"><span>베이킹 체크리스트</span><div class="progress-bar"><i data-progress-bar style="width:' + pct + '%"></i></div>' +
+    '<span data-progress-text>' + doneChecks + ' / ' + totalChecks + ' 체크' + (totalChecks && doneChecks === totalChecks ? ' — 모두 완료! 🎉' : '') + '</span>' +
+    '<button type="button" class="btn-link" data-action="reset-checks" data-id="' + esc(recipe.id) + '">체크 초기화</button></div>';
+
+  if (matchInfo) {
+    var mq = matchInfo.activeInfos.map(function (a) { return a.label; }).join(', ');
+    h += '<div class="active-filter" style="margin-bottom:14px"><div class="af-main"><span>🔍 <b>' + esc(mq || state.ui.query) + '</b> 검색 필터 적용 중' +
+      (matchInfo.hasAmount ? ' · 보유 ' + esc(fmtQty(matchInfo.amount)) + esc(matchInfo.unit) + ' 이하' : '') +
+      ' — 일치하는 구성품을 강조했어요</span></div>' +
+      '<button type="button" class="btn btn-sm" data-action="clear-search">필터 지우기 ✕</button></div>';
+  }
+
+  h += '<div class="components">';
+  if (recipe.components && recipe.components.length) {
+    recipe.components.forEach(function (comp) { h += componentCardHTML(comp, recipe, dctx); });
+  } else {
+    h += '<div class="empty-state">' + EMPTY_ART + '<h3>아직 구성품이 없어요</h3><p>오른쪽 위 <b>편집</b> 버튼을 눌러 시트·크림·완성하기 등의 구성품을 추가해 보세요.</p></div>';
+  }
+  h += '</div>';
+
+  if (recipe.notes && recipe.notes.length) {
+    h += '<div class="detail-notes"><h4>참고 노트 · 원문 TIP · 제품 안내</h4><ul>' + recipe.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul></div>';
+  }
+  return h;
+}
+
+function renderDetail() {
+  var recipe = findRecipe(state.ui.detailId);
+  if (!recipe) { goList(); return; }
+  var lv = document.getElementById('listView');
+  var dv = document.getElementById('detailView');
+  if (lv) lv.hidden = true;
+  if (!dv) return;
+  dv.hidden = false;
+  var matchInfo = computeMatches(state.data, index, state.ui.query, state.ui.selectedKey, state.ui.amount, state.ui.unit);
+  dv.innerHTML = detailHTML(recipe, matchInfo);
+  if (pendingScrollComp) {
+    var target = document.getElementById('comp-' + pendingScrollComp);
+    pendingScrollComp = null;
+    if (target && target.scrollIntoView) {
+      setTimeout(function () { target.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 80);
+    }
+  }
+}
+
+function updateCompProgress(compId) {
+  var card = document.getElementById('comp-' + compId);
+  if (!card) return;
+  var boxes = card.querySelectorAll('input[type=checkbox][data-check]');
+  var done = 0;
+  for (var i = 0; i < boxes.length; i++) if (boxes[i].checked) done++;
+  var el = card.querySelector('[data-comp-count]');
+  if (el) el.textContent = '체크 ' + done + '/' + boxes.length;
+}
+function updateDetailProgress() {
+  var dv = document.getElementById('detailView');
+  if (!dv) return;
+  var boxes = dv.querySelectorAll('input[type=checkbox][data-check]');
+  var done = 0;
+  for (var i = 0; i < boxes.length; i++) if (boxes[i].checked) done++;
+  var txt = dv.querySelector('[data-progress-text]');
+  var bar = dv.querySelector('[data-progress-bar]');
+  if (txt) txt.textContent = done + ' / ' + boxes.length + ' 체크' + (boxes.length && done === boxes.length ? ' — 모두 완료! 🎉' : '');
+  if (bar) bar.style.width = (boxes.length ? Math.round(done / boxes.length * 100) : 0) + '%';
+}
+
+/* ------------------------------------------------------------ toolbar interactions */
+function savePantryFromUI() {
+  var keys = [];
+  if (state.ui.selectedKey) keys = [state.ui.selectedKey];
+  else if (norm(state.ui.query)) keys = findActiveKeys(index, state.ui.query, null);
+  if (keys.length !== 1) return;
+  var amtRaw = String(state.ui.amount == null ? '' : state.ui.amount).trim();
+  var num = parseFloat(amtRaw);
+  if (amtRaw !== '' && isFinite(num) && num >= 0) {
+    state.user.pantry[keys[0]] = { amount: num, unit: state.ui.unit === '개' ? '개' : 'g' };
+  } else if (amtRaw === '') {
+    delete state.user.pantry[keys[0]];
+  }
+  saveUser();
+  renderQuickTags();
+}
+
+function applyQuickTag(tag) {
+  state.ui.query = tag;
+  state.ui.selectedKey = null;
+  var si = document.getElementById('searchInput');
+  if (si) si.value = tag;
+  var cb = document.getElementById('searchClear');
+  if (cb) cb.hidden = false;
+  hideSuggest();
+  var keys = findActiveKeys(index, tag, null);
+  var amt = '', unit = 'g';
+  if (keys.length === 1 && state.user.pantry[keys[0]]) {
+    amt = String(state.user.pantry[keys[0]].amount);
+    unit = state.user.pantry[keys[0]].unit === '개' ? '개' : 'g';
+  }
+  state.ui.amount = amt;
+  state.ui.unit = unit;
+  var ai = document.getElementById('amountInput');
+  if (ai) ai.value = amt;
+  var us = document.getElementById('unitSelect');
+  if (us) us.value = unit;
+  renderListSection();
+}
+
+function pickSuggestion(key, label) {
+  state.ui.query = label;
+  state.ui.selectedKey = key;
+  var si = document.getElementById('searchInput');
+  if (si) si.value = label;
+  var cb = document.getElementById('searchClear');
+  if (cb) cb.hidden = false;
+  hideSuggest();
+  var p = state.user.pantry[key];
+  if (p) {
+    state.ui.amount = String(p.amount);
+    state.ui.unit = p.unit === '개' ? '개' : 'g';
+    var ai = document.getElementById('amountInput');
+    if (ai) ai.value = state.ui.amount;
+    var us = document.getElementById('unitSelect');
+    if (us) us.value = state.ui.unit;
+  }
+  renderListSection();
+}
+
+function clearSearch() {
+  state.ui.query = '';
+  state.ui.selectedKey = null;
+  state.ui.amount = '';
+  state.ui.unit = 'g';
+  var si = document.getElementById('searchInput');
+  if (si) si.value = '';
+  var ai = document.getElementById('amountInput');
+  if (ai) ai.value = '';
+  var us = document.getElementById('unitSelect');
+  if (us) us.value = 'g';
+  var cb = document.getElementById('searchClear');
+  if (cb) cb.hidden = true;
+  hideSuggest();
+  if (state.ui.view === 'detail') renderDetail();
+  else renderListSection();
+}
+
+/* ------------------------------------------------------------ scale / pan controls */
+function setScaleManual(v) {
+  var recipe = findRecipe(state.ui.detailId);
+  if (!recipe) return;
+  var ss = getScaleState(state, recipe);
+  ss.manual = (isFinite(v) && v > 0) ? v : 1;
+  state.user.scale[recipe.id] = ss;
+  saveUser();
+  renderDetail();
+}
+function resetScale() {
+  var id = state.ui.detailId;
+  if (!id) return;
+  if (state.user.scale) delete state.user.scale[id];
+  saveUser();
+  renderDetail();
+  showToast('배율과 팬 변환을 초기화했어요');
+}
+function resetChecks(id) {
+  var recipe = findRecipe(id);
+  if (!recipe) return;
+  if (typeof window !== 'undefined' && window.confirm && !window.confirm('「' + recipe.title + '」의 체크 표시를 모두 지울까요?')) return;
+  var prefix = id + '|';
+  Object.keys(state.user.checks).forEach(function (k) { if (k.indexOf(prefix) === 0) delete state.user.checks[k]; });
+  saveUser();
+  renderDetail();
+  showToast('체크를 초기화했어요');
+}
+function handlePanChange(t) {
+  var recipe = findRecipe(state.ui.detailId);
+  if (!recipe) return;
+  var ss = getScaleState(state, recipe);
+  if (t.hasAttribute('data-pan-base')) {
+    var v = t.value;
+    if (v === 'custom') {
+      var prev = resolvePan(ss.basePan);
+      ss.basePan = {
+        id: 'custom',
+        shape: (prev && prev.shape === 'rect') ? 'rect' : 'round',
+        d: (prev && prev.d) ? prev.d : 15,
+        w: (prev && prev.w) ? prev.w : 20,
+        h: (prev && prev.h) ? prev.h : 30
+      };
+    } else if (v) {
+      ss.basePan = { id: v };
+    }
+  } else if (t.hasAttribute('data-pan-target')) {
+    ss.targetPanId = t.value;
+    if (t.value === 'custom') {
+      if (!ss.targetCustom) ss.targetCustom = { shape: 'round', d: 18 };
+    }
+  } else if (t.hasAttribute('data-pan-shape')) {
+    var which = t.getAttribute('data-pan-shape');
+    var obj = which === 'base' ? ss.basePan : ss.targetCustom;
+    obj.shape = t.value === 'rect' ? 'rect' : 'round';
+    if (obj.shape === 'rect') {
+      if (!obj.w) obj.w = 20;
+      if (!obj.h) obj.h = 30;
+    } else if (!obj.d) {
+      obj.d = which === 'base' ? 15 : 18;
+    }
+    if (which === 'base') { obj.id = 'custom'; ss.basePan = obj; }
+    else { ss.targetCustom = obj; }
+  } else {
+    var attr = t.hasAttribute('data-pan-d') ? 'd' : (t.hasAttribute('data-pan-w') ? 'w' : 'h');
+    var which2 = t.getAttribute('data-pan-' + attr);
+    var obj2 = which2 === 'base' ? ss.basePan : ss.targetCustom;
+    var num = parseFloat(t.value);
+    if (isFinite(num) && num > 0) obj2[attr] = num;
+    else if (t.value === '') delete obj2[attr];
+    if (which2 === 'base') { obj2.id = 'custom'; ss.basePan = obj2; }
+    else { ss.targetCustom = obj2; }
+  }
+  state.user.scale[recipe.id] = ss;
+  saveUser();
+  renderDetail();
+}
+
+/* ------------------------------------------------------------ delete / restore */
+function confirmDelete(id) {
+  var recipe = findRecipe(id);
+  if (!recipe) return;
+  if (typeof window !== 'undefined' && window.confirm &&
+      !window.confirm('「' + recipe.title + '」 레시피를 삭제할까요?\n체크·메모도 함께 사라지며 되돌릴 수 없어요. (JSON 백업을 권장합니다)')) return;
+  deleteRecipe(id);
+}
+function deleteRecipe(id) {
+  var recipe = findRecipe(id);
+  if (!recipe) return;
+  var compIds = {};
+  (recipe.components || []).forEach(function (c) { compIds[c.id] = true; });
+  state.data.recipes = state.data.recipes.filter(function (r) { return r.id !== id; });
+  Object.keys(state.user.memos).forEach(function (k) { if (compIds[k]) delete state.user.memos[k]; });
+  Object.keys(state.user.checks).forEach(function (k) { if (k.indexOf(id + '|') === 0) delete state.user.checks[k]; });
+  if (state.user.scale) delete state.user.scale[id];
+  saveData();
+  saveUser();
+  rebuildIndex();
+  if (isModalOpen()) closeModal(true);
+  if (state.ui.view === 'detail' && state.ui.detailId === id) goList();
+  else renderListSection();
+  showToast('레시피를 삭제했어요');
+}
+function restoreDefaults() {
+  var added = 0;
+  (DEFAULT_DATA.recipes || []).forEach(function (r) {
+    var exists = false;
+    for (var i = 0; i < state.data.recipes.length; i++) if (state.data.recipes[i].id === r.id) exists = true;
+    if (!exists) { state.data.recipes.push(clone(r)); added++; }
+  });
+  state.data.ingredientLibrary = mergeLibrary(state.data.ingredientLibrary, DEFAULT_DATA.ingredientLibrary);
+  rebuildIndex();
+  saveData();
+  renderDatalist();
+  if (state.ui.view === 'detail') renderDetail();
+  else renderListSection();
+  showToast(added ? '빠진 기본 레시피 ' + added + '개를 복원했어요' : '기본 3종 레시피가 이미 모두 있어요');
+}
+
+/* ------------------------------------------------------------ export / import */
+function downloadFile(filename, content, mime) {
+  try {
+    var blob = new Blob([content], { type: mime || 'application/octet-stream' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () {
+      if (a.parentNode) a.parentNode.removeChild(a);
+      URL.revokeObjectURL(url);
+    }, 900);
+  } catch (err) {
+    showToast('이 브라우저에서는 파일 저장을 지원하지 않아요');
+  }
+}
+function exportJsonFile() {
+  var payload = {
+    format: 'baking-recipe-dashboard',
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    title: state.data.title || '나의 레시피 대시보드',
+    settings: state.data.settings,
+    libraryGroups: state.data.libraryGroups,
+    ingredientLibrary: state.data.ingredientLibrary,
+    recipes: state.data.recipes,
+    userData: { memos: state.user.memos, checks: state.user.checks, pantry: state.user.pantry, scale: state.user.scale }
+  };
+  downloadFile('my-recipes-backup-' + todayStr() + '.json', JSON.stringify(payload, null, 2), 'application/json');
+  showToast('JSON 백업을 내보냈어요 (' + state.data.recipes.length + '개 레시피)');
+}
+function exportCsvFile() {
+  var csv = buildCSV(state.data, state.user);
+  downloadFile('my-recipes-' + todayStr() + '.csv', csv, 'text/csv;charset=utf-8');
+  showToast('CSV를 내보냈어요 — 엑셀에서 바로 열 수 있어요');
+}
+function applyImported(obj) {
+  var res = validateImportData(obj, state.data.ingredientLibrary);
+  if (!res.ok) {
+    if (typeof window !== 'undefined' && window.alert) window.alert('불러오지 못했어요.\n' + res.error);
+    return;
+  }
+  var added = 0, updated = 0;
+  res.recipes.forEach(function (nr) {
+    var pos = -1;
+    for (var i = 0; i < state.data.recipes.length; i++) if (state.data.recipes[i].id === nr.id) pos = i;
+    if (pos >= 0) { state.data.recipes[pos] = nr; updated++; }
+    else { state.data.recipes.push(nr); added++; }
+  });
+  state.data.ingredientLibrary = res.library;
+  if (res.settings) state.data.settings = res.settings;
+  if (res.userData) {
+    Object.keys(res.userData.memos).forEach(function (k) { state.user.memos[k] = res.userData.memos[k]; });
+    Object.keys(res.userData.checks).forEach(function (k) { state.user.checks[k] = res.userData.checks[k]; });
+    Object.keys(res.userData.pantry).forEach(function (k) { state.user.pantry[k] = res.userData.pantry[k]; });
+    Object.keys(res.userData.scale).forEach(function (k) { state.user.scale[k] = res.userData.scale[k]; });
+  }
+  rebuildIndex();
+  saveData();
+  saveUser();
+  renderDatalist();
+  if (state.ui.view === 'detail') renderDetail();
+  else renderListSection();
+  showToast('불러왔어요 — 새 레시피 ' + added + '개 · 업데이트 ' + updated + '개');
+}
+function onImportFilePicked(e) {
+  var input = e.target;
+  var file = input.files && input.files[0];
+  if (!file) return;
+  var reader = new FileReader();
+  reader.onload = function () {
+    input.value = '';
+    var obj;
+    try {
+      obj = JSON.parse(String(reader.result).replace(/^\uFEFF/, ''));
+    } catch (err) {
+      if (window.alert) window.alert('JSON 파일을 읽지 못했어요: ' + err.message);
+      return;
+    }
+    applyImported(obj);
+  };
+  reader.onerror = function () {
+    input.value = '';
+    if (window.alert) window.alert('파일을 읽는 중 오류가 났어요.');
+  };
+  reader.readAsText(file, 'utf-8');
+}
+
+/* ------------------------------------------------------------ recipe add/edit modal */
+function isModalOpen() {
+  var m = document.getElementById('recipeModal');
+  return !!(m && !m.hidden);
+}
+function markDirty() { if (modalCtx) modalCtx.formDirty = true; }
+
+function highlightRowHTML(h) {
+  h = h || { kind: 'oven', label: '', value: '' };
+  var kind = h.kind || 'oven';
+  var opts = HL_KINDS.map(function (k) {
+    return '<option value="' + k.id + '"' + (kind === k.id ? ' selected' : '') + '>' + esc(k.label) + '</option>';
+  }).join('');
+  return '<div class="hl-row"><select class="hl-kind" aria-label="배지 종류">' + opts + '</select>' +
+    '<input class="hl-label" type="text" placeholder="라벨 (선택)" value="' + esc(h.label || '') + '">' +
+    '<input class="hl-value" type="text" placeholder="내용 — 예: 170℃ 컨벡션 · 24분" value="' + esc(h.value || '') + '">' +
+    '<button type="button" class="rm" data-action="remove-highlight" aria-label="배지 삭제">×</button></div>';
+}
+
+function ingEditRowHTML(r) {
+  r = r || { id: '', name: '', key: '', qty: null, unit: 'g', tags: [], note: '', brand: false };
+  var curUnit = r.unit || 'g';
+  var unitOpts = UNITS.map(function (u) {
+    return '<option value="' + u + '"' + (curUnit === u ? ' selected' : '') + '>' + u + '</option>';
+  }).join('');
+  return '<div class="ing-edit-row" data-ing-id="' + esc(r.id || '') + '" data-key="' + esc(r.key || '') + '" data-orig-name="' + esc(r.name || '') +
+    '" data-tags="' + esc(JSON.stringify(r.tags || [])) + '" data-brand="' + (r.brand ? '1' : '') + '" data-qty-text="' + esc(r.qtyText || '') + '">' +
+    '<input class="i-name" list="ingredientOptions" type="text" placeholder="재료 (예: 생크림)" value="' + esc(r.name || '') + '">' +
+    '<input class="i-qty" type="number" step="any" inputmode="decimal" title="비우면 적당량" placeholder="적당량" value="' + (r.qty == null ? '' : esc(r.qty)) + '">' +
+    '<select class="i-unit" aria-label="단위">' + unitOpts + '</select>' +
+    '<input class="i-note" type="text" placeholder="비고 (선택)" value="' + esc(r.note || '') + '">' +
+    '<button type="button" class="rm-ing" data-action="remove-ing" aria-label="재료 삭제">×</button></div>';
+}
+
+function compEditorHTML(c) {
+  c = c || { id: '', name: '', type: '시트/반죽', badges: [], ingredients: [], steps: [], tips: [] };
+  var typeOpts = COMP_TYPES.map(function (t) {
+    return '<option value="' + esc(t) + '"' + (c.type === t ? ' selected' : '') + '>' + esc(t) + '</option>';
+  }).join('');
+  var ings = (c.ingredients || []).map(ingEditRowHTML).join('');
+  return '<div class="comp-edit" data-comp-id="' + esc(c.id || '') + '">' +
+    '<div class="comp-edit-head"><input class="c-name" type="text" placeholder="구성품 이름 (예: 제누아즈)" value="' + esc(c.name || '') + '">' +
+    '<select class="c-type" aria-label="구성품 유형">' + typeOpts + '</select>' +
+    '<button type="button" class="rm-comp" data-action="remove-component">삭제</button></div>' +
+    '<input class="c-badge" type="text" placeholder="구성품 배지 (쉼표로 구분) — 예: 170℃ 컨벡션오븐 · 24분" value="' + esc((c.badges || []).join(', ')) + '">' +
+    '<div class="ing-edit-head"><span>재료 이름</span><span>수량</span><span>단위</span><span>비고</span><span></span></div>' +
+    '<div class="c-ings">' + ings + '</div>' +
+    '<button type="button" class="mini-btn" data-action="add-ing">＋ 재료 추가</button>' +
+    '<label class="field">공정 (한 줄에 하나씩)<textarea class="c-steps" rows="3" placeholder="줄바꿈으로 구분해 입력하세요">' + esc((c.steps || []).join('\n')) + '</textarea></label>' +
+    '<label class="field">TIP (한 줄에 하나씩)<textarea class="c-tips" rows="2" placeholder="있으면 적어주세요">' + esc((c.tips || []).join('\n')) + '</textarea></label>' +
+    '</div>';
+}
+
+function recipeFormHTML(r) {
+  var catOpts = CATEGORIES.slice(1).map(function (c) {
+    return '<option value="' + esc(c) + '"' + (r.category === c ? ' selected' : '') + '>' + esc(c) + '</option>';
+  }).join('');
+  var baseVal = panValueOf(r.basePan);
+  var baseOpts = '<option value=""' + (baseVal === '' ? ' selected' : '') + ' disabled>기준 틀을 선택하세요</option>' +
+    PANS.map(function (p) {
+      return '<option value="' + p.id + '"' + (baseVal === p.id ? ' selected' : '') + '>' + esc(p.label) + '</option>';
+    }).join('') +
+    '<option value="custom"' + (baseVal === 'custom' ? ' selected' : '') + '>직접 입력 (지름 / 가로×세로)</option>';
+
+  var hlHtml = (r.highlights || []).map(highlightRowHTML).join('');
+  var compsHtml = (r.components || []).map(compEditorHTML).join('');
+
+  var h = '';
+  h += '<div class="form-grid">';
+  h += '<label class="field">레시피 이름 *<input id="f-title" type="text" placeholder="예: 바스크 치즈 케이크" value="' + esc(r.title || '') + '"></label>';
+  h += '<label class="field">카테고리<select id="f-category">' + catOpts + '</select></label>';
+  h += '<label class="field">셰프명<input id="f-chef" type="text" placeholder="예: 김태선 / 이로" value="' + esc(r.chef || '') + '"></label>';
+  h += '<label class="field">출처 (책 · 페이지)<input id="f-source" type="text" placeholder="예: DECEMBER 2026 · p.74" value="' + esc(r.source || '') + '"></label>';
+  h += '<label class="field">완성 분량<input id="f-yield" type="text" placeholder="예: 1호(15cm) 1개 분량" value="' + esc(r.yield || '') + '"></label>';
+  h += '<label class="field">기준 틀(팬)<select id="f-basepan">' + baseOpts + '</select></label>';
+  h += '<div class="full" id="f-basepan-custom"' + (baseVal === 'custom' ? '' : ' hidden') + '>' + customPanBlockHTML('modal', r.basePan) + '</div>';
+  h += '<label class="field full">한 줄 설명<textarea id="f-desc" rows="2" placeholder="어떤 레시피인지 한두 문장으로">' + esc(r.description || '') + '</textarea></label>';
+  h += '</div>';
+  h += '<h3 class="modal-section-title">굽기 · 발효 배지 <button type="button" class="mini-btn" data-action="add-highlight">＋ 배지 추가</button></h3>';
+  h += '<div id="f-highlights">' + hlHtml + '</div>';
+  h += '<h3 class="modal-section-title">구성품 <button type="button" class="mini-btn" data-action="add-component">＋ 구성품 추가</button></h3>';
+  h += '<div id="f-components">' + compsHtml + '</div>';
+  h += '<div><button type="button" class="mini-btn" data-action="add-component">＋ 구성품 추가</button></div>';
+  return h;
+}
+
+function openRecipeModal(mode, recipeId, presetCategory) {
+  var recipe;
+  if (mode === 'edit') {
+    var found = findRecipe(recipeId);
+    if (!found) return;
+    recipe = clone(found);
+  } else {
+    var cat = presetCategory || (state.ui.category !== '전체' ? state.ui.category : '케이크');
+    recipe = {
+      id: '', title: '', category: cat, chef: '', source: '', intro: '', yield: '',
+      description: '', basePan: { id: 'round-15' }, basePanNote: '',
+      highlights: [
+        { kind: 'oven', label: '오븐', value: '' }
+      ],
+      notes: [],
+      components: [{ id: '', name: '', type: '시트/반죽', badges: [], ingredients: [{ id: '', name: '', key: '', qty: null, unit: 'g' }], steps: [], tips: [] }]
+    };
+  }
+  modalCtx = { mode: mode, recipeId: recipeId || null, formDirty: false };
+  document.getElementById('modalTitle').textContent = mode === 'edit' ? '레시피 편집' : '새 레시피 추가';
+  document.getElementById('modalDelete').hidden = mode !== 'edit';
+  var err = document.getElementById('modalError');
+  err.hidden = true;
+  err.textContent = '';
+  document.getElementById('modalFields').innerHTML = recipeFormHTML(recipe);
+  document.getElementById('recipeModal').hidden = false;
+  document.body.style.overflow = 'hidden';
+  var titleInput = document.getElementById('f-title');
+  if (titleInput) { try { titleInput.focus(); } catch (e) {} }
+}
+
+function closeModal(force) {
+  if (!isModalOpen()) return;
+  if (!force && modalCtx && modalCtx.formDirty) {
+    if (typeof window !== 'undefined' && window.confirm && !window.confirm('저장하지 않은 내용이 있어요. 그냥 닫을까요?')) return;
+  }
+  document.getElementById('recipeModal').hidden = true;
+  document.body.style.overflow = '';
+  modalCtx = null;
+}
+
+function addHighlightRow() {
+  var box = document.getElementById('f-highlights');
+  if (!box) return;
+  box.insertAdjacentHTML('beforeend', highlightRowHTML({ kind: 'oven', label: '', value: '' }));
+  markDirty();
+  var rows = box.querySelectorAll('.hl-row');
+  var last = rows[rows.length - 1];
+  var inp = last ? last.querySelector('.hl-value') : null;
+  if (inp) inp.focus();
+}
+function addCompEditor(comp) {
+  var box = document.getElementById('f-components');
+  if (!box) return;
+  box.insertAdjacentHTML('beforeend', compEditorHTML(comp || { id: '', name: '', type: '완성하기', badges: [], ingredients: [], steps: [], tips: [] }));
+  markDirty();
+  var els = box.querySelectorAll('.comp-edit');
+  var last = els[els.length - 1];
+  var inp = last ? last.querySelector('.c-name') : null;
+  if (inp) inp.focus();
+}
+function addIngRow(compEl) {
+  if (!compEl) return;
+  var box = compEl.querySelector('.c-ings');
+  if (!box) return;
+  box.insertAdjacentHTML('beforeend', ingEditRowHTML(null));
+  markDirty();
+  var rows = box.querySelectorAll('.ing-edit-row');
+  var last = rows[rows.length - 1];
+  var inp = last ? last.querySelector('.i-name') : null;
+  if (inp) inp.focus();
+}
+
+function collectRecipeFromForm() {
+  var err = document.getElementById('modalError');
+  function fail(msg) {
+    if (err) { err.textContent = msg; err.hidden = false; }
+    showToast(msg);
+    return null;
+  }
+  var title = document.getElementById('f-title').value.trim();
+  if (!title) return fail('레시피 이름을 입력해 주세요.');
+  var category = document.getElementById('f-category').value;
+  if (CATEGORIES.indexOf(category) < 0 || category === '전체') category = '케이크';
+  var baseSel = document.getElementById('f-basepan').value;
+  var basePan = null;
+  if (baseSel === 'custom') {
+    var shapeEl = document.querySelector('#f-basepan-custom [data-pan-shape]');
+    var shape = shapeEl ? shapeEl.value : 'round';
+    if (shape === 'round') {
+      var dEl = document.querySelector('#f-basepan-custom [data-pan-d]');
+      var d = dEl ? parseFloat(dEl.value) : NaN;
+      if (!(d > 0)) return fail('기준 틀의 지름(cm)을 입력해 주세요.');
+      basePan = { id: 'custom', shape: 'round', d: d };
+    } else {
+      var wEl = document.querySelector('#f-basepan-custom [data-pan-w]');
+      var hEl = document.querySelector('#f-basepan-custom [data-pan-h]');
+      var w = wEl ? parseFloat(wEl.value) : NaN;
+      var hh = hEl ? parseFloat(hEl.value) : NaN;
+      if (!(w > 0) || !(hh > 0)) return fail('기준 틀의 가로·세로(cm)를 입력해 주세요.');
+      basePan = { id: 'custom', shape: 'rect', w: w, h: hh };
+    }
+  } else if (baseSel) {
+    basePan = { id: baseSel };
+  } else {
+    return fail('기준 틀(팬)을 선택해 주세요.');
+  }
+
+  var highlights = [];
+  var hlRows = document.querySelectorAll('#f-highlights .hl-row');
+  for (var i = 0; i < hlRows.length; i++) {
+    var kindSel = hlRows[i].querySelector('.hl-kind');
+    var labIn = hlRows[i].querySelector('.hl-label');
+    var valIn = hlRows[i].querySelector('.hl-value');
+    var val = valIn ? valIn.value.trim() : '';
+    if (!val) continue;
+    var kind = kindSel ? kindSel.value : 'info';
+    var lab = labIn ? labIn.value.trim() : '';
+    if (!lab) HL_KINDS.forEach(function (k) { if (k.id === kind) lab = k.label; });
+    highlights.push({ kind: kind, label: lab, value: val });
+  }
+
+  var recipeId = modalCtx.recipeId || ('recipe-' + Date.now().toString(36));
+  var compEls = document.querySelectorAll('#f-components .comp-edit');
+  var components = [];
+  for (var ci = 0; ci < compEls.length; ci++) {
+    var ce = compEls[ci];
+    var cname = ce.querySelector('.c-name').value.trim();
+    if (!cname) return fail((ci + 1) + '번째 구성품 이름을 입력해 주세요.');
+    var cid = ce.getAttribute('data-comp-id') || (recipeId + '__c' + (ci + 1) + Math.random().toString(36).slice(2, 5));
+    var ctype = ce.querySelector('.c-type').value;
+    if (COMP_TYPES.indexOf(ctype) < 0) ctype = '완성하기';
+    var badges = (ce.querySelector('.c-badge').value || '').split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+    var ingRows = ce.querySelectorAll('.ing-edit-row');
+    var ingredients = [];
+    for (var ri = 0; ri < ingRows.length; ri++) {
+      var re = ingRows[ri];
+      var nm = re.querySelector('.i-name').value.trim();
+      if (!nm) continue;
+      var iqtyRaw = re.querySelector('.i-qty').value.trim();
+      var iqty = iqtyRaw === '' ? null : parseFloat(iqtyRaw);
+      if (iqty != null && !isFinite(iqty)) iqty = null;
+      var iunit = re.querySelector('.i-unit').value || 'g';
+      var inote = re.querySelector('.i-note').value.trim();
+      var iid = re.getAttribute('data-ing-id') || (cid + '-x' + Math.random().toString(36).slice(2, 7));
+      var origName = re.getAttribute('data-orig-name') || '';
+      var ikey = null, itags = [], ibrand = re.getAttribute('data-brand') === '1';
+      if (origName && origName === nm && re.getAttribute('data-key')) {
+        ikey = re.getAttribute('data-key');
+        try { itags = JSON.parse(re.getAttribute('data-tags') || '[]'); } catch (e2) { itags = []; }
+      } else {
+        ikey = resolveKeyFromName(nm, index.libMap);
+        var libIt = index.libMap[ikey];
+        if (libIt) {
+          var derived = [];
+          (libIt.aliases || []).forEach(function (a) { if (derived.indexOf(a) < 0) derived.push(a); });
+          itags = derived.slice(0, 6);
+        }
+        ibrand = false;
+      }
+      var row = { id: iid, name: nm, key: ikey, qty: iqty, unit: iqty == null ? '' : iunit };
+      var origQtyText = re.getAttribute('data-qty-text') || '';
+      if (iqty != null && origQtyText && origName === nm) {
+        var origQty;
+        if (origQtyText.indexOf('/') >= 0) {
+          var pr = origQtyText.split('/');
+          origQty = parseFloat(pr[0]) / parseFloat(pr[1]);
+        } else origQty = parseFloat(origQtyText);
+        if (isFinite(origQty) && Math.abs(origQty - iqty) < 1e-6) row.qtyText = origQtyText;
+      }
+      if (itags.length) row.tags = itags;
+      if (inote) row.note = inote;
+      if (ibrand) row.brand = true;
+      ingredients.push(row);
+    }
+    var steps = (ce.querySelector('.c-steps').value || '').split(/\r?\n/).map(function (s) { return s.trim(); }).filter(Boolean);
+    var tips = (ce.querySelector('.c-tips').value || '').split(/\r?\n/).map(function (s) { return s.trim(); }).filter(Boolean);
+    components.push({ id: cid, name: cname, type: ctype, badges: badges, ingredients: ingredients, steps: steps, tips: tips });
+  }
+  if (!components.length) return fail('구성품을 하나 이상 추가해 주세요.');
+
+  var recipe = {
+    id: recipeId,
+    title: title,
+    category: category,
+    chef: document.getElementById('f-chef').value.trim(),
+    source: document.getElementById('f-source').value.trim(),
+    intro: '',
+    yield: document.getElementById('f-yield').value.trim(),
+    description: document.getElementById('f-desc').value.trim(),
+    basePan: basePan,
+    basePanNote: '',
+    highlights: highlights,
+    notes: [],
+    components: components
+  };
+  if (modalCtx.mode === 'edit') {
+    var old = findRecipe(recipeId);
+    if (old) {
+      recipe.intro = old.intro || '';
+      recipe.notes = old.notes || [];
+      recipe.basePanNote = old.basePanNote || '';
+      recipe.description = recipe.description || old.description || '';
+    }
+  }
+  return recipe;
+}
+
+function saveRecipeFromForm() {
+  if (!modalCtx) return;
+  var recipe = collectRecipeFromForm();
+  if (!recipe) return;
+  var editing = modalCtx.mode === 'edit';
+  if (editing) {
+    var idx = -1;
+    for (var i = 0; i < state.data.recipes.length; i++) if (state.data.recipes[i].id === recipe.id) idx = i;
+    if (idx >= 0) state.data.recipes[idx] = recipe; else state.data.recipes.push(recipe);
+  } else {
+    state.data.recipes.push(recipe);
+  }
+  rebuildIndex();
+  saveData();
+  closeModal(true);
+  var inDetail = state.ui.view === 'detail';
+  if (inDetail) renderDetail(); else renderListSection();
+  showToast(editing ? '레시피를 수정했어요' : '새 레시피를 추가했어요 — 이제 재료 검색과 배율 계산을 쓸 수 있어요');
+}
+
+/* ------------------------------------------------------------ events */
+function onClick(e) {
+  var t = e.target;
+  if (!t || !t.closest) return;
+  if (!t.closest('.search-field') && !t.closest('#suggestBox')) hideSuggest();
+  var el = t.closest('[data-action]');
+  if (!el) return;
+  var action = el.getAttribute('data-action');
+  if (action === 'open-recipe') {
+    openDetail(el.getAttribute('data-id'), null);
+  } else if (action === 'open-comp') {
+    openDetail(el.getAttribute('data-id'), el.getAttribute('data-comp'));
+  } else if (action === 'back') {
+    goList();
+  } else if (action === 'tab') {
+    state.ui.category = el.getAttribute('data-cat') || '전체';
+    if (state.ui.view === 'detail') goList(); else renderListSection();
+  } else if (action === 'quick-tag') {
+    applyQuickTag(el.getAttribute('data-tag'));
+  } else if (action === 'clear-search') {
+    clearSearch();
+  } else if (action === 'pick-suggest') {
+    pickSuggestion(el.getAttribute('data-key'), el.getAttribute('data-label'));
+  } else if (action === 'empty-add') {
+    openRecipeModal('add', null, el.getAttribute('data-cat'));
+  } else if (action === 'edit-recipe') {
+    openRecipeModal('edit', el.getAttribute('data-id'), null);
+  } else if (action === 'delete-recipe') {
+    confirmDelete(el.getAttribute('data-id'));
+  } else if (action === 'print') {
+    if (typeof window !== 'undefined' && window.print) window.print();
+  } else if (action === 'scale-set') {
+    setScaleManual(parseFloat(el.getAttribute('data-value')));
+  } else if (action === 'scale-reset') {
+    resetScale();
+  } else if (action === 'reset-checks') {
+    resetChecks(el.getAttribute('data-id'));
+  } else if (action === 'modal-close') {
+    closeModal(false);
+  } else if (action === 'add-highlight') {
+    addHighlightRow();
+  } else if (action === 'remove-highlight') {
+    var hl = el.closest('.hl-row');
+    if (hl) hl.parentNode.removeChild(hl);
+    markDirty();
+  } else if (action === 'add-component') {
+    addCompEditor(null);
+  } else if (action === 'remove-component') {
+    var ce = el.closest('.comp-edit');
+    if (ce) ce.parentNode.removeChild(ce);
+    markDirty();
+  } else if (action === 'add-ing') {
+    addIngRow(el.closest('.comp-edit'));
+  } else if (action === 'remove-ing') {
+    var ir = el.closest('.ing-edit-row');
+    if (ir) ir.parentNode.removeChild(ir);
+    markDirty();
+  }
+}
+
+function onChange(e) {
+  var t = e.target;
+  if (!t || !t.getAttribute) return;
+  if (t.matches && t.matches('input[type=checkbox][data-check]')) {
+    var key = t.getAttribute('data-check');
+    if (t.checked) state.user.checks[key] = true;
+    else delete state.user.checks[key];
+    saveUser();
+    var row = t.closest('.ing-row, .step-row');
+    if (row) row.classList.toggle('checked', t.checked);
+    var card = t.closest('.comp-card');
+    if (card && card.id && card.id.indexOf('comp-') === 0) {
+      updateCompProgress(card.id.slice(5));
+    }
+    updateDetailProgress();
+    return;
+  }
+  if (t.id === 'unitSelect') {
+    state.ui.unit = t.value === '개' ? '개' : 'g';
+    savePantryFromUI();
+    renderListSection();
+    return;
+  }
+  if (t.matches && t.matches('input[data-scale-custom]')) {
+    var v = parseFloat(t.value);
+    if (!isFinite(v) || v <= 0) {
+      showToast('배율은 0보다 큰 숫자로 입력해 주세요');
+      renderDetail();
+      return;
+    }
+    setScaleManual(v);
+    return;
+  }
+  if (t.matches && t.matches('[data-pan-base],[data-pan-target],[data-pan-shape],[data-pan-d],[data-pan-w],[data-pan-h]')) {
+    handlePanChange(t);
+    return;
+  }
+  if (t.id === 'f-basepan') {
+    var box = document.getElementById('f-basepan-custom');
+    if (box) box.hidden = t.value !== 'custom';
+    markDirty();
+    return;
+  }
+  if (t.closest && t.closest('#recipeModal')) markDirty();
+}
+
+function onInput(e) {
+  var t = e.target;
+  if (!t || !t.getAttribute) return;
+  if (t.id === 'searchInput') {
+    state.ui.query = t.value;
+    state.ui.selectedKey = null;
+    state.ui.suggestOpen = true;
+    var cb = document.getElementById('searchClear');
+    if (cb) cb.hidden = !t.value;
+    renderSuggest();
+    savePantryFromUI();
+    renderListSection();
+    return;
+  }
+  if (t.id === 'amountInput') {
+    state.ui.amount = t.value;
+    savePantryFromUI();
+    renderListSection();
+    return;
+  }
+  if (t.matches && t.matches('textarea[data-memo]')) {
+    var compId = t.getAttribute('data-memo');
+    state.user.memos[compId] = t.value;
+    clearTimeout(memoTimer);
+    memoTimer = setTimeout(function () {
+      saveUser();
+      var ind = document.querySelector('[data-memo-state="' + compId + '"]');
+      if (ind) ind.textContent = t.value ? '저장됨 ✓' : '입력하면 자동 저장';
+    }, 280);
+    return;
+  }
+  if (t.closest && t.closest('#recipeModal')) markDirty();
+}
+
+function bindEvents() {
+  document.addEventListener('click', onClick);
+  document.addEventListener('change', onChange);
+  document.addEventListener('input', onInput);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      hideSuggest();
+      if (isModalOpen()) closeModal(false);
+    }
+  });
+  var si = document.getElementById('searchInput');
+  if (si) {
+    si.addEventListener('focus', function () {
+      if (state.ui.query) { state.ui.suggestOpen = true; renderSuggest(); }
+    });
+  }
+  var sc = document.getElementById('searchClear');
+  if (sc) sc.addEventListener('click', clearSearch);
+  var addBtn = document.getElementById('btnAddRecipe');
+  if (addBtn) addBtn.addEventListener('click', function () { openRecipeModal('add', null, null); });
+  var ej = document.getElementById('btnExportJson');
+  if (ej) ej.addEventListener('click', exportJsonFile);
+  var ec = document.getElementById('btnExportCsv');
+  if (ec) ec.addEventListener('click', exportCsvFile);
+  var bi = document.getElementById('btnImport');
+  if (bi) bi.addEventListener('click', function () { var f = document.getElementById('importFile'); if (f) f.click(); });
+  var ifile = document.getElementById('importFile');
+  if (ifile) ifile.addEventListener('change', onImportFilePicked);
+  var rd = document.getElementById('btnRestoreDefaults');
+  if (rd) rd.addEventListener('click', restoreDefaults);
+  var ms = document.getElementById('modalSave');
+  if (ms) ms.addEventListener('click', saveRecipeFromForm);
+  var md = document.getElementById('modalDelete');
+  if (md) md.addEventListener('click', function () {
+    if (modalCtx && modalCtx.recipeId) confirmDelete(modalCtx.recipeId);
+  });
+  if (typeof window !== 'undefined' && window.addEventListener) {
+    window.addEventListener('hashchange', function () {
+      if (!isModalOpen()) applyRoute();
+    });
+  }
+}
+
+function init() {
+  loadState();
+  bindEvents();
+  renderDatalist();
+  applyRoute();
+}
+
+if (typeof document !== 'undefined' && document.addEventListener) {
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+}
+
+/* 테스트에서 내부 함수에 접근할 수 있도록 노출 (실사용에는 영향 없음) */
+if (typeof globalThis !== 'undefined') {
+  globalThis.__RECIPE_APP__ = {
+    setTestState: function (st) { state = st; index = buildIndex(st.data); },
+    makeTestState: function () {
+      return { data: clone(DEFAULT_DATA), user: defaultUser(), ui: defaultUI() };
+    },
+    defaultUI: defaultUI,
+    defaultUser: defaultUser,
+    norm: norm,
+    fmtQty: fmtQty,
+    fmtRatio: fmtRatio,
+    panArea: panArea,
+    resolvePan: resolvePan,
+    panLabel: panLabel,
+    buildIndex: buildIndex,
+    findActiveKeys: findActiveKeys,
+    searchSuggestions: searchSuggestions,
+    computeMatches: computeMatches,
+    scaleInfo: scaleInfo,
+    getScaleState: getScaleState,
+    defaultScaleState: defaultScaleState,
+    recipeStats: recipeStats,
+    ingQtyDisplay: ingQtyDisplay,
+    buildCSV: buildCSV,
+    validateImportData: validateImportData,
+    normalizeRecipe: normalizeRecipe,
+    resolveKeyFromName: resolveKeyFromName,
+    libraryNameSuggestions: libraryNameSuggestions,
+    highlightBadgesHTML: highlightBadgesHTML,
+    recipeCardHTML: recipeCardHTML,
+    matchBoxHTML: matchBoxHTML,
+    detailHTML: detailHTML,
+    componentCardHTML: componentCardHTML,
+    emptyStateHTML: emptyStateHTML,
+    renderActiveFilter: renderActiveFilter,
+    applyQuickTag: applyQuickTag,
+    pickSuggestion: pickSuggestion,
+    clearSearch: clearSearch
+  };
+}
+
+})();
+
+</script>
+</body>
+</html>
