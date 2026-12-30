@@ -1,0 +1,3644 @@
+{
+ "format": "baking-photo-index",
+ "version": 1,
+ "generatedAt": "2026-12-31",
+ "folder": {
+  "name": "베이킹",
+  "id": "1JKJYkYkCROFyVH-gO7mpigrEwdgusdjI",
+  "url": "https://drive.google.com/drive/folders/1JKJYkYkCROFyVH-gO7mpigrEwdgusdjI"
+ },
+ "summary": {
+  "uploadedFiles": 444,
+  "duplicateNameFiles": 86,
+  "uniquePhotos": 358,
+  "byExt": {
+   "heic": 327,
+   "jpg": 16,
+   "png": 15
+  },
+  "transcribedPhotos": 20,
+  "pendingPhotos": 338,
+  "recipesFromDrive": 21
+ },
+ "photos": [
+  {
+   "name": "IMG_0310.HEIC",
+   "fileId": "19MIuCV1PxZNhbHNvlIluV-egCzyK2q54",
+   "ext": "heic",
+   "bytes": 1805366,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/19MIuCV1PxZNhbHNvlIluV-egCzyK2q54/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0671.HEIC",
+   "fileId": "1SPuA38On38rq3t9BS-Ao7jjCxZxjXIf6",
+   "ext": "heic",
+   "bytes": 2121562,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1SPuA38On38rq3t9BS-Ao7jjCxZxjXIf6/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0672.HEIC",
+   "fileId": "1YzfsEOjBbMG6NkVpwDd8BkLl_qETbvRK",
+   "ext": "heic",
+   "bytes": 2281305,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1YzfsEOjBbMG6NkVpwDd8BkLl_qETbvRK/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0673.HEIC",
+   "fileId": "1eeNQvOlZRUQzcbjJtTMj_x_b4jw5UZDJ",
+   "ext": "heic",
+   "bytes": 2840638,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1eeNQvOlZRUQzcbjJtTMj_x_b4jw5UZDJ/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0674.HEIC",
+   "fileId": "1gGI1ftwzHM100AYsJAdKoSSABNj5Hn1w",
+   "ext": "heic",
+   "bytes": 2327275,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1gGI1ftwzHM100AYsJAdKoSSABNj5Hn1w/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0675.HEIC",
+   "fileId": "1UWpb3CO8-wXnQM2YwwooBpxjACkvLreR",
+   "ext": "heic",
+   "bytes": 2515262,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1UWpb3CO8-wXnQM2YwwooBpxjACkvLreR/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0676.HEIC",
+   "fileId": "1Bu3sKDhBbiSQV9z2S5vWNLtodtBJIKuI",
+   "ext": "heic",
+   "bytes": 2846158,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Bu3sKDhBbiSQV9z2S5vWNLtodtBJIKuI/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0677.HEIC",
+   "fileId": "1eY78fg2J_XbPY3c8MnNCpgrW27h7feVI",
+   "ext": "heic",
+   "bytes": 2519364,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1eY78fg2J_XbPY3c8MnNCpgrW27h7feVI/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0678.HEIC",
+   "fileId": "1YMMjF4Y4eDXaRaL0HQwXFtg3MTiKvB1b",
+   "ext": "heic",
+   "bytes": 2928449,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1YMMjF4Y4eDXaRaL0HQwXFtg3MTiKvB1b/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0679.HEIC",
+   "fileId": "1e6bfIcKjK5js5BAqtEfFzQzWecx1GV2P",
+   "ext": "heic",
+   "bytes": 2692482,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1e6bfIcKjK5js5BAqtEfFzQzWecx1GV2P/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0680.HEIC",
+   "fileId": "1KrJY-puO_zM6dy9eW_cUG4v_UoAvT7ae",
+   "ext": "heic",
+   "bytes": 2429474,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1KrJY-puO_zM6dy9eW_cUG4v_UoAvT7ae/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0681.HEIC",
+   "fileId": "1y-3kqEeC7EfljrDGu0X4rePipAjWFmll",
+   "ext": "heic",
+   "bytes": 2799305,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1y-3kqEeC7EfljrDGu0X4rePipAjWFmll/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0682.HEIC",
+   "fileId": "1G-r-iVglUi0IyG078CgApJ7uColFHDJb",
+   "ext": "heic",
+   "bytes": 2866355,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1G-r-iVglUi0IyG078CgApJ7uColFHDJb/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0683.HEIC",
+   "fileId": "1qBykw5PwbgKrNjfiwl1b3h8u_F8woNU7",
+   "ext": "heic",
+   "bytes": 2735630,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1qBykw5PwbgKrNjfiwl1b3h8u_F8woNU7/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0684.HEIC",
+   "fileId": "1LTTYrHwTVSlZ97t1Oq9gOAmZni1nrG_-",
+   "ext": "heic",
+   "bytes": 2377347,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1LTTYrHwTVSlZ97t1Oq9gOAmZni1nrG_-/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0685.HEIC",
+   "fileId": "1WErjTLbWV9EGLXEVFDcSuutMKFwElqj3",
+   "ext": "heic",
+   "bytes": 2662721,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1WErjTLbWV9EGLXEVFDcSuutMKFwElqj3/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0686.HEIC",
+   "fileId": "1ugApo9fzdycajGqfvXgyfLHbxgo85WBz",
+   "ext": "heic",
+   "bytes": 2666939,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1ugApo9fzdycajGqfvXgyfLHbxgo85WBz/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0687.HEIC",
+   "fileId": "1aBy6xb3cw0TXMGfBjOpyA0pEjsfHwziH",
+   "ext": "heic",
+   "bytes": 2485910,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1aBy6xb3cw0TXMGfBjOpyA0pEjsfHwziH/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0733.HEIC",
+   "fileId": "11vKWM8PTcRDxTWWMFAO0i2TCfr-sjbvu",
+   "ext": "heic",
+   "bytes": 1887686,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/11vKWM8PTcRDxTWWMFAO0i2TCfr-sjbvu/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0734.HEIC",
+   "fileId": "19qXh6FC-NYHThaL3Hr2i0uia_xZ9Atjc",
+   "ext": "heic",
+   "bytes": 1931578,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/19qXh6FC-NYHThaL3Hr2i0uia_xZ9Atjc/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0735.HEIC",
+   "fileId": "1qZIzcuKvf4-pv4_mLM4WQRFUmXFE238C",
+   "ext": "heic",
+   "bytes": 1902798,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1qZIzcuKvf4-pv4_mLM4WQRFUmXFE238C/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0736.HEIC",
+   "fileId": "19BiLRyaMZ0vJPjas2VBmBZL5KRLK-B2B",
+   "ext": "heic",
+   "bytes": 1952355,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/19BiLRyaMZ0vJPjas2VBmBZL5KRLK-B2B/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0737.HEIC",
+   "fileId": "1MpAtpf3gch_pGWSN3Dc3HCv7cucXjTwQ",
+   "ext": "heic",
+   "bytes": 1948942,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1MpAtpf3gch_pGWSN3Dc3HCv7cucXjTwQ/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0738.HEIC",
+   "fileId": "1f4rh5_T7O0pGLIwb9B5N5yIw0KFSbBXB",
+   "ext": "heic",
+   "bytes": 1998733,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1f4rh5_T7O0pGLIwb9B5N5yIw0KFSbBXB/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0739.HEIC",
+   "fileId": "1fdu9gNXcvqus3dby5KVPikG5sc3gPVNw",
+   "ext": "heic",
+   "bytes": 2048078,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1fdu9gNXcvqus3dby5KVPikG5sc3gPVNw/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0740.HEIC",
+   "fileId": "1qtpN-jJIdnlJ5YNF6mviIGTRyi_0gB0D",
+   "ext": "heic",
+   "bytes": 2279835,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1qtpN-jJIdnlJ5YNF6mviIGTRyi_0gB0D/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0741.HEIC",
+   "fileId": "197thiToguVXrhst2lubdJWoU4pn3gInk",
+   "ext": "heic",
+   "bytes": 2227489,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/197thiToguVXrhst2lubdJWoU4pn3gInk/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0742.HEIC",
+   "fileId": "1JrsfxBaxS-H-Xw2S2LLZj5CE65gNLqHT",
+   "ext": "heic",
+   "bytes": 1870441,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1JrsfxBaxS-H-Xw2S2LLZj5CE65gNLqHT/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0743.HEIC",
+   "fileId": "19a2T8Tq1d0suZ_fxcIZnvM2O14Pb87-5",
+   "ext": "heic",
+   "bytes": 1972891,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/19a2T8Tq1d0suZ_fxcIZnvM2O14Pb87-5/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0744.HEIC",
+   "fileId": "1rPAdh8P4HsoE1ciTpd4qXlwboEQRtb9v",
+   "ext": "heic",
+   "bytes": 1897898,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1rPAdh8P4HsoE1ciTpd4qXlwboEQRtb9v/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0745.HEIC",
+   "fileId": "1pc43RUAnRpOpYYy-SxZQeoKugVKouO1P",
+   "ext": "heic",
+   "bytes": 2144226,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1pc43RUAnRpOpYYy-SxZQeoKugVKouO1P/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0746.HEIC",
+   "fileId": "1q9Zz6ADpanEZ7yZWMnnm_BYddRbIY735",
+   "ext": "heic",
+   "bytes": 2080821,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1q9Zz6ADpanEZ7yZWMnnm_BYddRbIY735/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0747.HEIC",
+   "fileId": "1BRaVxLOM2_GtF_9QO3rfTDwkYnoVRmdh",
+   "ext": "heic",
+   "bytes": 1912590,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1BRaVxLOM2_GtF_9QO3rfTDwkYnoVRmdh/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0748.HEIC",
+   "fileId": "1hoDdcI2sgpPx13i5-6A8ZSS6gas6_X-c",
+   "ext": "heic",
+   "bytes": 1919347,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1hoDdcI2sgpPx13i5-6A8ZSS6gas6_X-c/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0749.HEIC",
+   "fileId": "1g2USFuA4hzBma9hdYY2XmOmNQITcbHrh",
+   "ext": "heic",
+   "bytes": 2459904,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1g2USFuA4hzBma9hdYY2XmOmNQITcbHrh/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_0750.HEIC",
+   "fileId": "1zhLMKeb_4b_jVSHBoz-wXioxiuMmlIkz",
+   "ext": "heic",
+   "bytes": 2159906,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1zhLMKeb_4b_jVSHBoz-wXioxiuMmlIkz/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1052.HEIC",
+   "fileId": "1OeVY7cTQOtiOy1plc5bhFq7_5_xKkucK",
+   "ext": "heic",
+   "bytes": 1525663,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1OeVY7cTQOtiOy1plc5bhFq7_5_xKkucK/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1vZPOema79_d2VKry0OP46KeIqLOhcS2u"
+   ]
+  },
+  {
+   "name": "IMG_1053.HEIC",
+   "fileId": "1kuo_Lb5mgYbfUAG7FAjG0MugeDSiGO9j",
+   "ext": "heic",
+   "bytes": 1646357,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1kuo_Lb5mgYbfUAG7FAjG0MugeDSiGO9j/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1BR-rTCIo102A3m_NWiiz1Y3-g7--CGmP"
+   ]
+  },
+  {
+   "name": "IMG_1054.HEIC",
+   "fileId": "1mL3qjmISMQ9KD-FcIiIfoIo4GKL2ZOrZ",
+   "ext": "heic",
+   "bytes": 1652075,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1mL3qjmISMQ9KD-FcIiIfoIo4GKL2ZOrZ/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1hM27X9R35L9hc1J7neRtjPeL6gMFDpSM"
+   ]
+  },
+  {
+   "name": "IMG_1055.HEIC",
+   "fileId": "158Kivn8Zozyp3xzl4a6zSfQAIRiIGdzX",
+   "ext": "heic",
+   "bytes": 1724138,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/158Kivn8Zozyp3xzl4a6zSfQAIRiIGdzX/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1zhIrcFPqJJEt7vGnYhWL2SQsNt_u4qjE"
+   ]
+  },
+  {
+   "name": "IMG_1056.HEIC",
+   "fileId": "1jPGERBi0MVERVSoW7QbTGl6_bRDVzHOn",
+   "ext": "heic",
+   "bytes": 1308868,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1jPGERBi0MVERVSoW7QbTGl6_bRDVzHOn/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1xDJkwLSUhhu7qqRetbaxHmN_0JMIP94w"
+   ]
+  },
+  {
+   "name": "IMG_1057.HEIC",
+   "fileId": "18gEzYKqNsms404tWKshIsQ2DhtTf8lAw",
+   "ext": "heic",
+   "bytes": 1798754,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/18gEzYKqNsms404tWKshIsQ2DhtTf8lAw/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1dCrzfMCqsMuCh90zRWJrlJz-NaV7Zmvi"
+   ]
+  },
+  {
+   "name": "IMG_1058.HEIC",
+   "fileId": "1IkRQXAGnu7dkvDq7MWW1zllZ22IogXVt",
+   "ext": "heic",
+   "bytes": 1475397,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1IkRQXAGnu7dkvDq7MWW1zllZ22IogXVt/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1ZGdrNQCWsoPvyPmQfdJ55h6aTSjFwKlm"
+   ]
+  },
+  {
+   "name": "IMG_1059.HEIC",
+   "fileId": "1sicvlS9bCIOf_9tugfIJSWB-8ye-zZO2",
+   "ext": "heic",
+   "bytes": 1626679,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1sicvlS9bCIOf_9tugfIJSWB-8ye-zZO2/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1FjpFdcIA7dU59DwA3t6A5zYaqD6wbuzA"
+   ]
+  },
+  {
+   "name": "IMG_1060.HEIC",
+   "fileId": "1sW6BNwT8fKbLAv8U-qomHtm7isL3MCoI",
+   "ext": "heic",
+   "bytes": 1527719,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1sW6BNwT8fKbLAv8U-qomHtm7isL3MCoI/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1uqPyFijB345IcapWoXAT3sSRiiXMwDXI"
+   ]
+  },
+  {
+   "name": "IMG_1061.HEIC",
+   "fileId": "1wxK8COl4eXlDDHKnUKQ7xb_BP5rNOr_Z",
+   "ext": "heic",
+   "bytes": 1442297,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1wxK8COl4eXlDDHKnUKQ7xb_BP5rNOr_Z/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "18Q3plus2Hxs4UtHvGrf3QeS8E8JDD1D3"
+   ]
+  },
+  {
+   "name": "IMG_1062.HEIC",
+   "fileId": "1P9BOw4IeaZqdM8ewi_f1zBVE5kAlq2uq",
+   "ext": "heic",
+   "bytes": 1568525,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1P9BOw4IeaZqdM8ewi_f1zBVE5kAlq2uq/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1qp6ic2lmEcfsR6IWqcGeTrdd9PJgcLES"
+   ]
+  },
+  {
+   "name": "IMG_1063.HEIC",
+   "fileId": "1rxwTv3rKoE5LziexDhXEq1l5XrHq4KY5",
+   "ext": "heic",
+   "bytes": 1720894,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1rxwTv3rKoE5LziexDhXEq1l5XrHq4KY5/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1HWgtNmioHEsboGEhSw4gAWfgFtAdpzr8"
+   ]
+  },
+  {
+   "name": "IMG_1064.HEIC",
+   "fileId": "1-7BQSVEAbv-ztHi7kh-CPWUpeIk1RYQf",
+   "ext": "heic",
+   "bytes": 1350582,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1-7BQSVEAbv-ztHi7kh-CPWUpeIk1RYQf/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "14jRgYNb4WW8XY26LMEqMYb06snFU2lk9"
+   ]
+  },
+  {
+   "name": "IMG_1767.HEIC",
+   "fileId": "1Pp2xbXhXiMboD1UKBPvDcrOKmdWiTOuz",
+   "ext": "heic",
+   "bytes": 3337314,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Pp2xbXhXiMboD1UKBPvDcrOKmdWiTOuz/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1768.HEIC",
+   "fileId": "1Nq45fGBDmVtp0c-00a2PombJZbq0J_Em",
+   "ext": "heic",
+   "bytes": 3574815,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Nq45fGBDmVtp0c-00a2PombJZbq0J_Em/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1769.HEIC",
+   "fileId": "19J921lDOGr2MJE47RhgB8B45I2W94HR-",
+   "ext": "heic",
+   "bytes": 3638743,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/19J921lDOGr2MJE47RhgB8B45I2W94HR-/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1770.HEIC",
+   "fileId": "1Scy2hTpzNi_KhZ8maggDBNMPsi63HTCB",
+   "ext": "heic",
+   "bytes": 3290143,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Scy2hTpzNi_KhZ8maggDBNMPsi63HTCB/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1771.HEIC",
+   "fileId": "1aw82Ezdgh3OEDhVLfivAQOQRZ1PmjyNi",
+   "ext": "heic",
+   "bytes": 3833727,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1aw82Ezdgh3OEDhVLfivAQOQRZ1PmjyNi/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1779.HEIC",
+   "fileId": "1NZtLZf9PmGpnEOKyYViwB3AHfPrddu-5",
+   "ext": "heic",
+   "bytes": 3594423,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1NZtLZf9PmGpnEOKyYViwB3AHfPrddu-5/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1780.HEIC",
+   "fileId": "1Air6UDYHKRZ-bIr0_V-qlfoERjShWSH-",
+   "ext": "heic",
+   "bytes": 3091377,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Air6UDYHKRZ-bIr0_V-qlfoERjShWSH-/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1781.HEIC",
+   "fileId": "1KTd_mgpbWR-11LQUo2poHfGb78wpc-Qt",
+   "ext": "heic",
+   "bytes": 3081329,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1KTd_mgpbWR-11LQUo2poHfGb78wpc-Qt/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1782.HEIC",
+   "fileId": "1dhz7rU76fzauVIFhCsTAyYRs28qvGBMl",
+   "ext": "heic",
+   "bytes": 3914814,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1dhz7rU76fzauVIFhCsTAyYRs28qvGBMl/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1783.HEIC",
+   "fileId": "1GKom3WJu6-7NWIBJuYWTVc9S9OV2arKu",
+   "ext": "heic",
+   "bytes": 2393413,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1GKom3WJu6-7NWIBJuYWTVc9S9OV2arKu/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1784.HEIC",
+   "fileId": "1hm5B8nj_o8t6kLP54toknZdTQsyzjiyQ",
+   "ext": "heic",
+   "bytes": 3415830,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1hm5B8nj_o8t6kLP54toknZdTQsyzjiyQ/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1785.HEIC",
+   "fileId": "1pKmAU9sXfeKg7D905C3n15K0239trXkL",
+   "ext": "heic",
+   "bytes": 4446672,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1pKmAU9sXfeKg7D905C3n15K0239trXkL/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1786.HEIC",
+   "fileId": "1Ura4L_dmxCdR7JppO0e4NbSCYccXQWRS",
+   "ext": "heic",
+   "bytes": 3862865,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Ura4L_dmxCdR7JppO0e4NbSCYccXQWRS/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1787.HEIC",
+   "fileId": "1Wil8VtKRLxpXc0yz3rwcNU5tUqQjIrmg",
+   "ext": "heic",
+   "bytes": 3135930,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Wil8VtKRLxpXc0yz3rwcNU5tUqQjIrmg/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1788.HEIC",
+   "fileId": "1KTh8pW9sMZIGvM-tWrRpTa3iuODOYDO9",
+   "ext": "heic",
+   "bytes": 4013357,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1KTh8pW9sMZIGvM-tWrRpTa3iuODOYDO9/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1877.JPG",
+   "fileId": "14NggzeYMdVjaNCLrY-7KAxjGXABU31ow",
+   "ext": "jpg",
+   "bytes": 1622582,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/14NggzeYMdVjaNCLrY-7KAxjGXABU31ow/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1882.JPG",
+   "fileId": "1Yh6qCu73J1RyXReXKleaCTHxyc9vh9pl",
+   "ext": "jpg",
+   "bytes": 1643738,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Yh6qCu73J1RyXReXKleaCTHxyc9vh9pl/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1883.JPG",
+   "fileId": "1R6s6LoWAINuCcHiEStjtrrKbCq2o0AcF",
+   "ext": "jpg",
+   "bytes": 1579998,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1R6s6LoWAINuCcHiEStjtrrKbCq2o0AcF/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1884.JPG",
+   "fileId": "1N7w4fFr-2sHKEJVXu1Pbr5zWKi-A3iEQ",
+   "ext": "jpg",
+   "bytes": 1624918,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1N7w4fFr-2sHKEJVXu1Pbr5zWKi-A3iEQ/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1887.JPG",
+   "fileId": "1Jhxn02WBfDA5vOXddc1-TP4Z52LwMJhC",
+   "ext": "jpg",
+   "bytes": 1685631,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Jhxn02WBfDA5vOXddc1-TP4Z52LwMJhC/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1889.JPG",
+   "fileId": "16k0tNdpxGNn_lG5Pjre5FBXPJ0KdRPSB",
+   "ext": "jpg",
+   "bytes": 1583964,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/16k0tNdpxGNn_lG5Pjre5FBXPJ0KdRPSB/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1891.JPG",
+   "fileId": "14LxPR8d5DjqmuyP_SzpApbuUflOAkEpQ",
+   "ext": "jpg",
+   "bytes": 1706898,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/14LxPR8d5DjqmuyP_SzpApbuUflOAkEpQ/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1892.JPG",
+   "fileId": "1vaxZpVryYKI53qnXN3B5mq2a5y_F58M4",
+   "ext": "jpg",
+   "bytes": 1707532,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1vaxZpVryYKI53qnXN3B5mq2a5y_F58M4/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1896.JPG",
+   "fileId": "17Dh7awT2dPL0ljLg3EjiDAqlcJ9UdrGG",
+   "ext": "jpg",
+   "bytes": 1583751,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/17Dh7awT2dPL0ljLg3EjiDAqlcJ9UdrGG/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1898.JPG",
+   "fileId": "1tyb6okT7wwoXpnWhwOOSRPKhjRGJ3VdS",
+   "ext": "jpg",
+   "bytes": 1379118,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1tyb6okT7wwoXpnWhwOOSRPKhjRGJ3VdS/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1899.JPG",
+   "fileId": "1YrqIBt7k18Q85bqwC7Pg3IYhNJHPnvfM",
+   "ext": "jpg",
+   "bytes": 1535988,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1YrqIBt7k18Q85bqwC7Pg3IYhNJHPnvfM/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1900.JPG",
+   "fileId": "1HGqwR9dDXZFu59sUL76zA3hAuOsCxJul",
+   "ext": "jpg",
+   "bytes": 1457506,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1HGqwR9dDXZFu59sUL76zA3hAuOsCxJul/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1901.JPG",
+   "fileId": "1CgyKESU0X5QvXVBt0I6Bv6AHmY3W0vUc",
+   "ext": "jpg",
+   "bytes": 1690510,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1CgyKESU0X5QvXVBt0I6Bv6AHmY3W0vUc/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1903.JPG",
+   "fileId": "1e5H0yCdUlYW-dYN2akMxtw0pVlhEjkIA",
+   "ext": "jpg",
+   "bytes": 1714891,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1e5H0yCdUlYW-dYN2akMxtw0pVlhEjkIA/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1916.JPG",
+   "fileId": "1ZxcuS2H1Kv700vn15OugTTjwV-I7S_rb",
+   "ext": "jpg",
+   "bytes": 1497092,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1ZxcuS2H1Kv700vn15OugTTjwV-I7S_rb/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_1918.JPG",
+   "fileId": "1jfnglkgfJIw69cOLowpAmn_QGm54SG55",
+   "ext": "jpg",
+   "bytes": 1500437,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1jfnglkgfJIw69cOLowpAmn_QGm54SG55/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2402.HEIC",
+   "fileId": "1PkmSv2bFt9oW2M9AAuUaeHMwWktW3XSZ",
+   "ext": "heic",
+   "bytes": 2392734,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1PkmSv2bFt9oW2M9AAuUaeHMwWktW3XSZ/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2403.HEIC",
+   "fileId": "1P6N3Wxz8kRarKhZwYwVOabiTZ7t-sVGX",
+   "ext": "heic",
+   "bytes": 2558089,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1P6N3Wxz8kRarKhZwYwVOabiTZ7t-sVGX/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2404.HEIC",
+   "fileId": "1SezAGlZNIZH3cezdt7Y8AaMXkLI7qvjp",
+   "ext": "heic",
+   "bytes": 2221178,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1SezAGlZNIZH3cezdt7Y8AaMXkLI7qvjp/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2405.HEIC",
+   "fileId": "1G-4uOI_AWnJq1oYMiyg8t13q7QFWhymP",
+   "ext": "heic",
+   "bytes": 2289188,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1G-4uOI_AWnJq1oYMiyg8t13q7QFWhymP/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2406.HEIC",
+   "fileId": "14Glgl8Ep0NugcIK4u63AB17yuhusAq0x",
+   "ext": "heic",
+   "bytes": 2026433,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/14Glgl8Ep0NugcIK4u63AB17yuhusAq0x/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2480.HEIC",
+   "fileId": "1AJekqr-CFJXlGZkrRUCWzZqO5coAC5q5",
+   "ext": "heic",
+   "bytes": 2626703,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1AJekqr-CFJXlGZkrRUCWzZqO5coAC5q5/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2481.HEIC",
+   "fileId": "10GA18YAzI9q8V6Xh72n0FIJw_YGZou7y",
+   "ext": "heic",
+   "bytes": 2615486,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/10GA18YAzI9q8V6Xh72n0FIJw_YGZou7y/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2482.HEIC",
+   "fileId": "1UrP_bgWnarv4dLTQmr1A5dz5B9CY19aD",
+   "ext": "heic",
+   "bytes": 2598780,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1UrP_bgWnarv4dLTQmr1A5dz5B9CY19aD/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2483.HEIC",
+   "fileId": "1CiOqSKBgvYbiidix7RNtGXnynXH9Q06g",
+   "ext": "heic",
+   "bytes": 2975883,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1CiOqSKBgvYbiidix7RNtGXnynXH9Q06g/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2484.HEIC",
+   "fileId": "1YoiuFmtAqQgbutSQ_Xu5eksymltP1aQW",
+   "ext": "heic",
+   "bytes": 2991835,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1YoiuFmtAqQgbutSQ_Xu5eksymltP1aQW/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2485.HEIC",
+   "fileId": "1cDj8Y6SZv4wkngDYnpERDNPES1pGofaY",
+   "ext": "heic",
+   "bytes": 3168144,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1cDj8Y6SZv4wkngDYnpERDNPES1pGofaY/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2486.HEIC",
+   "fileId": "1EFtcWQRiDe9QWRBkRDHuTB3gxosejqtp",
+   "ext": "heic",
+   "bytes": 2533596,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1EFtcWQRiDe9QWRBkRDHuTB3gxosejqtp/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2502.HEIC",
+   "fileId": "1eDD8dZkLODkQ-uYI0oRI5oUsxZfkpPra",
+   "ext": "heic",
+   "bytes": 3131447,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1eDD8dZkLODkQ-uYI0oRI5oUsxZfkpPra/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2503.HEIC",
+   "fileId": "1vsefqO-LaopNeafZh_-nJfpFUYQJKVKR",
+   "ext": "heic",
+   "bytes": 2862641,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1vsefqO-LaopNeafZh_-nJfpFUYQJKVKR/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2504.HEIC",
+   "fileId": "12vB0l10H1Ns6xe3j_5bf0O14rvFVOVfF",
+   "ext": "heic",
+   "bytes": 2586750,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/12vB0l10H1Ns6xe3j_5bf0O14rvFVOVfF/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2505.HEIC",
+   "fileId": "11rTfnklyI88-JOmfEx-R0p4h5wxNAVej",
+   "ext": "heic",
+   "bytes": 2422598,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/11rTfnklyI88-JOmfEx-R0p4h5wxNAVej/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2506.HEIC",
+   "fileId": "1SSef0O0Mx3w84sun5FWLdVv8uExDMAOw",
+   "ext": "heic",
+   "bytes": 2270561,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1SSef0O0Mx3w84sun5FWLdVv8uExDMAOw/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2507.HEIC",
+   "fileId": "1UWtO6w8y3v5cimk_25GlTiR9C7_1JzU2",
+   "ext": "heic",
+   "bytes": 2186683,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1UWtO6w8y3v5cimk_25GlTiR9C7_1JzU2/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2508.HEIC",
+   "fileId": "1iZ0ncT1-6BkGTQah5WX12eaue-VL07Yt",
+   "ext": "heic",
+   "bytes": 2156005,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1iZ0ncT1-6BkGTQah5WX12eaue-VL07Yt/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2677.HEIC",
+   "fileId": "1gPt12M7WGRVlEu5sSXKkvn-Kw6p_23UH",
+   "ext": "heic",
+   "bytes": 2375380,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1gPt12M7WGRVlEu5sSXKkvn-Kw6p_23UH/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2678.HEIC",
+   "fileId": "10i6klnlUU3acloeK617mRdOPqngj3CpF",
+   "ext": "heic",
+   "bytes": 2484161,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/10i6klnlUU3acloeK617mRdOPqngj3CpF/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2679.HEIC",
+   "fileId": "1V2YNqGXY6XqHWBCjMSoUJLZ8DwDmmxo5",
+   "ext": "heic",
+   "bytes": 1872305,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1V2YNqGXY6XqHWBCjMSoUJLZ8DwDmmxo5/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2680.HEIC",
+   "fileId": "1frsy18EFO5J1Aitz5BIFSWYRI9SD3RT_",
+   "ext": "heic",
+   "bytes": 2392482,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1frsy18EFO5J1Aitz5BIFSWYRI9SD3RT_/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2681.HEIC",
+   "fileId": "1jgF7Kelv5EWxMIRpEbPHuYBHMosbqTq-",
+   "ext": "heic",
+   "bytes": 3242302,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1jgF7Kelv5EWxMIRpEbPHuYBHMosbqTq-/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2682.HEIC",
+   "fileId": "1-MduS_K2hnIk6hTw--1c7XU0IDtPsKNg",
+   "ext": "heic",
+   "bytes": 2460452,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1-MduS_K2hnIk6hTw--1c7XU0IDtPsKNg/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2683.HEIC",
+   "fileId": "18FgkRj8rO9wsLTP2Eo4jFbqMyXX01dPX",
+   "ext": "heic",
+   "bytes": 2267655,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/18FgkRj8rO9wsLTP2Eo4jFbqMyXX01dPX/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2684.HEIC",
+   "fileId": "1014n2YiBT4Fd1EpMy75QkB3EaEUwSKnz",
+   "ext": "heic",
+   "bytes": 2435977,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1014n2YiBT4Fd1EpMy75QkB3EaEUwSKnz/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2685.HEIC",
+   "fileId": "1i_PgTZrHr4wNgoHbw1nomQIxO-vLxuVR",
+   "ext": "heic",
+   "bytes": 2531577,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1i_PgTZrHr4wNgoHbw1nomQIxO-vLxuVR/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2793.HEIC",
+   "fileId": "1sD9LykjDTGBhDaNVNq_I3FgX3EMpKOOe",
+   "ext": "heic",
+   "bytes": 2119815,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1sD9LykjDTGBhDaNVNq_I3FgX3EMpKOOe/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2794.HEIC",
+   "fileId": "1uHrejdLZcX8FgtlE993DnaqWxUP7wSrV",
+   "ext": "heic",
+   "bytes": 2386438,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1uHrejdLZcX8FgtlE993DnaqWxUP7wSrV/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2795.HEIC",
+   "fileId": "1Wa_UmFshaNbrotMCkAyMDjyes-Ml5KYZ",
+   "ext": "heic",
+   "bytes": 2401930,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Wa_UmFshaNbrotMCkAyMDjyes-Ml5KYZ/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2796.HEIC",
+   "fileId": "1f8mzw6IRZ-pC3Da_Yhs9ZwDEo01ZrzlI",
+   "ext": "heic",
+   "bytes": 2528843,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1f8mzw6IRZ-pC3Da_Yhs9ZwDEo01ZrzlI/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2797.HEIC",
+   "fileId": "1vYtUiCBQhTNpfXv0Q7rWj900sDpwXSsv",
+   "ext": "heic",
+   "bytes": 1960034,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1vYtUiCBQhTNpfXv0Q7rWj900sDpwXSsv/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2798.HEIC",
+   "fileId": "1-j1mY7W72-LvTB1Oxb3Tw-RBhWgP8GnO",
+   "ext": "heic",
+   "bytes": 2169100,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1-j1mY7W72-LvTB1Oxb3Tw-RBhWgP8GnO/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_2799.HEIC",
+   "fileId": "1rOnktfQ1i3DCswJ7RNfecLp1Vw1jYsfH",
+   "ext": "heic",
+   "bytes": 2052499,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1rOnktfQ1i3DCswJ7RNfecLp1Vw1jYsfH/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_3104.heic",
+   "fileId": "1MxH1hFv1tq0W-yXVDNeu2SKYly_4HvyF",
+   "ext": "heic",
+   "bytes": 2444396,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1MxH1hFv1tq0W-yXVDNeu2SKYly_4HvyF/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_3105.heic",
+   "fileId": "11zKH_yrbKKz1gM0mtqlKBp1hK1s08Iwg",
+   "ext": "heic",
+   "bytes": 2672784,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/11zKH_yrbKKz1gM0mtqlKBp1hK1s08Iwg/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_3106.heic",
+   "fileId": "1hl6VJk6EAX9ycQDbXkDQHXot_gUKSM4g",
+   "ext": "heic",
+   "bytes": 3201871,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1hl6VJk6EAX9ycQDbXkDQHXot_gUKSM4g/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_3107.heic",
+   "fileId": "1RIqiVhwiVz2Rx-S39VAgd0gsCHMpT-a7",
+   "ext": "heic",
+   "bytes": 2322994,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1RIqiVhwiVz2Rx-S39VAgd0gsCHMpT-a7/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_3108.heic",
+   "fileId": "1gFvkfeo1G2fr8fwHcOucJ1XxPkIVPJvP",
+   "ext": "heic",
+   "bytes": 2663325,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1gFvkfeo1G2fr8fwHcOucJ1XxPkIVPJvP/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1Ch9ExIt-YkAksqM7h4jTGmEFMKaNu6ii"
+   ]
+  },
+  {
+   "name": "IMG_3530.HEIC",
+   "fileId": "1IRA3OPBLFPa6wxUUbdez6B8nEvH7b4d9",
+   "ext": "heic",
+   "bytes": 1385956,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1IRA3OPBLFPa6wxUUbdez6B8nEvH7b4d9/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1YAtyyRNBwYfjAnNj0b2gLp83Irv1TNA9"
+   ]
+  },
+  {
+   "name": "IMG_3531.HEIC",
+   "fileId": "1tiWWVrwr8UGZoXLRMdH48wqLqNPsAoIv",
+   "ext": "heic",
+   "bytes": 1316105,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1tiWWVrwr8UGZoXLRMdH48wqLqNPsAoIv/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1tpu0fkJ41tmBxv5MMbM0Jj3-_tWM8qG6"
+   ]
+  },
+  {
+   "name": "IMG_3957.HEIC",
+   "fileId": "1BvXc_aALY8f2ft73SPzYvvqFJs_S-5GB",
+   "ext": "heic",
+   "bytes": 2740716,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1BvXc_aALY8f2ft73SPzYvvqFJs_S-5GB/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_3958.HEIC",
+   "fileId": "1kv9D17mc4C9saFDIOUPfE3jNhSfm7MMh",
+   "ext": "heic",
+   "bytes": 2702441,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1kv9D17mc4C9saFDIOUPfE3jNhSfm7MMh/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_3959.HEIC",
+   "fileId": "16hJbtmEChETwj3L9FXC3fSe7wcTDzmdx",
+   "ext": "heic",
+   "bytes": 2322386,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/16hJbtmEChETwj3L9FXC3fSe7wcTDzmdx/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1DXQJZ0MZMPfMAB_GKFOgHm0i-AVRzyPd"
+   ]
+  },
+  {
+   "name": "IMG_3960.HEIC",
+   "fileId": "1WXelbWcGphq3c1U5NQF0_B5rrDrqUah2",
+   "ext": "heic",
+   "bytes": 2434786,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1WXelbWcGphq3c1U5NQF0_B5rrDrqUah2/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "19j-jaUO3SBoedArlG9bSm0vzBPNQUHBH"
+   ]
+  },
+  {
+   "name": "IMG_3961.HEIC",
+   "fileId": "12EjMrw950eW8_TGqcIkBhQWG8cdoER6p",
+   "ext": "heic",
+   "bytes": 1766578,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/12EjMrw950eW8_TGqcIkBhQWG8cdoER6p/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_3962.HEIC",
+   "fileId": "1vPj0Mw2LBKs-8yGIwMtOlNBLWmx5KRKo",
+   "ext": "heic",
+   "bytes": 1852404,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1vPj0Mw2LBKs-8yGIwMtOlNBLWmx5KRKo/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_3963.HEIC",
+   "fileId": "179UTGeOZDRRUySHueeitc8MxawmY-d7P",
+   "ext": "heic",
+   "bytes": 1841471,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/179UTGeOZDRRUySHueeitc8MxawmY-d7P/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_3964.HEIC",
+   "fileId": "1QmjY6Az7QRGQ2519xuhvRn_EI-tIT950",
+   "ext": "heic",
+   "bytes": 2076898,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1QmjY6Az7QRGQ2519xuhvRn_EI-tIT950/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_3965.HEIC",
+   "fileId": "1XgFO_vCspc_jtETX_AH-AELwuNQqvkCy",
+   "ext": "heic",
+   "bytes": 1973286,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1XgFO_vCspc_jtETX_AH-AELwuNQqvkCy/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_3966.HEIC",
+   "fileId": "1FIE_mFbrPn20I53hFPR4QpPRBFtSDoKo",
+   "ext": "heic",
+   "bytes": 2147535,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1FIE_mFbrPn20I53hFPR4QpPRBFtSDoKo/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_4634.HEIC",
+   "fileId": "1DDYQI-iXwG0Xs5nh7-0-57IG1n5vQmx7",
+   "ext": "heic",
+   "bytes": 1667283,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1DDYQI-iXwG0Xs5nh7-0-57IG1n5vQmx7/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_4635.HEIC",
+   "fileId": "1f74g9yww1PI0OmI0gPSr-SzH_A7iDTdd",
+   "ext": "heic",
+   "bytes": 1357349,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1f74g9yww1PI0OmI0gPSr-SzH_A7iDTdd/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1The2Qv0My176Qjq51wfcgXGbwWCiyU0u"
+   ]
+  },
+  {
+   "name": "IMG_4636.HEIC",
+   "fileId": "1S2LVZvA2LsnB1q4jvtV-D5PXgdhuZrkD",
+   "ext": "heic",
+   "bytes": 1618940,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1S2LVZvA2LsnB1q4jvtV-D5PXgdhuZrkD/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1aa46g_TBYvzPwo33_89PejXjHrigtLB5"
+   ]
+  },
+  {
+   "name": "IMG_4637.HEIC",
+   "fileId": "1-NPd4aWTcCmMzFZ5I8G-TVg_QTPsZXnP",
+   "ext": "heic",
+   "bytes": 1699935,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1-NPd4aWTcCmMzFZ5I8G-TVg_QTPsZXnP/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "17fWaGZK0AajK5p3EjWkJ4yyLnh0_aItk"
+   ]
+  },
+  {
+   "name": "IMG_4639.HEIC",
+   "fileId": "1jkbHnyL2QE3Hx1POBZAW-NxdDqLgHB6Y",
+   "ext": "heic",
+   "bytes": 1713187,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1jkbHnyL2QE3Hx1POBZAW-NxdDqLgHB6Y/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_4640.HEIC",
+   "fileId": "1hOXBWzQkkvKG_Hn1dzRffmOg9Wa2dYQC",
+   "ext": "heic",
+   "bytes": 1424119,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1hOXBWzQkkvKG_Hn1dzRffmOg9Wa2dYQC/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1wFJnN3gpRuj8GjSYR6t5b8EOGVt04Drh"
+   ]
+  },
+  {
+   "name": "IMG_4641.HEIC",
+   "fileId": "13JCkGPh9A6G0KBg-XrN1INTX5qECI-in",
+   "ext": "heic",
+   "bytes": 1393325,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/13JCkGPh9A6G0KBg-XrN1INTX5qECI-in/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1sAdEWkfKgRvCkaQ-fZxik8bgUhgyd-e6"
+   ]
+  },
+  {
+   "name": "IMG_4642.HEIC",
+   "fileId": "1NX1aidfqgKXQWMUW1KPlTObdirjG76M5",
+   "ext": "heic",
+   "bytes": 1587638,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1NX1aidfqgKXQWMUW1KPlTObdirjG76M5/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_4643.HEIC",
+   "fileId": "1pLbEPEMc6s2Xld_3K9yWTQTNeJOUeC91",
+   "ext": "heic",
+   "bytes": 1655396,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1pLbEPEMc6s2Xld_3K9yWTQTNeJOUeC91/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "18x0wyuv-U4m5ocp9O9gd4EQpDPxtFqD-"
+   ]
+  },
+  {
+   "name": "IMG_4644.HEIC",
+   "fileId": "1oHecBH8nyIu4mA5AufaCu49RtY6ELnZY",
+   "ext": "heic",
+   "bytes": 1676509,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1oHecBH8nyIu4mA5AufaCu49RtY6ELnZY/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_4645.HEIC",
+   "fileId": "1Duq8DJG2URZcbmzOx8sZR_F6y92CqdRk",
+   "ext": "heic",
+   "bytes": 1486428,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Duq8DJG2URZcbmzOx8sZR_F6y92CqdRk/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_4646.HEIC",
+   "fileId": "1-C8mJV1Vqq1GeBfHv5GkGexCoMWNkBkG",
+   "ext": "heic",
+   "bytes": 1493011,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1-C8mJV1Vqq1GeBfHv5GkGexCoMWNkBkG/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_4647.HEIC",
+   "fileId": "1-rEnhMvAMEDXBlbS_EWf6VjSQsfIPP3S",
+   "ext": "heic",
+   "bytes": 1420944,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1-rEnhMvAMEDXBlbS_EWf6VjSQsfIPP3S/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_4648.HEIC",
+   "fileId": "18BrnYV0SUGomLOeIhg6fQpFzcJQHoB0L",
+   "ext": "heic",
+   "bytes": 1463002,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/18BrnYV0SUGomLOeIhg6fQpFzcJQHoB0L/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1pikSxBbw9sG5_Pwoe3ZUU8szO-AI0RLr"
+   ]
+  },
+  {
+   "name": "IMG_4649.HEIC",
+   "fileId": "1iVI4NonBJ8b868BG4p6in3WD0vFtjV1v",
+   "ext": "heic",
+   "bytes": 1425761,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1iVI4NonBJ8b868BG4p6in3WD0vFtjV1v/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1gX-R4C5HtgQYIgWgHNHC_QdifimX1sWm"
+   ]
+  },
+  {
+   "name": "IMG_4650.HEIC",
+   "fileId": "1Y_xaLC8W-UQBU_WgiNNd-5I6h43iO6LF",
+   "ext": "heic",
+   "bytes": 1496592,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1Y_xaLC8W-UQBU_WgiNNd-5I6h43iO6LF/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1H0c3fsZtGXDbXoYp3R5vGCJKUy-0McPI"
+   ]
+  },
+  {
+   "name": "IMG_4651.HEIC",
+   "fileId": "1RX7kFdvXho8FeEnwwIgHTZnRf7BQB61O",
+   "ext": "heic",
+   "bytes": 1408402,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1RX7kFdvXho8FeEnwwIgHTZnRf7BQB61O/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "190Zta-tJYoeGBPZeBJXiT0YZxUYCHbB3"
+   ]
+  },
+  {
+   "name": "IMG_4652.HEIC",
+   "fileId": "1GID9H4utR5C9ppHJeeCgimzKV9xEJMXD",
+   "ext": "heic",
+   "bytes": 1507037,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1GID9H4utR5C9ppHJeeCgimzKV9xEJMXD/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1WZ5uhHdXzRT1G3EbLfwYGGFfaMkP3jNu"
+   ]
+  },
+  {
+   "name": "IMG_4653.HEIC",
+   "fileId": "1X1dM21QAIIWfcHbuTt_B6UCOIfNEXK94",
+   "ext": "heic",
+   "bytes": 1468896,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1X1dM21QAIIWfcHbuTt_B6UCOIfNEXK94/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1XT5syHQyqCaYG8lXJr51CmwrOgAeP6SI"
+   ]
+  },
+  {
+   "name": "IMG_4654.HEIC",
+   "fileId": "169ykcAXCtvBB9nmSJ3cvlGhmSQg5OvUO",
+   "ext": "heic",
+   "bytes": 1608185,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/169ykcAXCtvBB9nmSJ3cvlGhmSQg5OvUO/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1Z3sz7YiTyYzeg7lg5GQZbJ0bRNUAC_bz"
+   ]
+  },
+  {
+   "name": "IMG_4655.HEIC",
+   "fileId": "1iw0dgICbXdMvy9vwA1kYo7U-EG1JOdS9",
+   "ext": "heic",
+   "bytes": 1739098,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1iw0dgICbXdMvy9vwA1kYo7U-EG1JOdS9/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1gLfm8xTAZQULkmLsf4U-Uyxw3LR4sdTm"
+   ]
+  },
+  {
+   "name": "IMG_4656.HEIC",
+   "fileId": "1k9K89flCkLu8pJcIYGojHEq81OftjaPG",
+   "ext": "heic",
+   "bytes": 1560619,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1k9K89flCkLu8pJcIYGojHEq81OftjaPG/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1c-U7g28jJQDDS4BbxKhicZyNF4AOBg0x"
+   ]
+  },
+  {
+   "name": "IMG_4657.HEIC",
+   "fileId": "19Oz2RD0RPZNrSl2-vSg5nYJSMNpKQ5Pg",
+   "ext": "heic",
+   "bytes": 1611967,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/19Oz2RD0RPZNrSl2-vSg5nYJSMNpKQ5Pg/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1WkaICY_8Jdmo7uHcS3zB7uzVZMYYJEvm"
+   ]
+  },
+  {
+   "name": "IMG_4658.HEIC",
+   "fileId": "1I9VCSk9rB7TS2VldBZjzfy-noAHyfK0X",
+   "ext": "heic",
+   "bytes": 1411495,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1I9VCSk9rB7TS2VldBZjzfy-noAHyfK0X/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "152GaKIprbft5Kqq1nQC7r-xK8T6euwbG"
+   ]
+  },
+  {
+   "name": "IMG_4659.HEIC",
+   "fileId": "1TF5gzmxoQgEpXnWX807Nft7zh7BfpeW9",
+   "ext": "heic",
+   "bytes": 1706847,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1TF5gzmxoQgEpXnWX807Nft7zh7BfpeW9/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1Xf191L09EkWkJKDKwldAFzG8wa_MEqBK"
+   ]
+  },
+  {
+   "name": "IMG_4660.HEIC",
+   "fileId": "1wBNhlmu5juktpeeyogjTCpTAkwfyW07F",
+   "ext": "heic",
+   "bytes": 1593494,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1wBNhlmu5juktpeeyogjTCpTAkwfyW07F/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1oO4Vy7Smzcp8FCJn5VOxW_JlF1rwhGha"
+   ]
+  },
+  {
+   "name": "IMG_4661.HEIC",
+   "fileId": "1oXiTc7FCFTjFcW5z1cLEos-3nCWMRPr1",
+   "ext": "heic",
+   "bytes": 1686626,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1oXiTc7FCFTjFcW5z1cLEos-3nCWMRPr1/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1SheRGJ73uobEKWQq3qsl5OXIO-iiZves"
+   ]
+  },
+  {
+   "name": "IMG_4662.HEIC",
+   "fileId": "1n14_GDSn8lRSashVp2ST2Fh1H6-HA322",
+   "ext": "heic",
+   "bytes": 1679460,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1n14_GDSn8lRSashVp2ST2Fh1H6-HA322/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1-YTPr-FG6sQZxOGq-2ayWSeCdp5KBtaq"
+   ]
+  },
+  {
+   "name": "IMG_4663.HEIC",
+   "fileId": "107rAhwLaDNRf1Fp0vxO_GfvnxkNv3Kyf",
+   "ext": "heic",
+   "bytes": 1745360,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/107rAhwLaDNRf1Fp0vxO_GfvnxkNv3Kyf/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1ibpUtoTK-hAu3Uyu10_I0kgvEVm1N1DG"
+   ]
+  },
+  {
+   "name": "IMG_4664.HEIC",
+   "fileId": "1LknfziVPGK-DQTfscxW0PlxlhOXwSOaW",
+   "ext": "heic",
+   "bytes": 1574475,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1LknfziVPGK-DQTfscxW0PlxlhOXwSOaW/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1CUYjtfwziBIzXNPUYVe4gwnUX_XYLINw"
+   ]
+  },
+  {
+   "name": "IMG_4665.HEIC",
+   "fileId": "1Fd04PKWsUkk3d11_qUfEWI4HWgLJQWHw",
+   "ext": "heic",
+   "bytes": 1548326,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1Fd04PKWsUkk3d11_qUfEWI4HWgLJQWHw/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1Wj3P7X4_mM2n_jeDLM3evxnNUMoKrqp7"
+   ]
+  },
+  {
+   "name": "IMG_4668.HEIC",
+   "fileId": "1G4l9tkzlLxJc2lnxc5DaDxxu2oaFclFu",
+   "ext": "heic",
+   "bytes": 1631692,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1G4l9tkzlLxJc2lnxc5DaDxxu2oaFclFu/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1bMmEXbRNnIMFLascBpkEQBELbY35VQrr"
+   ]
+  },
+  {
+   "name": "IMG_4669.HEIC",
+   "fileId": "1J3UjLqLT2BCaPHcdtoZXDUYuPncTuZfZ",
+   "ext": "heic",
+   "bytes": 1515938,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1J3UjLqLT2BCaPHcdtoZXDUYuPncTuZfZ/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1xOZuuHdtp8y6hpEAsd0chwIEwp_OmZp-"
+   ]
+  },
+  {
+   "name": "IMG_5110.PNG",
+   "fileId": "1p9qDZq3cRmY-OX8urANjjcuWNZhd7ajC",
+   "ext": "png",
+   "bytes": 1048128,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1p9qDZq3cRmY-OX8urANjjcuWNZhd7ajC/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_5111.PNG",
+   "fileId": "1Wv8-i_fSQKL12OIeWSVHyGb3X1zqiX-o",
+   "ext": "png",
+   "bytes": 1821194,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Wv8-i_fSQKL12OIeWSVHyGb3X1zqiX-o/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_5112.PNG",
+   "fileId": "1Zo8_20cgCeDCkyZitgTqXw6EhF-kA3WA",
+   "ext": "png",
+   "bytes": 1344530,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Zo8_20cgCeDCkyZitgTqXw6EhF-kA3WA/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_5128.PNG",
+   "fileId": "1zIPStU1xd1ie-8ZrrzyWp-WMi1cMPESf",
+   "ext": "png",
+   "bytes": 3285535,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1zIPStU1xd1ie-8ZrrzyWp-WMi1cMPESf/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1zIyQuicPzFB3zUQFvY2ZhNhddJa2La5H"
+   ]
+  },
+  {
+   "name": "IMG_5129.PNG",
+   "fileId": "1iAxZnZvs90QGC_JGk4BVKHUWFXa17Kbt",
+   "ext": "png",
+   "bytes": 3555628,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1iAxZnZvs90QGC_JGk4BVKHUWFXa17Kbt/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1aXotCEGVuyHPlW4R-Eb6kJz5wvExmYSn"
+   ]
+  },
+  {
+   "name": "IMG_5130.PNG",
+   "fileId": "1YDV-omxM8_ZO_YgZluLHPSQhbYS-_MLL",
+   "ext": "png",
+   "bytes": 4168323,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1YDV-omxM8_ZO_YgZluLHPSQhbYS-_MLL/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1KK4Epq_qYowbUPykdlZoiAW-i_RDRAhF"
+   ]
+  },
+  {
+   "name": "IMG_5131.PNG",
+   "fileId": "1nAT3VbTVGmQ9zSlsl-b5nRtMK-0VwUij",
+   "ext": "png",
+   "bytes": 3021412,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1nAT3VbTVGmQ9zSlsl-b5nRtMK-0VwUij/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1dwCxm1TTZtavBIKazkZl2DHa5xhGJkfo"
+   ]
+  },
+  {
+   "name": "IMG_5132.PNG",
+   "fileId": "14oMJAUVyqGiKe2YKTCO042-AK9U3UUYn",
+   "ext": "png",
+   "bytes": 1923857,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/14oMJAUVyqGiKe2YKTCO042-AK9U3UUYn/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1yUOsvwRTYrHAblfdf2c1fPUqQlX4kJyc"
+   ]
+  },
+  {
+   "name": "IMG_5528.HEIC",
+   "fileId": "1aIc73VECM9jj_FRsEM4vtHdCnbpSTRw-",
+   "ext": "heic",
+   "bytes": 2325453,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1aIc73VECM9jj_FRsEM4vtHdCnbpSTRw-/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_5529.HEIC",
+   "fileId": "1DDMZ5KdmPNQd475fxrybNvPZi-SwH6Z9",
+   "ext": "heic",
+   "bytes": 2351653,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1DDMZ5KdmPNQd475fxrybNvPZi-SwH6Z9/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_5531.HEIC",
+   "fileId": "1jTd96DVG5zLFeuyUe9ZvOgy2v_dUV7uU",
+   "ext": "heic",
+   "bytes": 1489762,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1jTd96DVG5zLFeuyUe9ZvOgy2v_dUV7uU/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_5641.heic",
+   "fileId": "1pbQAazEbSy-llNtajpTqhaNerzzi9VLw",
+   "ext": "heic",
+   "bytes": 360262,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1pbQAazEbSy-llNtajpTqhaNerzzi9VLw/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1mYgvTurhCKl9cXKyxi3pEhimzyJxpz9c"
+   ],
+   "recipes": [
+    {
+     "recipeId": "tropical-sorbet",
+     "title": "트로피컬 소르베도"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5642.heic",
+   "fileId": "1HwduUuZdMdSGTdelQzjVXEojI1QpqicE",
+   "ext": "heic",
+   "bytes": 499114,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1HwduUuZdMdSGTdelQzjVXEojI1QpqicE/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1Ir4qLKEK2peZPuUREE0uhLdgsF-ijr5h"
+   ],
+   "recipes": [
+    {
+     "recipeId": "hummingbird-gelato",
+     "title": "허밍버드 젤라또"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5644.heic",
+   "fileId": "1fJMR4TgjscPm5NMPSdeuXeck1bshRAR1",
+   "ext": "heic",
+   "bytes": 435230,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1fJMR4TgjscPm5NMPSdeuXeck1bshRAR1/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1ryaN6fSKHLufT1w8i0vZ3b3tKUOf5D69"
+   ],
+   "recipes": [
+    {
+     "recipeId": "vegan-zanduya-gelato",
+     "title": "비건 잔두야 젤라또"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5645.heic",
+   "fileId": "1fwwuLKHmEetasYBVujK2-Zv6rWDyoTkg",
+   "ext": "heic",
+   "bytes": 1362692,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1fwwuLKHmEetasYBVujK2-Zv6rWDyoTkg/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1OQrzy6Nry6YvbEGCbWj-DjV9zltQ4Qpc"
+   ],
+   "recipes": [
+    {
+     "recipeId": "myeongran-potato-bagel",
+     "title": "명란 감자 베이글"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5647.heic",
+   "fileId": "1CgwhF4KcibIf0H0LRg94fQPGJdmyZNzR",
+   "ext": "heic",
+   "bytes": 1159210,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1CgwhF4KcibIf0H0LRg94fQPGJdmyZNzR/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1dQ1t5caNawU8GyxbB1nnYUjmMV1ACZZV"
+   ],
+   "recipes": [
+    {
+     "recipeId": "plain-baguette",
+     "title": "플레인 바게트"
+    },
+    {
+     "recipeId": "pecan-fig-baguette",
+     "title": "피칸&무화과 바게트"
+    },
+    {
+     "recipeId": "walnut-blueberry-baguette",
+     "title": "호두&블루베리 바게트"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5648.heic",
+   "fileId": "15N-hC6v5Q2EBjn7NI1vvIhdz3bYSP_lV",
+   "ext": "heic",
+   "bytes": 994513,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/15N-hC6v5Q2EBjn7NI1vvIhdz3bYSP_lV/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "16uUUmmCtGj3QHCEHzCn4DyF8UdXZuxGd"
+   ],
+   "recipes": [
+    {
+     "recipeId": "black-sesame-madeleine",
+     "title": "흑임자 마들렌"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5649.heic",
+   "fileId": "1SbUd-Bvwnpl1eNNlSaqW6xUgSE9cCBo_",
+   "ext": "heic",
+   "bytes": 1068578,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1SbUd-Bvwnpl1eNNlSaqW6xUgSE9cCBo_/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1mfZeEBCfexHWnLqhZvnuntPznke40BW1"
+   ],
+   "recipes": [
+    {
+     "recipeId": "saint-honore-feuilletage",
+     "title": "생토노레 휘이타주"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5650.heic",
+   "fileId": "122T9nZSSN9XUJZADFF8zLtzbJOq900sT",
+   "ext": "heic",
+   "bytes": 838927,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/122T9nZSSN9XUJZADFF8zLtzbJOq900sT/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1bb5RI5FOmGxZlK5huvM6PVA6NEN-FkUA"
+   ],
+   "recipes": [
+    {
+     "recipeId": "lucy-orange-canele",
+     "title": "루씨오렌지 까눌레"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5651.heic",
+   "fileId": "1V0dNii4ISfEEFmcUsNknRSjW4q2xT3ba",
+   "ext": "heic",
+   "bytes": 784397,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1V0dNii4ISfEEFmcUsNknRSjW4q2xT3ba/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1htiMLDpZy-I0G9vm9FCPo9kTT5A77nDo"
+   ],
+   "recipes": [
+    {
+     "recipeId": "bulgogi-grain-coupe",
+     "title": "불고기 곡물 쿠페빵"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5652.heic",
+   "fileId": "14SCq4kChy29NMDl4wDfyqx1Iha4t6RqH",
+   "ext": "heic",
+   "bytes": 758152,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/14SCq4kChy29NMDl4wDfyqx1Iha4t6RqH/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1_8r_7oo49LCWHzZ9uef8cu3FjouA5Bsq"
+   ],
+   "recipes": [
+    {
+     "recipeId": "eggmayo-squid-ink-hotdog",
+     "title": "에그마요 오징어 먹물 핫도그"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5653.heic",
+   "fileId": "1NEeGc-XETFWtl_zp6z-Yva6vaGZ7yfFr",
+   "ext": "heic",
+   "bytes": 679348,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1NEeGc-XETFWtl_zp6z-Yva6vaGZ7yfFr/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "132VCALhjjJLgXLGNxZwMimxAGeQGPRIk"
+   ],
+   "recipes": [
+    {
+     "recipeId": "financier",
+     "title": "피낭시에 (구움과자 지침서)"
+    }
+   ],
+   "note": "레시피 본문은 읽었으나 페이지에 제목이 없고, 앞 페이지(IMG_5654.heic)와 이어지는 구움과자 지침서 p.91 피낭시에 레시피로 정리했다"
+  },
+  {
+   "name": "IMG_5654.HEIC",
+   "fileId": "12J8dd4Uw3Gh8gaxgTzkpiZrLCG965MJO",
+   "ext": "heic",
+   "bytes": 1961394,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/12J8dd4Uw3Gh8gaxgTzkpiZrLCG965MJO/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1KjFo5vGY1zc1OZ8-dd3Q-fJhrtzpHk5B"
+   ],
+   "recipes": [
+    {
+     "recipeId": "financier",
+     "title": "피낭시에 (구움과자 지침서)"
+    }
+   ],
+   "note": "구움과자 지침서 p.90 이론 페이지(제1장: 피낭시에 Finance) — 레시피 본문은 IMG_5653"
+  },
+  {
+   "name": "IMG_5655.heic",
+   "fileId": "1YGBoZ1Z8uS1mS4iJbWagijlCOV6UW1P0",
+   "ext": "heic",
+   "bytes": 1204873,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1YGBoZ1Z8uS1mS4iJbWagijlCOV6UW1P0/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1nmTuqwaySD4KpjWZOzQBfLzn5xIYaFNR"
+   ],
+   "recipes": [
+    {
+     "recipeId": "cinnamon-bread",
+     "title": "시나몬 브레드"
+    },
+    {
+     "recipeId": "gongju-chestnut-bread",
+     "title": "공주밤 빵"
+    }
+   ],
+   "note": "반죽·크림 구성품 페이지(제목 잘림) — IMG_5656의 시나몬 브레드·공주밤 빵 레시피에 함께 정리했다"
+  },
+  {
+   "name": "IMG_5656.heic",
+   "fileId": "1OHJO5pB0_DPR44oE7fg9uQhoqjF1OjLX",
+   "ext": "heic",
+   "bytes": 951906,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1OHJO5pB0_DPR44oE7fg9uQhoqjF1OjLX/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1llfho4ls85orJ6pmSmLxgMkkw1Ci3lkv"
+   ],
+   "recipes": [
+    {
+     "recipeId": "cinnamon-bread",
+     "title": "시나몬 브레드"
+    },
+    {
+     "recipeId": "gongju-chestnut-bread",
+     "title": "공주밤 빵"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5657.heic",
+   "fileId": "1S_jWskXoq1hI-a2b8HWb0cvhhS2_G6HX",
+   "ext": "heic",
+   "bytes": 751834,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1S_jWskXoq1hI-a2b8HWb0cvhhS2_G6HX/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1yOw1J2Q8jdiUtOpn96rkeehSa7s1qjjW"
+   ],
+   "recipes": [
+    {
+     "recipeId": "nougat-choco",
+     "title": "누가 초코"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5658.heic",
+   "fileId": "14iWDAcV09wBSIT4QOWrk3NF265LRqYfb",
+   "ext": "heic",
+   "bytes": 973458,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/14iWDAcV09wBSIT4QOWrk3NF265LRqYfb/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1luni9bZ497-KV890J4VwLuAkvxlI6BRN"
+   ],
+   "recipes": [
+    {
+     "recipeId": "cherry-berry-pistachio",
+     "title": "체리베리 피스타치오"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5659.heic",
+   "fileId": "1CJOfs3P7CZPfdNxLziajMeEeblbCW9oZ",
+   "ext": "heic",
+   "bytes": 1139995,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1CJOfs3P7CZPfdNxLziajMeEeblbCW9oZ/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "14QBdbYtkjdHQXsTAAV07nvkexAwsLhk6"
+   ],
+   "recipes": [
+    {
+     "recipeId": "exotic-mango",
+     "title": "에그조티크 망고"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5660.heic",
+   "fileId": "1Ww4kjb2KhE3BN8IWphhnSL9qFEgTSY4X",
+   "ext": "heic",
+   "bytes": 1113769,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1Ww4kjb2KhE3BN8IWphhnSL9qFEgTSY4X/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1MiXs7Io2Syn19JUKVcA3ZWrzl-wlRMhG"
+   ],
+   "recipes": [
+    {
+     "recipeId": "black-tea-lemon",
+     "title": "홍차 레몬"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5661.heic",
+   "fileId": "1SLXxjXawjkFUDBcd4XeP-f394t4hAO-X",
+   "ext": "heic",
+   "bytes": 949251,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1SLXxjXawjkFUDBcd4XeP-f394t4hAO-X/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1kYXfzxj8VOJa-wIYEvHXaV-x-H9r-KfN"
+   ],
+   "recipes": [
+    {
+     "recipeId": "stollen",
+     "title": "슈톨렌"
+    }
+   ]
+  },
+  {
+   "name": "IMG_5662.heic",
+   "fileId": "1PJn-QeQeUDkH12jfsur95tHLt2LvsV6Y",
+   "ext": "heic",
+   "bytes": 1043334,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1PJn-QeQeUDkH12jfsur95tHLt2LvsV6Y/view",
+   "status": "transcribed",
+   "duplicateFileIds": [
+    "1GMIXWb8Nc2q0Sp0exz1O6C2AE7rIFnxp"
+   ],
+   "recipes": [
+    {
+     "recipeId": "cake-chocolat-noisette",
+     "title": "케이크 쇼콜라 누아제트"
+    }
+   ]
+  },
+  {
+   "name": "IMG_6002.HEIC",
+   "fileId": "1K01ItklQCBx6vfWJP2cDX_FyZJ3TSkZO",
+   "ext": "heic",
+   "bytes": 2810610,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1K01ItklQCBx6vfWJP2cDX_FyZJ3TSkZO/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6003.HEIC",
+   "fileId": "1AI0z_T8gCrwIbpNBveR128QT-bV1N1mE",
+   "ext": "heic",
+   "bytes": 3029930,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1AI0z_T8gCrwIbpNBveR128QT-bV1N1mE/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6004.HEIC",
+   "fileId": "1EtBpaSG8BA9QDAd0dkbfOSz6Dgp-zDqv",
+   "ext": "heic",
+   "bytes": 2745422,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1EtBpaSG8BA9QDAd0dkbfOSz6Dgp-zDqv/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6005.HEIC",
+   "fileId": "13GaGGkVJn6Hn1x0j5U_CFth2OTMqnZPD",
+   "ext": "heic",
+   "bytes": 2548690,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/13GaGGkVJn6Hn1x0j5U_CFth2OTMqnZPD/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6509.HEIC",
+   "fileId": "1aRxBDLHQXA57CMPyAEFIuxoSlOeXlbzM",
+   "ext": "heic",
+   "bytes": 2383156,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1aRxBDLHQXA57CMPyAEFIuxoSlOeXlbzM/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6510.HEIC",
+   "fileId": "14YH9ZYTP2-OY0VxJbLGngvfivhCrCylV",
+   "ext": "heic",
+   "bytes": 2598104,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/14YH9ZYTP2-OY0VxJbLGngvfivhCrCylV/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6511.HEIC",
+   "fileId": "1TgJgv6ApSt3557vKiY5WW_4mT40VlniM",
+   "ext": "heic",
+   "bytes": 2549952,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1TgJgv6ApSt3557vKiY5WW_4mT40VlniM/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6512.HEIC",
+   "fileId": "1v9ZlgvxjlaTR5RisPe4UMkv6VNzpXeUj",
+   "ext": "heic",
+   "bytes": 2844237,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1v9ZlgvxjlaTR5RisPe4UMkv6VNzpXeUj/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6513.HEIC",
+   "fileId": "1tgWDyDNsDSrzn6iJHFTUQgMWrVEOYt36",
+   "ext": "heic",
+   "bytes": 2405236,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1tgWDyDNsDSrzn6iJHFTUQgMWrVEOYt36/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6514.HEIC",
+   "fileId": "1idn4XDunljXaeL0AGgUYeCPAh2nnqHLn",
+   "ext": "heic",
+   "bytes": 2811196,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1idn4XDunljXaeL0AGgUYeCPAh2nnqHLn/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6515.HEIC",
+   "fileId": "1eXrp7bJxD-XTsr9pVyhVGOlcKgrww_8n",
+   "ext": "heic",
+   "bytes": 2031599,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1eXrp7bJxD-XTsr9pVyhVGOlcKgrww_8n/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6516.HEIC",
+   "fileId": "1L_XFM1cz37nYk-7DTwJ7mxacHaYJ3oNj",
+   "ext": "heic",
+   "bytes": 2412995,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1L_XFM1cz37nYk-7DTwJ7mxacHaYJ3oNj/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6517.HEIC",
+   "fileId": "1Hu3WetDb8vyeF1CCtgOPo2bDZoGBxB6W",
+   "ext": "heic",
+   "bytes": 2587654,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Hu3WetDb8vyeF1CCtgOPo2bDZoGBxB6W/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6518.HEIC",
+   "fileId": "1yu7IJ-r5EKohndfEJb1Co04Q-QBuYDEk",
+   "ext": "heic",
+   "bytes": 2850782,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1yu7IJ-r5EKohndfEJb1Co04Q-QBuYDEk/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6519.HEIC",
+   "fileId": "13VSZedR-iP4f2O64rY-57JgAv9HggSF1",
+   "ext": "heic",
+   "bytes": 2431339,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/13VSZedR-iP4f2O64rY-57JgAv9HggSF1/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6520.HEIC",
+   "fileId": "1KeAvFMbwnMew2qqM1T1QHyHWAhXPeFl_",
+   "ext": "heic",
+   "bytes": 2341922,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1KeAvFMbwnMew2qqM1T1QHyHWAhXPeFl_/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6521.HEIC",
+   "fileId": "1x7Fqc136MLxQJJFnOdav7SAhbGttlxbe",
+   "ext": "heic",
+   "bytes": 2326747,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1x7Fqc136MLxQJJFnOdav7SAhbGttlxbe/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6522.HEIC",
+   "fileId": "1LFeTO7zdzow7gGJ4qZygXIG278cfAiMq",
+   "ext": "heic",
+   "bytes": 2116479,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1LFeTO7zdzow7gGJ4qZygXIG278cfAiMq/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6607.HEIC",
+   "fileId": "1KUCPkhD_2Aw9rTspnIJCH-OAQ0RYPOA6",
+   "ext": "heic",
+   "bytes": 1317561,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1KUCPkhD_2Aw9rTspnIJCH-OAQ0RYPOA6/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1P6IFmkIi-QqzHdzebdQZt96FEKx9ejjc"
+   ]
+  },
+  {
+   "name": "IMG_6608.HEIC",
+   "fileId": "1-yGJxukYi3Ky0nAbH_5_XDRlJBldaDD5",
+   "ext": "heic",
+   "bytes": 1619871,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1-yGJxukYi3Ky0nAbH_5_XDRlJBldaDD5/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "14Oe3mu0cCKJlBkjtjsMBeEL7omaSpQMV"
+   ]
+  },
+  {
+   "name": "IMG_6610.HEIC",
+   "fileId": "1asXpB5G0trstOyl-VFR7dopch_HcYgId",
+   "ext": "heic",
+   "bytes": 1482268,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1asXpB5G0trstOyl-VFR7dopch_HcYgId/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1cFvjkWqDrIYMkyhqFJZpMAOeKlMGKIp3"
+   ]
+  },
+  {
+   "name": "IMG_6611.HEIC",
+   "fileId": "17nTRweYq0HMdYLM08v86iB3XdJiocZRo",
+   "ext": "heic",
+   "bytes": 1678056,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/17nTRweYq0HMdYLM08v86iB3XdJiocZRo/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1ZNLgoh7vZMy_S_RMJXP529hcEAPxSsbL"
+   ]
+  },
+  {
+   "name": "IMG_6612.HEIC",
+   "fileId": "1oGuDIIWZMlYGdLENZbD4PiMwOV84zub9",
+   "ext": "heic",
+   "bytes": 1397780,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1oGuDIIWZMlYGdLENZbD4PiMwOV84zub9/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1wKGB-ka6yymO0_wc5FJWNG_Wu7bsTVyH"
+   ]
+  },
+  {
+   "name": "IMG_6613.HEIC",
+   "fileId": "1PvOXoG6y_xUdMEWm2QUo24cpgYF1niD0",
+   "ext": "heic",
+   "bytes": 1433654,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1PvOXoG6y_xUdMEWm2QUo24cpgYF1niD0/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "12zsHd2nj0atT66stFgaHJNr44teobsRT"
+   ]
+  },
+  {
+   "name": "IMG_6614.HEIC",
+   "fileId": "1nmX1evuewVwdY1twbM59wRxKVDZnFpyg",
+   "ext": "heic",
+   "bytes": 1230707,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1nmX1evuewVwdY1twbM59wRxKVDZnFpyg/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1cTu_tW5Gc_4-nPavYncMrECf-9wOuERh"
+   ]
+  },
+  {
+   "name": "IMG_6615.HEIC",
+   "fileId": "1fDY82Orznd8YNNSxPncQtYIGOuzAF1Ay",
+   "ext": "heic",
+   "bytes": 1501047,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1fDY82Orznd8YNNSxPncQtYIGOuzAF1Ay/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1czSNIKJhFEFT_aQjqXuxal6-1Lnn2FkO"
+   ]
+  },
+  {
+   "name": "IMG_6616.HEIC",
+   "fileId": "1Q0F_LiwmXcldoBs259IeFJAy323Qyrxr",
+   "ext": "heic",
+   "bytes": 1492332,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1Q0F_LiwmXcldoBs259IeFJAy323Qyrxr/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1H2xjnUUsoANV3wbWh_jxDbOtMH_dUHyV"
+   ]
+  },
+  {
+   "name": "IMG_6617.HEIC",
+   "fileId": "1T8HzCyffXGjTYh9XINFs3YpXwlHh3KLf",
+   "ext": "heic",
+   "bytes": 1666306,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1T8HzCyffXGjTYh9XINFs3YpXwlHh3KLf/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1YhuHK5SpO9MnKeLOzXMtWOGI8fft3Ux8"
+   ]
+  },
+  {
+   "name": "IMG_6618.HEIC",
+   "fileId": "1NFg3oFzSUqhpGx6clFyMv43B5y2oqwFi",
+   "ext": "heic",
+   "bytes": 1681063,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1NFg3oFzSUqhpGx6clFyMv43B5y2oqwFi/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1PqjCz6ITdUJiPCCVg5ftnc6q83WSEneK"
+   ]
+  },
+  {
+   "name": "IMG_6619.HEIC",
+   "fileId": "1GDo0B3CgFF_QDxZkMjfREel_qK60yiMm",
+   "ext": "heic",
+   "bytes": 1701866,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1GDo0B3CgFF_QDxZkMjfREel_qK60yiMm/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "16-KTc-TC2YdHwWcini83B9tt1WZ6WIcs"
+   ]
+  },
+  {
+   "name": "IMG_6620.HEIC",
+   "fileId": "1Kgr8sVwE3SJ1XFl-_n6eiaJ_Z4guyANC",
+   "ext": "heic",
+   "bytes": 2020422,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1Kgr8sVwE3SJ1XFl-_n6eiaJ_Z4guyANC/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1dT3uSUaRJ6XPmKrYeX5PW1YIZkfp2619"
+   ]
+  },
+  {
+   "name": "IMG_6621.HEIC",
+   "fileId": "10CYvIyC41czqlmGeoVLsho1i4Fg98T3D",
+   "ext": "heic",
+   "bytes": 1348835,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/10CYvIyC41czqlmGeoVLsho1i4Fg98T3D/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1GNz_Oxy3Y94X3EHwhu18eq9NHsjtDY7N"
+   ]
+  },
+  {
+   "name": "IMG_6622.HEIC",
+   "fileId": "1qgXBb1wVv3EFh9l2c4XlSC84lJpvwqv4",
+   "ext": "heic",
+   "bytes": 1269785,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1qgXBb1wVv3EFh9l2c4XlSC84lJpvwqv4/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1-3N7W6Q_itR9HIpgkDowdd_RejJ4B8BN"
+   ]
+  },
+  {
+   "name": "IMG_6623.HEIC",
+   "fileId": "1uC-h1X4om_2x_vSI_NDIRDJKKXDSmd0B",
+   "ext": "heic",
+   "bytes": 1641803,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1uC-h1X4om_2x_vSI_NDIRDJKKXDSmd0B/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1xjyDLnWkUcpWKIOWqPU7Wr4XM2OfH1-p"
+   ]
+  },
+  {
+   "name": "IMG_6624.HEIC",
+   "fileId": "1ugoywpnnGdx2_eHEGKNA6bdrpLpCq5jc",
+   "ext": "heic",
+   "bytes": 1365543,
+   "duplicates": 1,
+   "link": "https://drive.google.com/file/d/1ugoywpnnGdx2_eHEGKNA6bdrpLpCq5jc/view",
+   "status": "pending",
+   "duplicateFileIds": [
+    "1MoKGjtSSUiveEuARTQYxC12jOUebVuAX"
+   ]
+  },
+  {
+   "name": "IMG_6625.HEIC",
+   "fileId": "1ZyDXijvrD3SQr6NUn2c1F24iOIvhM6oc",
+   "ext": "heic",
+   "bytes": 1780113,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1ZyDXijvrD3SQr6NUn2c1F24iOIvhM6oc/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6626.HEIC",
+   "fileId": "1QiqYgo8DpSvP8e_jQqK_kqJwwwdfGZkw",
+   "ext": "heic",
+   "bytes": 1487201,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1QiqYgo8DpSvP8e_jQqK_kqJwwwdfGZkw/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6627.HEIC",
+   "fileId": "1HnGpFIDIEZ2mjvj_B00u7B3N2h3Dlp16",
+   "ext": "heic",
+   "bytes": 1548559,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1HnGpFIDIEZ2mjvj_B00u7B3N2h3Dlp16/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6628.HEIC",
+   "fileId": "1vFOFTTMjW_23thcQyhWbpdgKpzenUEtG",
+   "ext": "heic",
+   "bytes": 1105002,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1vFOFTTMjW_23thcQyhWbpdgKpzenUEtG/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6629.HEIC",
+   "fileId": "1oQLwGjr131VYRonN27x3-5KVlX7f_Ykn",
+   "ext": "heic",
+   "bytes": 1733210,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1oQLwGjr131VYRonN27x3-5KVlX7f_Ykn/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6630.HEIC",
+   "fileId": "1_eMsvXyThN8PnmYhojW0SBq3uNNRZyle",
+   "ext": "heic",
+   "bytes": 1431908,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1_eMsvXyThN8PnmYhojW0SBq3uNNRZyle/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6631.HEIC",
+   "fileId": "1Q4rjCPGLIP2r6g9QGht1fxEkV6w8TV0R",
+   "ext": "heic",
+   "bytes": 1640079,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Q4rjCPGLIP2r6g9QGht1fxEkV6w8TV0R/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6632.HEIC",
+   "fileId": "1axRfx0pW20DIMkzzKXzjlvmMfJD_8n6A",
+   "ext": "heic",
+   "bytes": 1461022,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1axRfx0pW20DIMkzzKXzjlvmMfJD_8n6A/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6633.HEIC",
+   "fileId": "1KLMLp_9oT8RTOzBf8imUoW9IAaVdRtec",
+   "ext": "heic",
+   "bytes": 1412907,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1KLMLp_9oT8RTOzBf8imUoW9IAaVdRtec/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6634.HEIC",
+   "fileId": "1Xogo3P2SqWddxQcUDKU7AM_GjqwJGgKL",
+   "ext": "heic",
+   "bytes": 1327277,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Xogo3P2SqWddxQcUDKU7AM_GjqwJGgKL/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6635.HEIC",
+   "fileId": "1cS97e5clzmRECYwGycaRQUsgU_t1BSdx",
+   "ext": "heic",
+   "bytes": 1460513,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1cS97e5clzmRECYwGycaRQUsgU_t1BSdx/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6636.HEIC",
+   "fileId": "1z7vvk9NZcK97TiQvzL1pCqywcg63Vs2Z",
+   "ext": "heic",
+   "bytes": 1118168,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1z7vvk9NZcK97TiQvzL1pCqywcg63Vs2Z/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6637.HEIC",
+   "fileId": "17y3ZhDrsbZHazhVGHeVRNNnwMCmUUGeV",
+   "ext": "heic",
+   "bytes": 1408315,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/17y3ZhDrsbZHazhVGHeVRNNnwMCmUUGeV/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6638.HEIC",
+   "fileId": "1XcnjFpbovs9Ykprm37HwkH-Oacz9GRsm",
+   "ext": "heic",
+   "bytes": 1259026,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1XcnjFpbovs9Ykprm37HwkH-Oacz9GRsm/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6713.HEIC",
+   "fileId": "1Zwm25nRtxcawcYAkJcMwd0TskT7WrYCY",
+   "ext": "heic",
+   "bytes": 2016709,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Zwm25nRtxcawcYAkJcMwd0TskT7WrYCY/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6714.HEIC",
+   "fileId": "1tmDjxXkcv1owQnYjrB4WoclY53XN34yf",
+   "ext": "heic",
+   "bytes": 2275399,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1tmDjxXkcv1owQnYjrB4WoclY53XN34yf/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6715.HEIC",
+   "fileId": "1zmw3mPGxNzdW8lOuHCoq7hbPX9PQFfFP",
+   "ext": "heic",
+   "bytes": 2077778,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1zmw3mPGxNzdW8lOuHCoq7hbPX9PQFfFP/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6716.HEIC",
+   "fileId": "1JT2Bim6fsLiAlCZLRpIjFT7SItZOsIZv",
+   "ext": "heic",
+   "bytes": 2191920,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1JT2Bim6fsLiAlCZLRpIjFT7SItZOsIZv/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6717.HEIC",
+   "fileId": "1_hw8KNXIYa9SdbFrhMzGVbbgMMfQ7I2s",
+   "ext": "heic",
+   "bytes": 2283834,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1_hw8KNXIYa9SdbFrhMzGVbbgMMfQ7I2s/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6738.HEIC",
+   "fileId": "1UhPsNoTIK_VSg8i6dr_RfwAe4mi-4U3q",
+   "ext": "heic",
+   "bytes": 2258601,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1UhPsNoTIK_VSg8i6dr_RfwAe4mi-4U3q/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6739.HEIC",
+   "fileId": "1ddQyNcoAUthxQXkCyMDT0iAEH8mDGy6k",
+   "ext": "heic",
+   "bytes": 2951394,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1ddQyNcoAUthxQXkCyMDT0iAEH8mDGy6k/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6740.HEIC",
+   "fileId": "1kWhOfqufrniFsScvAWAr7LF35r3VONBA",
+   "ext": "heic",
+   "bytes": 2206834,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1kWhOfqufrniFsScvAWAr7LF35r3VONBA/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6741.HEIC",
+   "fileId": "1WhzJGmU3vZ93F8W1JjCl3I0z7fs5q_nL",
+   "ext": "heic",
+   "bytes": 2450835,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1WhzJGmU3vZ93F8W1JjCl3I0z7fs5q_nL/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6742.HEIC",
+   "fileId": "1spDfSjaYEqhtMuo9qI1YvxUcaPzlVglr",
+   "ext": "heic",
+   "bytes": 2033769,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1spDfSjaYEqhtMuo9qI1YvxUcaPzlVglr/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6743.HEIC",
+   "fileId": "1S-3nt8QPkau1hm0_rk-vqOl7nwexXKkM",
+   "ext": "heic",
+   "bytes": 2135168,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1S-3nt8QPkau1hm0_rk-vqOl7nwexXKkM/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6744.HEIC",
+   "fileId": "1ZGvXQMZZvj_n9ouGaqq-csNfH2RcAAY_",
+   "ext": "heic",
+   "bytes": 2275859,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1ZGvXQMZZvj_n9ouGaqq-csNfH2RcAAY_/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6745.HEIC",
+   "fileId": "1oaECifxZMlo0iV9jNnBcWzNuVPFgsuLJ",
+   "ext": "heic",
+   "bytes": 2398653,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1oaECifxZMlo0iV9jNnBcWzNuVPFgsuLJ/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6746.HEIC",
+   "fileId": "1k4Y8iQ3s-mcNVwpyakqxzCh3s_4Y_gum",
+   "ext": "heic",
+   "bytes": 2393797,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1k4Y8iQ3s-mcNVwpyakqxzCh3s_4Y_gum/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6747.HEIC",
+   "fileId": "1YEl3ASRYpJ0VS4e4iq4eqkZRCv0h2OWR",
+   "ext": "heic",
+   "bytes": 2228524,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1YEl3ASRYpJ0VS4e4iq4eqkZRCv0h2OWR/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6748.HEIC",
+   "fileId": "1ttOjxWaDg3sVvDYYl-wBRY8A_vt-QUwX",
+   "ext": "heic",
+   "bytes": 2414641,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1ttOjxWaDg3sVvDYYl-wBRY8A_vt-QUwX/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6749.HEIC",
+   "fileId": "1IVA0x-9hVyx8BShB7JD51C3qyEdwcAXx",
+   "ext": "heic",
+   "bytes": 2395359,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1IVA0x-9hVyx8BShB7JD51C3qyEdwcAXx/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6750.HEIC",
+   "fileId": "1RBpQzAaKHjiV6cqB-fiHD7MydCLvt1-q",
+   "ext": "heic",
+   "bytes": 2124548,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1RBpQzAaKHjiV6cqB-fiHD7MydCLvt1-q/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6751.HEIC",
+   "fileId": "1y8btrokIPCGAHnSgzZnklDMR5aQdtjX8",
+   "ext": "heic",
+   "bytes": 2735221,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1y8btrokIPCGAHnSgzZnklDMR5aQdtjX8/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6752.HEIC",
+   "fileId": "1O0UsnVm6RsRjg0zKk0d0GEmqbJc3C6bm",
+   "ext": "heic",
+   "bytes": 2536969,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1O0UsnVm6RsRjg0zKk0d0GEmqbJc3C6bm/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6753.HEIC",
+   "fileId": "1l_8ZEJMuXyXaXCTyUlTwxICxSC7w5S-d",
+   "ext": "heic",
+   "bytes": 2338784,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1l_8ZEJMuXyXaXCTyUlTwxICxSC7w5S-d/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6754.heic",
+   "fileId": "1DpjeF5eyUFReAmmK_pT6ny7gsdauTKen",
+   "ext": "heic",
+   "bytes": 2047158,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1DpjeF5eyUFReAmmK_pT6ny7gsdauTKen/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6755.HEIC",
+   "fileId": "1_AhWemmtBndORMixMLzROjwGKZ_zOKMj",
+   "ext": "heic",
+   "bytes": 2676480,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1_AhWemmtBndORMixMLzROjwGKZ_zOKMj/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6756.HEIC",
+   "fileId": "1sforikgXufVfCkMcFniHpKI4AdiXsmWc",
+   "ext": "heic",
+   "bytes": 2086293,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1sforikgXufVfCkMcFniHpKI4AdiXsmWc/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6757.HEIC",
+   "fileId": "11nyJe-VYNyFnICJTXDWWvRYGlBJEiDpf",
+   "ext": "heic",
+   "bytes": 2790163,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/11nyJe-VYNyFnICJTXDWWvRYGlBJEiDpf/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6758.HEIC",
+   "fileId": "1tP6swb2Ke917DhuOsqIYK_RzG2_1tw6T",
+   "ext": "heic",
+   "bytes": 1876669,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1tP6swb2Ke917DhuOsqIYK_RzG2_1tw6T/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6759.HEIC",
+   "fileId": "1b9iUoVTdBK0S-7DgLIIRgxwgARwAwwU5",
+   "ext": "heic",
+   "bytes": 2673035,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1b9iUoVTdBK0S-7DgLIIRgxwgARwAwwU5/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6760.HEIC",
+   "fileId": "1x_nCD2ICxO8shxMAEPf-77k_gA7UJk6O",
+   "ext": "heic",
+   "bytes": 2765079,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1x_nCD2ICxO8shxMAEPf-77k_gA7UJk6O/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6761.HEIC",
+   "fileId": "1iGjpMvwpxrN--eYbZ97jLgZDA9fb606h",
+   "ext": "heic",
+   "bytes": 2480373,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1iGjpMvwpxrN--eYbZ97jLgZDA9fb606h/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6762.HEIC",
+   "fileId": "1QQqLDNZt6MlYdvCiJtFPDQiHBJ1XMsGX",
+   "ext": "heic",
+   "bytes": 2127907,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1QQqLDNZt6MlYdvCiJtFPDQiHBJ1XMsGX/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6763.HEIC",
+   "fileId": "11wEeseg4cg5bC234zoEWi8JBJ_rhlUIm",
+   "ext": "heic",
+   "bytes": 2207259,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/11wEeseg4cg5bC234zoEWi8JBJ_rhlUIm/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6764.HEIC",
+   "fileId": "1UMIrzcW04GKREmCIwnjsl6WOrXUjPp8Q",
+   "ext": "heic",
+   "bytes": 2049275,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1UMIrzcW04GKREmCIwnjsl6WOrXUjPp8Q/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6765.HEIC",
+   "fileId": "1beN-kkZhLHA0llsHiYkDEgbI3K7BFKAx",
+   "ext": "heic",
+   "bytes": 2150205,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1beN-kkZhLHA0llsHiYkDEgbI3K7BFKAx/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6766.HEIC",
+   "fileId": "1kLPvagvPuKfqbBaOtbz2d-TBAdXUdeRj",
+   "ext": "heic",
+   "bytes": 2753184,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1kLPvagvPuKfqbBaOtbz2d-TBAdXUdeRj/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6767.HEIC",
+   "fileId": "19pemlisN4jOMT4rdnpGD3RVqpNHGrf-U",
+   "ext": "heic",
+   "bytes": 2060439,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/19pemlisN4jOMT4rdnpGD3RVqpNHGrf-U/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6768.HEIC",
+   "fileId": "1WP3mvYiocQTkFrbGtyIMN7FG7YbJv_fS",
+   "ext": "heic",
+   "bytes": 2459107,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1WP3mvYiocQTkFrbGtyIMN7FG7YbJv_fS/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6769.HEIC",
+   "fileId": "1uy9Z0g-PC33tD3Kw1iN2uULhWCM8aq6H",
+   "ext": "heic",
+   "bytes": 2183157,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1uy9Z0g-PC33tD3Kw1iN2uULhWCM8aq6H/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6770.HEIC",
+   "fileId": "1sZGyOw4tlxKHPy7IX0uhMioL5m6Pb2Vs",
+   "ext": "heic",
+   "bytes": 1969363,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1sZGyOw4tlxKHPy7IX0uhMioL5m6Pb2Vs/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6771.HEIC",
+   "fileId": "1eXBJJMAN1A59oueqOdiE6RLdMVOKTbml",
+   "ext": "heic",
+   "bytes": 2470215,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1eXBJJMAN1A59oueqOdiE6RLdMVOKTbml/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6772.HEIC",
+   "fileId": "1WEYPxM0usX700ULnfZOht3R-bRGCPvUT",
+   "ext": "heic",
+   "bytes": 2157883,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1WEYPxM0usX700ULnfZOht3R-bRGCPvUT/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6773.HEIC",
+   "fileId": "1oJu_8z8O8h95iFSIHHB3NCUW6O_zt2eG",
+   "ext": "heic",
+   "bytes": 2256504,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1oJu_8z8O8h95iFSIHHB3NCUW6O_zt2eG/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6774.HEIC",
+   "fileId": "1PkjLzHFVMrFOIo83lCWrPeExrHP_EpjG",
+   "ext": "heic",
+   "bytes": 2370322,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1PkjLzHFVMrFOIo83lCWrPeExrHP_EpjG/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6775.HEIC",
+   "fileId": "1nFkFsS-Id8SVWGsIEx0nZRaQk9DL9BUa",
+   "ext": "heic",
+   "bytes": 2254785,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1nFkFsS-Id8SVWGsIEx0nZRaQk9DL9BUa/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6776.HEIC",
+   "fileId": "1X5kgaInp2pqNAzUYVZjWhVmf7rSS3NxO",
+   "ext": "heic",
+   "bytes": 2268092,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1X5kgaInp2pqNAzUYVZjWhVmf7rSS3NxO/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6777.HEIC",
+   "fileId": "1lY6mErqmAt6_v-OCIHOha7DUnAwYiuFp",
+   "ext": "heic",
+   "bytes": 2282165,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1lY6mErqmAt6_v-OCIHOha7DUnAwYiuFp/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6783.HEIC",
+   "fileId": "1tATfv7WBC_x5wF7MYy53gc-_P4D96N70",
+   "ext": "heic",
+   "bytes": 2740048,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1tATfv7WBC_x5wF7MYy53gc-_P4D96N70/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6784.HEIC",
+   "fileId": "1c6cEHT_fqlVJZvVYo-hPguKaU4cuc84g",
+   "ext": "heic",
+   "bytes": 2519075,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1c6cEHT_fqlVJZvVYo-hPguKaU4cuc84g/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6785.HEIC",
+   "fileId": "1_MxzOFIU58Vvt6Nys4EBuBGkhvt9SdxM",
+   "ext": "heic",
+   "bytes": 2716303,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1_MxzOFIU58Vvt6Nys4EBuBGkhvt9SdxM/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6786.HEIC",
+   "fileId": "1ZNqIY_2gVR4bigXxePvHTevCcXPlPpXI",
+   "ext": "heic",
+   "bytes": 2451454,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1ZNqIY_2gVR4bigXxePvHTevCcXPlPpXI/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6787.HEIC",
+   "fileId": "16nmCTV-FfqK_-VDa1V9fnrgkhjkilrp6",
+   "ext": "heic",
+   "bytes": 2664727,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/16nmCTV-FfqK_-VDa1V9fnrgkhjkilrp6/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6788.HEIC",
+   "fileId": "1HFBTl04ZpjoCrmjJSgm-u33f9gzmIi0M",
+   "ext": "heic",
+   "bytes": 2489606,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1HFBTl04ZpjoCrmjJSgm-u33f9gzmIi0M/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6789.HEIC",
+   "fileId": "1_7gjcjoDHG49DB9clws86_Jl5oRtSuVg",
+   "ext": "heic",
+   "bytes": 2680771,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1_7gjcjoDHG49DB9clws86_Jl5oRtSuVg/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6790.HEIC",
+   "fileId": "1Ywc1fR_tDq7jftNS2KECq-PkSO-Eo5cg",
+   "ext": "heic",
+   "bytes": 2297279,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Ywc1fR_tDq7jftNS2KECq-PkSO-Eo5cg/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6791.HEIC",
+   "fileId": "1dG93R-4PeyCRljA0Nk1x7mlZ29kiikgM",
+   "ext": "heic",
+   "bytes": 2676364,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1dG93R-4PeyCRljA0Nk1x7mlZ29kiikgM/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_6792.HEIC",
+   "fileId": "1eUT3WAeHt4lXL95s89A3fzSzEH6LqW5a",
+   "ext": "heic",
+   "bytes": 2663533,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1eUT3WAeHt4lXL95s89A3fzSzEH6LqW5a/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7652.HEIC",
+   "fileId": "17IHBezRGyZ539Rxln8WG1ak89ETmfalm",
+   "ext": "heic",
+   "bytes": 1371197,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/17IHBezRGyZ539Rxln8WG1ak89ETmfalm/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7663.HEIC",
+   "fileId": "1fLooMZMi-tgrhicbGxmlmoTJxhPo0oVo",
+   "ext": "heic",
+   "bytes": 1512475,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1fLooMZMi-tgrhicbGxmlmoTJxhPo0oVo/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7678.HEIC",
+   "fileId": "1heKSRlUXY3S0vDGMcniXmWZGgE10_T3M",
+   "ext": "heic",
+   "bytes": 2430166,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1heKSRlUXY3S0vDGMcniXmWZGgE10_T3M/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7679.HEIC",
+   "fileId": "1diK6ZVlB09yLMQeO5TriCoSEZSFIyNI5",
+   "ext": "heic",
+   "bytes": 2615289,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1diK6ZVlB09yLMQeO5TriCoSEZSFIyNI5/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7680.HEIC",
+   "fileId": "1rU_6yUyr55yJ3gLH3ZC99CC0LrD6vCfP",
+   "ext": "heic",
+   "bytes": 2569600,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1rU_6yUyr55yJ3gLH3ZC99CC0LrD6vCfP/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7681.HEIC",
+   "fileId": "1Ngq94MpcnHx74Sfv2b08PbnBtRcQ4N63",
+   "ext": "heic",
+   "bytes": 2495526,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Ngq94MpcnHx74Sfv2b08PbnBtRcQ4N63/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7682.HEIC",
+   "fileId": "1k83aHJHmlP9IkR6yV84pTBdtcgRXwFDB",
+   "ext": "heic",
+   "bytes": 2822787,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1k83aHJHmlP9IkR6yV84pTBdtcgRXwFDB/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7683.HEIC",
+   "fileId": "1uPwVz_zCN_g9OStzds7bjHnJ25-R-Cyp",
+   "ext": "heic",
+   "bytes": 2601436,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1uPwVz_zCN_g9OStzds7bjHnJ25-R-Cyp/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7684.HEIC",
+   "fileId": "1R1jZK89mXgfsQJWFwYKIFAMRa_3h_nnH",
+   "ext": "heic",
+   "bytes": 2538014,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1R1jZK89mXgfsQJWFwYKIFAMRa_3h_nnH/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7685.HEIC",
+   "fileId": "1ASKZG_NMTKl2km4eRF5R-8UZSHeGcmI3",
+   "ext": "heic",
+   "bytes": 2270106,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1ASKZG_NMTKl2km4eRF5R-8UZSHeGcmI3/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7686.HEIC",
+   "fileId": "1gVEbjiPAFHNxkihtGB0pPvtrWJbkhBE9",
+   "ext": "heic",
+   "bytes": 2472057,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1gVEbjiPAFHNxkihtGB0pPvtrWJbkhBE9/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7687.HEIC",
+   "fileId": "14FB_1YdIccNVs1KWRBTzBIuLxlpcx6Dy",
+   "ext": "heic",
+   "bytes": 2471135,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/14FB_1YdIccNVs1KWRBTzBIuLxlpcx6Dy/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7688.HEIC",
+   "fileId": "1wO-OSPo5nizT0p6q7tYHP-BoXjE-kZrC",
+   "ext": "heic",
+   "bytes": 2239575,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1wO-OSPo5nizT0p6q7tYHP-BoXjE-kZrC/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7689.HEIC",
+   "fileId": "12COv7T_A8pq8A1GntWb3UQtvhXv1ZNIw",
+   "ext": "heic",
+   "bytes": 2275963,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/12COv7T_A8pq8A1GntWb3UQtvhXv1ZNIw/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7690.HEIC",
+   "fileId": "1TcLxTzSy3rPt9wg_WxsNAN9MugjhFSX0",
+   "ext": "heic",
+   "bytes": 1976747,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1TcLxTzSy3rPt9wg_WxsNAN9MugjhFSX0/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7691.HEIC",
+   "fileId": "1-lJa3YS8h--aA8YJvg4cP7fFWUJQpjTS",
+   "ext": "heic",
+   "bytes": 2427476,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1-lJa3YS8h--aA8YJvg4cP7fFWUJQpjTS/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7692.HEIC",
+   "fileId": "1OWodm4e4FuVL7vSgslHZ_NorbR2zp58G",
+   "ext": "heic",
+   "bytes": 2959990,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1OWodm4e4FuVL7vSgslHZ_NorbR2zp58G/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7693.HEIC",
+   "fileId": "173kZ8Iii31UtXT-s6ishNGyhPXc4a3OL",
+   "ext": "heic",
+   "bytes": 2792867,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/173kZ8Iii31UtXT-s6ishNGyhPXc4a3OL/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7694.HEIC",
+   "fileId": "1FZXxi1W66aARZ7CVjHcPC5gXQvafTV-X",
+   "ext": "heic",
+   "bytes": 2931031,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1FZXxi1W66aARZ7CVjHcPC5gXQvafTV-X/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7695.HEIC",
+   "fileId": "17qyhPa70aVbOOnJlEEGFrSndkQMXcAxl",
+   "ext": "heic",
+   "bytes": 2744670,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/17qyhPa70aVbOOnJlEEGFrSndkQMXcAxl/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7696.HEIC",
+   "fileId": "1NWEcAi_6gypO7IBaLZVpumR1cFAqdNN7",
+   "ext": "heic",
+   "bytes": 2928705,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1NWEcAi_6gypO7IBaLZVpumR1cFAqdNN7/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7697.HEIC",
+   "fileId": "1PDqq-M8lzIOoK36KjoSKWR1OBeg5GEY3",
+   "ext": "heic",
+   "bytes": 2255185,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1PDqq-M8lzIOoK36KjoSKWR1OBeg5GEY3/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7698.HEIC",
+   "fileId": "1eOzCnjHi7vXzvPT8GcvndTeUzSPuBqAm",
+   "ext": "heic",
+   "bytes": 2764906,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1eOzCnjHi7vXzvPT8GcvndTeUzSPuBqAm/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7699.HEIC",
+   "fileId": "1kRml9qLYgF2yWs4wqt_Far4G4hzLLtiH",
+   "ext": "heic",
+   "bytes": 2520190,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1kRml9qLYgF2yWs4wqt_Far4G4hzLLtiH/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7700.HEIC",
+   "fileId": "1cGpEN649bQe3tdWD425r3fpA3DnPOiGw",
+   "ext": "heic",
+   "bytes": 2863891,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1cGpEN649bQe3tdWD425r3fpA3DnPOiGw/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7701.HEIC",
+   "fileId": "1iuo2GUh1VY1Sp0MUmA06lrH_1Okcvshg",
+   "ext": "heic",
+   "bytes": 2317958,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1iuo2GUh1VY1Sp0MUmA06lrH_1Okcvshg/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7702.HEIC",
+   "fileId": "1gjYti2KFgveUCoEEMj3hUEZRVocAJ3pO",
+   "ext": "heic",
+   "bytes": 2976584,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1gjYti2KFgveUCoEEMj3hUEZRVocAJ3pO/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7703.HEIC",
+   "fileId": "1TgsdRLwDiWHZj0ye-BBV_u4jon8y2VEk",
+   "ext": "heic",
+   "bytes": 2998002,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1TgsdRLwDiWHZj0ye-BBV_u4jon8y2VEk/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_7704.HEIC",
+   "fileId": "15cZ8n8_NkHxVcPRbeVW-4pIbVh29xmIF",
+   "ext": "heic",
+   "bytes": 2623767,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/15cZ8n8_NkHxVcPRbeVW-4pIbVh29xmIF/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8349.HEIC",
+   "fileId": "1XThzuq7oxgynj8dmfNIsUVY3LMYJwOWt",
+   "ext": "heic",
+   "bytes": 1528605,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1XThzuq7oxgynj8dmfNIsUVY3LMYJwOWt/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8482.HEIC",
+   "fileId": "1B4yV9Rpe3_mBB-xzGrCrYmHeou5Fxlrt",
+   "ext": "heic",
+   "bytes": 2483004,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1B4yV9Rpe3_mBB-xzGrCrYmHeou5Fxlrt/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8483.HEIC",
+   "fileId": "1ByuLwjJcHcP3YfzAX_qyub4Y85nOSwnt",
+   "ext": "heic",
+   "bytes": 2421950,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1ByuLwjJcHcP3YfzAX_qyub4Y85nOSwnt/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8484.HEIC",
+   "fileId": "11QGSXU24x3yBjjuRq9gi7tSfD3FaDV2q",
+   "ext": "heic",
+   "bytes": 2243349,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/11QGSXU24x3yBjjuRq9gi7tSfD3FaDV2q/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8485.HEIC",
+   "fileId": "1IGlixj30_TmZeSwFw3sGknad9IkCmwdK",
+   "ext": "heic",
+   "bytes": 2136661,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1IGlixj30_TmZeSwFw3sGknad9IkCmwdK/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8516.HEIC",
+   "fileId": "1hoIQCZSNfxsUEfA60qHJFBtzDd8ITeSN",
+   "ext": "heic",
+   "bytes": 1497314,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1hoIQCZSNfxsUEfA60qHJFBtzDd8ITeSN/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8518.HEIC",
+   "fileId": "1-HC-0mekXW4M_tQY2mYHAJvFQUG09ppw",
+   "ext": "heic",
+   "bytes": 1739116,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1-HC-0mekXW4M_tQY2mYHAJvFQUG09ppw/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8519.HEIC",
+   "fileId": "1iwUGHj1RZf5n49rHC6YZUDruWq8Oaw0C",
+   "ext": "heic",
+   "bytes": 1641588,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1iwUGHj1RZf5n49rHC6YZUDruWq8Oaw0C/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8520.HEIC",
+   "fileId": "1ZZZs1wDbCb4JAx9F99VBCU1DapcUoz1U",
+   "ext": "heic",
+   "bytes": 1738947,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1ZZZs1wDbCb4JAx9F99VBCU1DapcUoz1U/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8522.HEIC",
+   "fileId": "11rj_fykzJcDaE6KRZNosHrK7aj-Wyso3",
+   "ext": "heic",
+   "bytes": 1702761,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/11rj_fykzJcDaE6KRZNosHrK7aj-Wyso3/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8543.PNG",
+   "fileId": "1D-HNIEpwBW8aSv7D2ZaraykrxFcdOlXq",
+   "ext": "png",
+   "bytes": 3032754,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1D-HNIEpwBW8aSv7D2ZaraykrxFcdOlXq/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8544.PNG",
+   "fileId": "1Yzvm0DcHCHFN_64_BDwmDrlnJ6ESr2Z_",
+   "ext": "png",
+   "bytes": 2837141,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Yzvm0DcHCHFN_64_BDwmDrlnJ6ESr2Z_/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8545.PNG",
+   "fileId": "1fN7AD-ZtkQ_9Ait2e5nwWQkdhT-vHLwC",
+   "ext": "png",
+   "bytes": 2895302,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1fN7AD-ZtkQ_9Ait2e5nwWQkdhT-vHLwC/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8546.PNG",
+   "fileId": "1RayQGSEVVC8VbzzJu9yUckUIJAtCf7sX",
+   "ext": "png",
+   "bytes": 2999989,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1RayQGSEVVC8VbzzJu9yUckUIJAtCf7sX/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8547.PNG",
+   "fileId": "10vsmJG9UkIgP5AqzSzcoUefZLw3rftrG",
+   "ext": "png",
+   "bytes": 3425956,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/10vsmJG9UkIgP5AqzSzcoUefZLw3rftrG/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8548.PNG",
+   "fileId": "11cgZLhs1IMkA9CH6_dVTJi7CbXHrvvpx",
+   "ext": "png",
+   "bytes": 3350517,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/11cgZLhs1IMkA9CH6_dVTJi7CbXHrvvpx/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8549.PNG",
+   "fileId": "1rEEnyuoetmNlAABzBi0WvJFlOJPFXs0X",
+   "ext": "png",
+   "bytes": 2988901,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1rEEnyuoetmNlAABzBi0WvJFlOJPFXs0X/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8960.HEIC",
+   "fileId": "1FA0Pbd7cGts56-_9YgVHIHvyyp4L5_jI",
+   "ext": "heic",
+   "bytes": 2386031,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1FA0Pbd7cGts56-_9YgVHIHvyyp4L5_jI/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8961.HEIC",
+   "fileId": "1t2iyD4tCxuTQ6eQkq6RLfjtNQzRKCyVU",
+   "ext": "heic",
+   "bytes": 2394478,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1t2iyD4tCxuTQ6eQkq6RLfjtNQzRKCyVU/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8962.HEIC",
+   "fileId": "153vC2f1bvDbaQYuq4L3qxTTrcxajYDkH",
+   "ext": "heic",
+   "bytes": 2214075,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/153vC2f1bvDbaQYuq4L3qxTTrcxajYDkH/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8963.HEIC",
+   "fileId": "1Pur9OxxuF_Er19Aj3bNxD4ec4Zo49Hip",
+   "ext": "heic",
+   "bytes": 2542080,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1Pur9OxxuF_Er19Aj3bNxD4ec4Zo49Hip/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_8964.HEIC",
+   "fileId": "1HNc8k6UVraQspxgU_zBzPuPvNrC5K1fT",
+   "ext": "heic",
+   "bytes": 2132327,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1HNc8k6UVraQspxgU_zBzPuPvNrC5K1fT/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_9465.HEIC",
+   "fileId": "1JF7Z5UmMihxT4h5YZ8Ue0D54CgLYD9__",
+   "ext": "heic",
+   "bytes": 1428049,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1JF7Z5UmMihxT4h5YZ8Ue0D54CgLYD9__/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_9847.HEIC",
+   "fileId": "1e-O44Gt8g-wNSVW78INJIwpvhrI8WW4E",
+   "ext": "heic",
+   "bytes": 1594023,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1e-O44Gt8g-wNSVW78INJIwpvhrI8WW4E/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_9849.HEIC",
+   "fileId": "1gofkeYtIeb91NznvKyRwT8J1S7p19Hmk",
+   "ext": "heic",
+   "bytes": 1681331,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1gofkeYtIeb91NznvKyRwT8J1S7p19Hmk/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_9850.HEIC",
+   "fileId": "1G6uygc8U0ZeCMZaIL2xzGj2L8MNNwN9x",
+   "ext": "heic",
+   "bytes": 1646235,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1G6uygc8U0ZeCMZaIL2xzGj2L8MNNwN9x/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_9857.HEIC",
+   "fileId": "1M5DOKxs-BVo2B48ORlQ69sDJr-3Oeimk",
+   "ext": "heic",
+   "bytes": 1532692,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1M5DOKxs-BVo2B48ORlQ69sDJr-3Oeimk/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_9860.HEIC",
+   "fileId": "1MEnviDe8XfL7lbfAniD_aL2pYooHnb0M",
+   "ext": "heic",
+   "bytes": 1621248,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1MEnviDe8XfL7lbfAniD_aL2pYooHnb0M/view",
+   "status": "pending"
+  },
+  {
+   "name": "IMG_9862.HEIC",
+   "fileId": "1YLpvpsVSS6riVU9mTD33fgMga567ldrf",
+   "ext": "heic",
+   "bytes": 1445609,
+   "duplicates": 0,
+   "link": "https://drive.google.com/file/d/1YLpvpsVSS6riVU9mTD33fgMga567ldrf/view",
+   "status": "pending"
+  }
+ ]
+}
