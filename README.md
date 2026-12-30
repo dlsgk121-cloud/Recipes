@@ -2,7 +2,7 @@
 
 베이킹 레시피를 **파일 하나**로 관리하는 오프라인 단일 HTML 대시보드입니다. 서버도, 계정도, 구독도 없이 브라우저에서 바로 열립니다.
 
-**▶ 라이브 페이지: https://dlsgk121-cloud.github.io/recipes/**
+**▶ 라이브 페이지: https://dlsgk121-cloud.github.io/Recipes/**
 
 ## 주요 기능
 
