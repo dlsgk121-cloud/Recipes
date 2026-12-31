@@ -16,9 +16,9 @@
    "jpg": 16,
    "png": 15
   },
-  "transcribedPhotos": 68,
-  "pendingPhotos": 290,
-  "recipesFromDrive": 46
+  "transcribedPhotos": 74,
+  "pendingPhotos": 284,
+  "recipesFromDrive": 49
  },
  "photos": [
   {
@@ -1555,9 +1555,15 @@
    "bytes": 1507037,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1GID9H4utR5C9ppHJeeCgimzKV9xEJMXD/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1WZ5uhHdXzRT1G3EbLfwYGGFfaMkP3jNu"
+   ],
+   "recipes": [
+    {
+     "recipeId": "pate-feuilletee",
+     "title": "파트 퓌이테"
+    }
    ]
   },
   {
@@ -1567,9 +1573,15 @@
    "bytes": 1468896,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1X1dM21QAIIWfcHbuTt_B6UCOIfNEXK94/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1XT5syHQyqCaYG8lXJr51CmwrOgAeP6SI"
+   ],
+   "recipes": [
+    {
+     "recipeId": "apple-pie",
+     "title": "애플파이"
+    }
    ]
   },
   {
@@ -1579,9 +1591,15 @@
    "bytes": 1608185,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/169ykcAXCtvBB9nmSJ3cvlGhmSQg5OvUO/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1Z3sz7YiTyYzeg7lg5GQZbJ0bRNUAC_bz"
+   ],
+   "recipes": [
+    {
+     "recipeId": "apple-pie",
+     "title": "애플파이"
+    }
    ]
   },
   {
@@ -1591,9 +1609,15 @@
    "bytes": 1739098,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1iw0dgICbXdMvy9vwA1kYo7U-EG1JOdS9/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1gLfm8xTAZQULkmLsf4U-Uyxw3LR4sdTm"
+   ],
+   "recipes": [
+    {
+     "recipeId": "hazelnut-mille-feuille",
+     "title": "헤이즐넛 밀퓌유"
+    }
    ]
   },
   {
@@ -1603,9 +1627,15 @@
    "bytes": 1560619,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1k9K89flCkLu8pJcIYGojHEq81OftjaPG/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1c-U7g28jJQDDS4BbxKhicZyNF4AOBg0x"
+   ],
+   "recipes": [
+    {
+     "recipeId": "hazelnut-mille-feuille",
+     "title": "헤이즐넛 밀퓌유"
+    }
    ]
   },
   {
@@ -1615,9 +1645,15 @@
    "bytes": 1611967,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/19Oz2RD0RPZNrSl2-vSg5nYJSMNpKQ5Pg/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1WkaICY_8Jdmo7uHcS3zB7uzVZMYYJEvm"
+   ],
+   "recipes": [
+    {
+     "recipeId": "hazelnut-mille-feuille",
+     "title": "헤이즐넛 밀퓌유"
+    }
    ]
   },
   {
