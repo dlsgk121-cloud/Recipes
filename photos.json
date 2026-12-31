@@ -16,9 +16,9 @@
    "jpg": 16,
    "png": 15
   },
-  "transcribedPhotos": 46,
-  "pendingPhotos": 312,
-  "recipesFromDrive": 35
+  "transcribedPhotos": 58,
+  "pendingPhotos": 300,
+  "recipesFromDrive": 43
  },
  "photos": [
   {
@@ -1270,7 +1270,13 @@
    "bytes": 1667283,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1DDYQI-iXwG0Xs5nh7-0-57IG1n5vQmx7/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "orange-pound-cake",
+     "title": "오렌지 파운드케이크"
+    }
+   ]
   },
   {
    "name": "IMG_4635.HEIC",
@@ -1279,9 +1285,15 @@
    "bytes": 1357349,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1f74g9yww1PI0OmI0gPSr-SzH_A7iDTdd/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1The2Qv0My176Qjq51wfcgXGbwWCiyU0u"
+   ],
+   "recipes": [
+    {
+     "recipeId": "orange-pound-cake",
+     "title": "오렌지 파운드케이크"
+    }
    ]
   },
   {
@@ -1291,9 +1303,15 @@
    "bytes": 1618940,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1S2LVZvA2LsnB1q4jvtV-D5PXgdhuZrkD/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1aa46g_TBYvzPwo33_89PejXjHrigtLB5"
+   ],
+   "recipes": [
+    {
+     "recipeId": "orange-pound-cake",
+     "title": "오렌지 파운드케이크"
+    }
    ]
   },
   {
@@ -1303,9 +1321,15 @@
    "bytes": 1699935,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1-NPd4aWTcCmMzFZ5I8G-TVg_QTPsZXnP/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "17fWaGZK0AajK5p3EjWkJ4yyLnh0_aItk"
+   ],
+   "recipes": [
+    {
+     "recipeId": "orange-pound-cake",
+     "title": "오렌지 파운드케이크"
+    }
    ]
   },
   {
@@ -1315,7 +1339,13 @@
    "bytes": 1713187,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1jkbHnyL2QE3Hx1POBZAW-NxdDqLgHB6Y/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "espresso-pound-cake",
+     "title": "에스프레소 파운드케이크"
+    }
+   ]
   },
   {
    "name": "IMG_4640.HEIC",
@@ -1324,9 +1354,15 @@
    "bytes": 1424119,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1hOXBWzQkkvKG_Hn1dzRffmOg9Wa2dYQC/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1wFJnN3gpRuj8GjSYR6t5b8EOGVt04Drh"
+   ],
+   "recipes": [
+    {
+     "recipeId": "espresso-pound-cake",
+     "title": "에스프레소 파운드케이크"
+    }
    ]
   },
   {
@@ -1336,9 +1372,15 @@
    "bytes": 1393325,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/13JCkGPh9A6G0KBg-XrN1INTX5qECI-in/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1sAdEWkfKgRvCkaQ-fZxik8bgUhgyd-e6"
+   ],
+   "recipes": [
+    {
+     "recipeId": "espresso-pound-cake",
+     "title": "에스프레소 파운드케이크"
+    }
    ]
   },
   {
@@ -3757,7 +3799,13 @@
    "bytes": 1594023,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1e-O44Gt8g-wNSVW78INJIwpvhrI8WW4E/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "garlic-cheese-quiche",
+     "title": "마늘 치즈 키슈"
+    }
+   ]
   },
   {
    "name": "IMG_9849.HEIC",
@@ -3766,7 +3814,13 @@
    "bytes": 1681331,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1gofkeYtIeb91NznvKyRwT8J1S7p19Hmk/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "bacon-asparagus-potato-cream-campagne",
+     "title": "베이컨과 아스파라거스를 올린 감자 크림 캄파뉴"
+    }
+   ]
   },
   {
    "name": "IMG_9850.HEIC",
@@ -3775,7 +3829,13 @@
    "bytes": 1646235,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1G6uygc8U0ZeCMZaIL2xzGj2L8MNNwN9x/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "sausage-cheddar-bumpy-bagel",
+     "title": "소시지와 체다 치즈가 들어간 올록볼록 베이글"
+    }
+   ]
   },
   {
    "name": "IMG_9857.HEIC",
@@ -3784,7 +3844,8 @@
    "bytes": 1532692,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1M5DOKxs-BVo2B48ORlQ69sDJr-3Oeimk/view",
-   "status": "pending"
+   "status": "pending",
+   "note": "발효·제과 이론 설명 페이지(레시피 아님) — 전사 대상에서 제외"
   },
   {
    "name": "IMG_9860.HEIC",
@@ -3793,7 +3854,17 @@
    "bytes": 1621248,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1MEnviDe8XfL7lbfAniD_aL2pYooHnb0M/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "viva-cheese-loaf",
+     "title": "비바 치즈 식빵"
+    },
+    {
+     "recipeId": "chocolat-castella",
+     "title": "쇼콜라 카스텔라"
+    }
+   ]
   },
   {
    "name": "IMG_9862.HEIC",
@@ -3802,7 +3873,13 @@
    "bytes": 1445609,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1YLpvpsVSS6riVU9mTD33fgMga567ldrf/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "corn-cream-sausage-bread",
+     "title": "옥수수크림 소시지빵"
+    }
+   ]
   }
  ]
 }

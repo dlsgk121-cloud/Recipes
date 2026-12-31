@@ -8,7 +8,8 @@
     "IMG_8353.jpg — 딸기 로즈마리 케이크 (page 74, DECEMBER 2026)",
     "IMG_8351.jpg — 페루 레이어 케이크 (page 147, DECEMBER 2026)",
     "Google Drive 베이킹 폴더 사진 20장 (IMG_5641~IMG_5662) — 첫 정밀 전사 묶음 (2026-12-31)",
-    "Google Drive 베이킹 폴더 사진 26장 (IMG_6607~IMG_6633) — 2차 정밀 전사 묶음 (2026-12-31)"
+    "Google Drive 베이킹 폴더 사진 26장 (IMG_6607~IMG_6633) — 2차 정밀 전사 묶음 (2026-12-31)",
+    "Google Drive 베이킹 폴더 사진 12장 (IMG_9847·9849·9850·9860·9862, IMG_4634~4641) — 3차 정밀 전사 묶음 (2026-12-31)"
   ],
   "updatedAt": "2026-12-31",
   "settings": {
@@ -66,7 +67,8 @@
       "group": "유제품·액체",
       "aliases": [
         "크림 치즈",
-        "cream cheese"
+        "cream cheese",
+        "앵커 크림치즈"
       ]
     },
     {
@@ -125,7 +127,8 @@
       "aliases": [
         "플레인 요거트",
         "그릭요거트",
-        "요구르트"
+        "요구르트",
+        "플레인요거트"
       ]
     },
     {
@@ -411,7 +414,8 @@
       "group": "초콜릿",
       "aliases": [
         "밀크 커버춰",
-        "milk chocolate"
+        "milk chocolate",
+        "밀크초콜릿"
       ]
     },
     {
@@ -515,7 +519,8 @@
         "달걀",
         "계란",
         "전란",
-        "egg"
+        "egg",
+        "달걀전란"
       ],
       "pieceGrams": 50,
       "pieceNote": "달걀 1개 ≈ 50g(껍질 제외) 기준"
@@ -562,7 +567,9 @@
       "aliases": [
         "쿠앵트로",
         "오렌지 리큐르",
-        "cointreau"
+        "cointreau",
+        "오렌지리큐어",
+        "오렌지 리큐어"
       ]
     },
     {
@@ -1670,6 +1677,262 @@
       "aliases": [
         "바닐라맛 웨이퍼",
         "웨이퍼"
+      ]
+    },
+    {
+      "name": "그뤼에르 치즈",
+      "group": "유제품·액체",
+      "aliases": [
+        "그뤼에르",
+        "gruyere",
+        "gruyère"
+      ]
+    },
+    {
+      "name": "마루알 치즈",
+      "group": "유제품·액체",
+      "aliases": [
+        "마루알",
+        "maroilles"
+      ]
+    },
+    {
+      "name": "체다 치즈",
+      "group": "유제품·액체",
+      "aliases": [
+        "체다치즈",
+        "cheddar",
+        "체다"
+      ]
+    },
+    {
+      "name": "슈크림",
+      "group": "유제품·액체",
+      "aliases": [
+        "커스터드 크림",
+        "커스터드크림",
+        "커스터드"
+      ]
+    },
+    {
+      "name": "유산균 음료",
+      "group": "유제품·액체",
+      "aliases": [
+        "비피더스",
+        "유산균음료",
+        "유산균 음료(비피더스)"
+      ]
+    },
+    {
+      "name": "버터크림",
+      "group": "유제품·액체",
+      "aliases": [
+        "버터 크림",
+        "buttercream",
+        "버터크림(시판)"
+      ]
+    },
+    {
+      "name": "가루미 강력 쌀가루",
+      "group": "밀가루·가루",
+      "aliases": [
+        "강력 쌀가루",
+        "가루미 강력쌀가루",
+        "가루미 강력 쌀가루a",
+        "가루미 강력 쌀가루b"
+      ]
+    },
+    {
+      "name": "가루미 박력 쌀가루",
+      "group": "밀가루·가루",
+      "aliases": [
+        "박력 쌀가루",
+        "가루미 박력쌀가루"
+      ]
+    },
+    {
+      "name": "원두가루",
+      "group": "밀가루·가루",
+      "aliases": [
+        "커피 원두 가루",
+        "원두 분말",
+        "원두 분태"
+      ]
+    },
+    {
+      "name": "단과자 불도우",
+      "group": "밀가루·가루",
+      "aliases": [
+        "불도우",
+        "단과자 반죽",
+        "단과자불도우"
+      ]
+    },
+    {
+      "name": "세미 드라이 이스트",
+      "group": "팽창제·응고제",
+      "aliases": [
+        "세미드라이이스트",
+        "semi dry yeast",
+        "세미 드라이"
+      ]
+    },
+    {
+      "name": "유산균 종",
+      "group": "팽창제·응고제",
+      "aliases": [
+        "유산균종",
+        "유산균 스타터"
+      ]
+    },
+    {
+      "name": "원두 모양 초콜릿",
+      "group": "초콜릿",
+      "aliases": [
+        "원두모양초콜릿",
+        "커피콩 초콜릿",
+        "원두 초콜릿"
+      ]
+    },
+    {
+      "name": "깔루아",
+      "group": "지방·당·달걀·향료",
+      "aliases": [
+        "kahlua",
+        "깔루아 리큐르"
+      ]
+    },
+    {
+      "name": "바질 페스토",
+      "group": "지방·당·달걀·향료",
+      "aliases": [
+        "바질페스토",
+        "basil pesto"
+      ]
+    },
+    {
+      "name": "광택제",
+      "group": "지방·당·달걀·향료",
+      "aliases": [
+        "광택 액",
+        "광택제 스프레이",
+        "에그워시"
+      ]
+    },
+    {
+      "name": "오렌지",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "슬라이스한 오렌지",
+        "오렌지 제스트",
+        "오렌지제스트",
+        "오렌지 껍질",
+        "orange"
+      ]
+    },
+    {
+      "name": "월계수 잎",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "월계수잎",
+        "bay leaf"
+      ]
+    },
+    {
+      "name": "마늘 플레이크",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "마늘칩",
+        "마늘 플레이크",
+        "fried garlic"
+      ]
+    },
+    {
+      "name": "판체타",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "pancetta",
+        "이탈리아식 베이컨"
+      ]
+    },
+    {
+      "name": "처빌",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "처빌 잎",
+        "chervil"
+      ]
+    },
+    {
+      "name": "파슬리 가루",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "파슬리가루",
+        "건파슬리",
+        "parsley"
+      ]
+    },
+    {
+      "name": "비엔나 소시지",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "비엔나소시지",
+        "미니 소시지",
+        "vienna sausage"
+      ]
+    },
+    {
+      "name": "빅후랑크 소시지",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "빅 후랑크",
+        "후랑크 소시지",
+        "프랑크 소시지"
+      ]
+    },
+    {
+      "name": "아스파라거스",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "asparagus",
+        "그린 아스파라거스"
+      ]
+    },
+    {
+      "name": "스위트콘",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "스위트 콘",
+        "옥수수 통조림",
+        "캔 옥수수",
+        "sweet corn"
+      ]
+    },
+    {
+      "name": "비트",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "비트즙",
+        "비트 퓌레",
+        "beet"
+      ]
+    },
+    {
+      "name": "건 바질",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "건바질",
+        "드라이 바질",
+        "바질"
+      ]
+    },
+    {
+      "name": "쌀 크로캉",
+      "group": "과일·허브·기타",
+      "aliases": [
+        "쌀크로캉",
+        "크로칸트",
+        "쌀 크런치"
       ]
     }
   ],
@@ -11060,6 +11323,1714 @@
           ],
           "steps": [
             "케이크가 완전히 식으면 윗면을 평평하게 다듬은 뒤 바닥 시트로 쓸 것을 골라 케이크 스탠드나 서빙 접시에 올린다. L자 스패툴러로 둘세 데 레체 버터크림 1/2을 펴 바른다. 다음 시트를 올리고 똑같이 버터크림을 바른 뒤 마지막 시트로 덮는다. 남겨둔 바닐라 스위스 머랭 버터크림으로 케이크 윗면과 옆면을 프로스팅한다"
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "id": "garlic-cheese-quiche",
+      "title": "마늘 치즈 키슈",
+      "category": "구움과자",
+      "chef": "박준우 / 오븐마마",
+      "source": "Drive 사진 · IMG_9847.HEIC (p.202)",
+      "yield": "10개 분량",
+      "description": "케이크 같은 식감의 파트 브리제를 지름 9cm 원형 틀에 깔고, 마늘 콩피·판체타 소테·달걀 충전물을 채워 세 가지 치즈를 올린 뒤 180℃ 컨벡션 오븐에서 구운 키슈.",
+      "basePan": null,
+      "highlights": [
+        {
+          "kind": "oven",
+          "label": "굽기",
+          "value": "180℃ 컨벡션 오븐 · 15분 정도"
+        },
+        {
+          "kind": "oven",
+          "label": "마늘 콩피",
+          "value": "80℃ 컨벡션 오븐 · 1시간 정도"
+        },
+        {
+          "kind": "time",
+          "label": "파트 브리제",
+          "value": "하루 정도 냉장 휴지"
+        },
+        {
+          "kind": "info",
+          "label": "틀",
+          "value": "지름 9cm 원형 틀 · 두께 0.2cm"
+        }
+      ],
+      "notes": [
+        "원문 표기 그대로: 완성하기 재료의 마루알 치즈는 400g으로 적혀 있다(조리법 3은 마루알 치즈를 5g씩 잘라 올린다고 적혀 있음)",
+        "원문 TIP: 판체타는 이탈리아식 베이컨이다"
+      ],
+      "photos": [
+        "IMG_9847.HEIC"
+      ],
+      "components": [
+        {
+          "id": "garlic-cheese-quiche-c1",
+          "name": "파트 브리제",
+          "type": "시트/반죽",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "garlic-cheese-quiche-c1-i1",
+              "name": "박력분",
+              "key": "박력분",
+              "qty": 600,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c1-i2",
+              "name": "버터",
+              "key": "무염버터",
+              "qty": 300,
+              "unit": "g",
+              "note": "차가운 상태"
+            },
+            {
+              "id": "garlic-cheese-quiche-c1-i3",
+              "name": "달걀",
+              "key": "달걀(전란)",
+              "qty": 120,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c1-i4",
+              "name": "물",
+              "key": "물",
+              "qty": 40,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c1-i5",
+              "name": "소금",
+              "key": "소금",
+              "qty": 2,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c1-i6",
+              "name": "후추",
+              "key": "후추",
+              "qty": 1,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c1-i7",
+              "name": "넛맥 파우더",
+              "key": "너트메그가루",
+              "qty": 1,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "볼에 박력분과 차가운 상태의 버터를 넣고 잘 섞는다",
+            "①에 달걀, 물, 소금, 후추, 넛맥 파우더를 넣고 섞어 반죽한다",
+            "②를 하루 정도 냉장 휴지한다",
+            "③을 두께 0.2cm로 밀어 편 후 지름 9cm 원형 틀에 팬닝한다"
+          ],
+          "tips": []
+        },
+        {
+          "id": "garlic-cheese-quiche-c2",
+          "name": "마늘 콩피",
+          "type": "필링/소스",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "garlic-cheese-quiche-c2-i1",
+              "name": "마늘",
+              "key": "마늘",
+              "qty": 400,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c2-i2",
+              "name": "올리브 오일",
+              "key": "올리브 오일",
+              "qty": 400,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c2-i3",
+              "name": "월계수 잎",
+              "key": "월계수 잎",
+              "qty": 1,
+              "unit": "장"
+            },
+            {
+              "id": "garlic-cheese-quiche-c2-i4",
+              "name": "로즈마리",
+              "key": "로즈마리",
+              "qty": 1,
+              "unit": "줄기"
+            },
+            {
+              "id": "garlic-cheese-quiche-c2-i5",
+              "name": "타임",
+              "key": "타임",
+              "qty": 1,
+              "unit": "줄기"
+            }
+          ],
+          "steps": [
+            "볼에 모든 재료를 넣고 섞은 후 80℃ 컨벡션 오븐에서 1시간 정도 익힌다",
+            "①에서 마늘만 건져 낸 후 충분히 으깬다"
+          ],
+          "tips": []
+        },
+        {
+          "id": "garlic-cheese-quiche-c3",
+          "name": "판체타 소테",
+          "type": "필링/소스",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "garlic-cheese-quiche-c3-i1",
+              "name": "식용유",
+              "key": "식용유",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            },
+            {
+              "id": "garlic-cheese-quiche-c3-i2",
+              "name": "판체타",
+              "key": "판체타",
+              "qty": 150,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c3-i3",
+              "name": "양파",
+              "key": "양파",
+              "qty": 550,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c3-i4",
+              "name": "후추",
+              "key": "후추",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            }
+          ],
+          "steps": [
+            "팬에 식용유를 두른 후 길게 자른 판체타와 양파를 넣고 볶은 다음 후추를 뿌린 뒤 식힌다"
+          ],
+          "tips": [
+            "원문 TIP: 판체타는 이탈리아식 베이컨이다"
+          ]
+        },
+        {
+          "id": "garlic-cheese-quiche-c4",
+          "name": "달걀 충전물",
+          "type": "크림/가나슈",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "garlic-cheese-quiche-c4-i1",
+              "name": "달걀",
+              "key": "달걀(전란)",
+              "qty": 255,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c4-i2",
+              "name": "우유",
+              "key": "우유",
+              "qty": 110,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c4-i3",
+              "name": "생크림",
+              "key": "생크림",
+              "qty": 110,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c4-i4",
+              "name": "소금",
+              "key": "소금",
+              "qty": 2,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c4-i5",
+              "name": "후추",
+              "key": "후추",
+              "qty": 1,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c4-i6",
+              "name": "넛맥 파우더",
+              "key": "너트메그가루",
+              "qty": 1,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "볼에 모든 재료를 넣고 잘 섞는다"
+          ],
+          "tips": []
+        },
+        {
+          "id": "garlic-cheese-quiche-c5",
+          "name": "완성하기",
+          "type": "완성하기",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "garlic-cheese-quiche-c5-i1",
+              "name": "그뤼에르 치즈",
+              "key": "그뤼에르 치즈",
+              "qty": 20,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c5-i2",
+              "name": "그라나파다노 치즈",
+              "key": "그라나파다노 치즈",
+              "qty": 20,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c5-i3",
+              "name": "마루알 치즈",
+              "key": "마루알 치즈",
+              "qty": 400,
+              "unit": "g"
+            },
+            {
+              "id": "garlic-cheese-quiche-c5-i4",
+              "name": "처빌 잎·마늘 플레이크·후추",
+              "key": "처빌",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            }
+          ],
+          "steps": [
+            "'파트 브리제' 위에 '마늘 콩피' 40g을 넣은 후 '판체타 소테'를 넣는다",
+            "① 위에 '달걀 충전물'을 부은 후 그라인더로 간 그뤼에르 치즈와 그라나파다노 치즈를 뿌린다",
+            "② 위에 마루알 치즈를 5g씩 잘라 올린 후 180℃ 컨벡션 오븐에서 15분 정도 굽는다",
+            "③ 위에 처빌 잎, 마늘 플레이크를 올린 후 후추를 뿌려 마무리한다"
+          ],
+          "tips": [
+            "원문 완성하기 재료: 그뤼에르 치즈 20g · 그라나파다노 치즈 20g · 마루알 치즈 400g · 처빌 잎·마늘 플레이크·후추 적당량"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bacon-asparagus-potato-cream-campagne",
+      "title": "베이컨과 아스파라거스를 올린 감자 크림 캄파뉴",
+      "category": "빵·롤",
+      "chef": "박영경 / 오후의 빵집",
+      "source": "Drive 사진 · IMG_9849.HEIC",
+      "yield": "11개 분량",
+      "description": "T65 밀가루에 통밀가루·호밀가루·르방을 넣은 캄파뉴 반죽에 건포도·크랜베리·호두를 섞고, 감자 크림을 짜 넣어 바타르 모양으로 성형해 굽는다. 오븐에서 꺼낸 뒤 에멘탈 치즈와 아스파라거스를 올려 한 번 더 구워 마무리한다.",
+      "basePan": null,
+      "highlights": [
+        {
+          "kind": "oven",
+          "label": "굽기",
+          "value": "윗불 250℃ · 밑불 250℃ · 스팀 후 12분"
+        },
+        {
+          "kind": "oven",
+          "label": "마무리 굽기",
+          "value": "다시 오븐에 넣고 5~8분 정도"
+        },
+        {
+          "kind": "time",
+          "label": "발효",
+          "value": "45분 + 판치 후 1시간 / 성형 후 30~45분"
+        },
+        {
+          "kind": "info",
+          "label": "분할",
+          "value": "200g씩 분할 · 감자 크림 70g씩"
+        }
+      ],
+      "notes": [
+        "원문 표기 그대로: 완성하기 조리법에 \"에멘탈 치즈와 베이컨을 만 아스파라거스를 올린 후\"로 인쇄되어 있다",
+        "원문 TIP: 르방은 일반적인 배합으로 만들었다",
+        "원문 TIP: 베이컨 1개에 손질한 아스파라거스를 2개씩 올려 돌돌 말아 준비한다"
+      ],
+      "photos": [
+        "IMG_9849.HEIC"
+      ],
+      "components": [
+        {
+          "id": "bacon-asparagus-potato-cream-campagne-c1",
+          "name": "감자 크림",
+          "type": "필링/소스",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c1-i1",
+              "name": "감자",
+              "key": "감자",
+              "qty": 350,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c1-i2",
+              "name": "크림치즈",
+              "key": "크림치즈",
+              "qty": 400,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c1-i3",
+              "name": "설탕",
+              "key": "설탕",
+              "qty": 40,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c1-i4",
+              "name": "소금",
+              "key": "소금",
+              "qty": 5,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c1-i5",
+              "name": "후추·파슬리",
+              "key": "후추",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            }
+          ],
+          "steps": [
+            "볼에 모든 재료를 넣고 섞어 부드러운 매쉬드 포테이토를 만든 후 짜주머니에 담는다"
+          ],
+          "tips": [
+            "원문 TIP: 감자는 삶은 후 으깬다"
+          ]
+        },
+        {
+          "id": "bacon-asparagus-potato-cream-campagne-c2",
+          "name": "캄파뉴",
+          "type": "시트/반죽",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c2-i1",
+              "name": "프랑스 밀가루(T65)",
+              "key": "T65",
+              "qty": 805,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c2-i2",
+              "name": "통밀가루",
+              "key": "T115",
+              "qty": 75,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c2-i3",
+              "name": "호밀가루",
+              "key": "호밀가루",
+              "qty": 75,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c2-i4",
+              "name": "세미 드라이 이스트",
+              "key": "세미 드라이 이스트",
+              "qty": 5,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c2-i5",
+              "name": "소금",
+              "key": "소금",
+              "qty": 19,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c2-i6",
+              "name": "르방",
+              "key": "르방",
+              "qty": 200,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c2-i7",
+              "name": "물a",
+              "key": "물",
+              "qty": 650,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c2-i8",
+              "name": "물b",
+              "key": "물",
+              "qty": 70,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c2-i9",
+              "name": "건포도",
+              "key": "건포도",
+              "qty": 100,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c2-i10",
+              "name": "크랜베리",
+              "key": "크랜베리",
+              "qty": 100,
+              "unit": "g"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c2-i11",
+              "name": "호두(분태)",
+              "key": "호두",
+              "qty": 100,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "믹싱볼에 물a, 건포도, 크랜베리, 호두를 제외한 모든 재료를 넣고 저속으로 7분, 중속으로 2~3분 정도 믹싱한다",
+            "①에 물b를 넣으며 반죽이 한 덩어리로 뭉친 매끈한 상태가 될 때까지 믹싱한다",
+            "②에 건포도, 크랜베리, 호두를 넣고 저속으로 골고루 섞일 때까지 섞는다(반죽 온도 24~25℃)",
+            "발효통에 ③을 담은 후 24~25℃ 실온에서 45분 정도 발효한 다음 판치를 준 뒤 다시 1시간 정도 발효한다",
+            "④를 200g으로 분할한 후 둥글리기 한 다음 실온에서 10분 정도 휴지한다",
+            "⑤를 타원형으로 성형한 후 가스를 빼 납작하게 만든다",
+            "⑥ 위에 '감자 크림'을 70g씩 12cm 길이로 짠 후 감싼 다음 바타르 모양으로 타이트하게 성형한다",
+            "캔버스 천 위에 ⑦을 올린 후 실온에서 30~45분 정도 발효한다",
+            "철판에 ⑧을 팬닝한 후 쿠프를 한 줄로 깊게 넣는다",
+            "윗불 250℃, 밑불 250℃에서 ⑨에 스팀을 준 후 12분 정도 굽는다"
+          ],
+          "tips": [
+            "원문 TIP: 르방은 일반적인 배합으로 만들었다"
+          ]
+        },
+        {
+          "id": "bacon-asparagus-potato-cream-campagne-c3",
+          "name": "완성하기",
+          "type": "완성하기",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c3-i1",
+              "name": "에멘탈 치즈(슈레드)",
+              "key": "에멘탈 치즈(슈레드)",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c3-i2",
+              "name": "베이컨",
+              "key": "베이컨",
+              "qty": 11,
+              "unit": "",
+              "qtyText": "11줄"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c3-i3",
+              "name": "아스파라거스",
+              "key": "아스파라거스",
+              "qty": 22,
+              "unit": "개"
+            },
+            {
+              "id": "bacon-asparagus-potato-cream-campagne-c3-i4",
+              "name": "소금·후추",
+              "key": "소금",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            }
+          ],
+          "steps": [
+            "오븐에서 꺼낸 '캄파뉴' 위에 에멘탈 치즈와 베이컨을 만 아스파라거스를 올린 후 소금, 후추를 뿌린 다음 다시 오븐에 넣고 5~8분 정도 구워 마무리한다"
+          ],
+          "tips": [
+            "원문 TIP: 베이컨 1개에 손질한 아스파라거스를 2개씩 올려 돌돌 말아 준비한다"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sausage-cheddar-bumpy-bagel",
+      "title": "소시지와 체다 치즈가 들어간 올록볼록 베이글",
+      "category": "빵·롤",
+      "chef": "박영경 / 오후의 빵집",
+      "source": "Drive 사진 · IMG_9850.HEIC",
+      "yield": "13개 분량",
+      "description": "강력분·중력분·통밀가루에 르방을 넣은 반죽을 120g씩 분할해 비엔나 소시지 4개와 체다 치즈를 채우고 링 모양으로 성형한다. 끓는 물에 데친 뒤 에멘탈 치즈를 뿌려 230℃에서 구워 낸 베이글.",
+      "basePan": null,
+      "highlights": [
+        {
+          "kind": "oven",
+          "label": "굽기",
+          "value": "윗불 230℃ · 밑불 220℃ · 15분 정도"
+        },
+        {
+          "kind": "time",
+          "label": "발효",
+          "value": "1차 20분 / 휴지 10분 / 2차 30분"
+        },
+        {
+          "kind": "info",
+          "label": "데치기",
+          "value": "끓는 물에 앞, 뒤로 20초 정도"
+        },
+        {
+          "kind": "info",
+          "label": "분할",
+          "value": "120g씩 13개"
+        }
+      ],
+      "notes": [
+        "원문 반죽 온도: 26~27℃"
+      ],
+      "photos": [
+        "IMG_9850.HEIC"
+      ],
+      "components": [
+        {
+          "id": "sausage-cheddar-bumpy-bagel-c1",
+          "name": "베이글 반죽과 완성",
+          "type": "시트/반죽",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "sausage-cheddar-bumpy-bagel-c1-i1",
+              "name": "강력분",
+              "key": "강력분",
+              "qty": 500,
+              "unit": "g"
+            },
+            {
+              "id": "sausage-cheddar-bumpy-bagel-c1-i2",
+              "name": "중력분",
+              "key": "중력분",
+              "qty": 400,
+              "unit": "g"
+            },
+            {
+              "id": "sausage-cheddar-bumpy-bagel-c1-i3",
+              "name": "통밀가루",
+              "key": "T115",
+              "qty": 100,
+              "unit": "g"
+            },
+            {
+              "id": "sausage-cheddar-bumpy-bagel-c1-i4",
+              "name": "세미 드라이 이스트",
+              "key": "세미 드라이 이스트",
+              "qty": 10,
+              "unit": "g"
+            },
+            {
+              "id": "sausage-cheddar-bumpy-bagel-c1-i5",
+              "name": "소금",
+              "key": "소금",
+              "qty": 18,
+              "unit": "g"
+            },
+            {
+              "id": "sausage-cheddar-bumpy-bagel-c1-i6",
+              "name": "설탕",
+              "key": "설탕",
+              "qty": 50,
+              "unit": "g"
+            },
+            {
+              "id": "sausage-cheddar-bumpy-bagel-c1-i7",
+              "name": "르방",
+              "key": "르방",
+              "qty": 100,
+              "unit": "g"
+            },
+            {
+              "id": "sausage-cheddar-bumpy-bagel-c1-i8",
+              "name": "물",
+              "key": "물",
+              "qty": 490,
+              "unit": "g"
+            },
+            {
+              "id": "sausage-cheddar-bumpy-bagel-c1-i9",
+              "name": "올리브 오일",
+              "key": "올리브 오일",
+              "qty": 30,
+              "unit": "g"
+            },
+            {
+              "id": "sausage-cheddar-bumpy-bagel-c1-i10",
+              "name": "비엔나 소시지",
+              "key": "비엔나 소시지",
+              "qty": 52,
+              "unit": "개"
+            },
+            {
+              "id": "sausage-cheddar-bumpy-bagel-c1-i11",
+              "name": "체다 치즈",
+              "key": "체다 치즈",
+              "qty": 360,
+              "unit": "g"
+            },
+            {
+              "id": "sausage-cheddar-bumpy-bagel-c1-i12",
+              "name": "에멘탈 치즈(슈레드)",
+              "key": "에멘탈 치즈(슈레드)",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            }
+          ],
+          "steps": [
+            "믹싱볼에 비엔나 소시지, 체다 치즈, 에멘탈 치즈를 제외한 모든 재료를 넣고 저속으로 5분, 중속으로 2분 정도 믹싱해 반죽을 한 덩어리로 뭉친 매끈한 상태로 만든다(반죽 온도 26~27℃)",
+            "발효통에 ①을 담고 실온에서 20분 정도 1차 발효한다",
+            "②를 120g씩 분할한 후 타원형으로 만든 다음 실온에서 10분 정도 휴지한다",
+            "③을 20cm 정도로 길게 밀어준 후 비엔나 소시지를 4개씩 길게 올린 다음 체다 치즈를 작게 잘라 20g씩 골고루 올린다",
+            "④를 말아서 충전물을 감싸준 후 양 끝을 연결해 링 모양으로 만든 다음 비엔나 소시지가 있는 부분을 올록볼록한 모양으로 성형한다",
+            "⑤를 철판에 팬닝한 후 위에 비닐을 덮고 실온에서 30분 정도 발효한다",
+            "⑥을 끓는 물에 넣고 앞, 뒤로 20초 정도 데친다",
+            "⑦을 다시 철판에 팬닝한 후 위에 칼집을 넣은 다음 에멘탈 치즈를 골고루 뿌린다",
+            "⑧을 윗불 230℃, 밑불 220℃에서 15분 정도 구워 마무리한다"
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "id": "corn-cream-sausage-bread",
+      "title": "옥수수크림 소시지빵",
+      "category": "빵·롤",
+      "chef": "",
+      "source": "Drive 사진 · IMG_9862.HEIC (p.145)",
+      "yield": "",
+      "description": "단과자 불도우 반죽을 60g씩 분할해 빅후랑크 소시지를 감싸 사각 틀에 팬닝하고, 크림치즈·슈크림·스위트콘·양파로 만든 토핑과 마요네즈를 올려 구운 소시지빵.",
+      "basePan": null,
+      "highlights": [
+        {
+          "kind": "oven",
+          "label": "굽기",
+          "value": "윗불 190℃ · 밑불 160℃ · 17분 정도"
+        },
+        {
+          "kind": "temp",
+          "label": "1차 발효",
+          "value": "27℃ · 습도 35% · 40~50분"
+        },
+        {
+          "kind": "time",
+          "label": "2차 발효",
+          "value": "실온 40~50분"
+        },
+        {
+          "kind": "info",
+          "label": "분할",
+          "value": "60g씩 33개"
+        }
+      ],
+      "notes": [
+        "사진에 분량(개수) 표기가 없어 yield는 비워 두었다",
+        "원문 TIP: 슈크림은 일반적인 배합으로 만들었다"
+      ],
+      "photos": [
+        "IMG_9862.HEIC"
+      ],
+      "components": [
+        {
+          "id": "corn-cream-sausage-bread-c1",
+          "name": "토핑",
+          "type": "크림/가나슈",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "corn-cream-sausage-bread-c1-i1",
+              "name": "앵커 크림치즈",
+              "key": "크림치즈",
+              "qty": 150,
+              "unit": "g"
+            },
+            {
+              "id": "corn-cream-sausage-bread-c1-i2",
+              "name": "슈크림",
+              "key": "슈크림",
+              "qty": 180,
+              "unit": "g"
+            },
+            {
+              "id": "corn-cream-sausage-bread-c1-i3",
+              "name": "슈거파우더",
+              "key": "슈가파우더",
+              "qty": 30,
+              "unit": "g"
+            },
+            {
+              "id": "corn-cream-sausage-bread-c1-i4",
+              "name": "럼",
+              "key": "럼",
+              "qty": 20,
+              "unit": "g"
+            },
+            {
+              "id": "corn-cream-sausage-bread-c1-i5",
+              "name": "마요네즈",
+              "key": "마요네즈",
+              "qty": 50,
+              "unit": "g"
+            },
+            {
+              "id": "corn-cream-sausage-bread-c1-i6",
+              "name": "스위트콘",
+              "key": "스위트콘",
+              "qty": 1,
+              "unit": "",
+              "qtyText": "1캔"
+            },
+            {
+              "id": "corn-cream-sausage-bread-c1-i7",
+              "name": "양파",
+              "key": "양파",
+              "qty": 120,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "볼에 앵커 크림치즈를 넣고 부드럽게 푼 후 슈크림을 넣고 섞는다",
+            "①에 슈거파우더, 럼, 마요네즈를 넣고 골고루 섞는다",
+            "②에 물기를 충분히 제거한 스위트콘과 다진 양파를 넣고 섞는다"
+          ],
+          "tips": [
+            "원문 TIP: 슈크림은 일반적인 배합으로 만들었다"
+          ]
+        },
+        {
+          "id": "corn-cream-sausage-bread-c2",
+          "name": "옥수수크림 소시지빵",
+          "type": "시트/반죽",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "corn-cream-sausage-bread-c2-i1",
+              "name": "단과자 불도우",
+              "key": "단과자 불도우",
+              "qty": 2000,
+              "unit": "g"
+            },
+            {
+              "id": "corn-cream-sausage-bread-c2-i2",
+              "name": "빅후랑크 소시지",
+              "key": "빅후랑크 소시지",
+              "qty": 33,
+              "unit": "개"
+            },
+            {
+              "id": "corn-cream-sausage-bread-c2-i3",
+              "name": "마요네즈",
+              "key": "마요네즈",
+              "qty": 300,
+              "unit": "g"
+            },
+            {
+              "id": "corn-cream-sausage-bread-c2-i4",
+              "name": "광택제·파슬리 가루",
+              "key": "광택제",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            }
+          ],
+          "steps": [
+            "단과자 불도우를 냉장실에서 하루 정도 해동한다",
+            "①을 60g씩 분할하여 둥글리기 한다",
+            "②를 27℃, 습도 35%에서 40~50분 정도 1차 발효한 후 실온에서 20분 정도 중간 발효한다",
+            "③을 길게 밀어 편 후 빅후랑크 소시지를 올린 다음 반죽으로 감싼 뒤 옆면을 가위질해서 사각 틀에 팬닝한다",
+            "④를 실온에서 40~50분 정도 2차 발효한다",
+            "⑤ 위에 '토핑'과 마요네즈를 올린 후 윗불 190℃, 밑불 160℃에서 17분 정도 굽는다",
+            "⑥ 위에 광택제를 바른 후 파슬리 가루를 뿌려 마무리한다"
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "id": "viva-cheese-loaf",
+      "title": "비바 치즈 식빵",
+      "category": "빵·롤",
+      "chef": "김태민",
+      "source": "Drive 사진 · IMG_9860.HEIC (p.134)",
+      "yield": "11개 분량",
+      "description": "우유·유산균 음료에 쌀가루를 넣어 만든 유산균 종을 48시간 저온 숙성해 반죽에 넣고, 비트로 색을 들인 쌀가루 반죽에 크림치즈 충전물을 말아 쌀 크로캉을 묻혀 굽는 식빵.",
+      "basePan": null,
+      "highlights": [
+        {
+          "kind": "oven",
+          "label": "굽기",
+          "value": "170℃ 컨벡션 오븐 · 20분 정도"
+        },
+        {
+          "kind": "time",
+          "label": "유산균 종",
+          "value": "8시간 발효 → 48시간 저온 숙성 → 24시간 저온 숙성"
+        },
+        {
+          "kind": "temp",
+          "label": "발효",
+          "value": "30℃ · 습도 80% · 1시간 정도"
+        },
+        {
+          "kind": "info",
+          "label": "분할",
+          "value": "본반죽 200g씩 · 충전물 100g"
+        }
+      ],
+      "notes": [
+        "원문에서는 가루미 강력 쌀가루를 a와 b로 나눠 각각 5,000g, 4,500g으로 적고 있다",
+        "원문 TIP: 믹서에 우유와 비트를 넣고 갈아 준비한다"
+      ],
+      "photos": [
+        "IMG_9860.HEIC"
+      ],
+      "components": [
+        {
+          "id": "viva-cheese-loaf-c1",
+          "name": "*유산균 종",
+          "type": "시트/반죽",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "viva-cheese-loaf-c1-i1",
+              "name": "우유",
+              "key": "우유",
+              "qty": 1000,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c1-i2",
+              "name": "유산균 음료(비피더스)",
+              "key": "유산균 음료",
+              "qty": 100,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c1-i3",
+              "name": "설탕",
+              "key": "설탕",
+              "qty": 400,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c1-i4",
+              "name": "가루미 강력 쌀가루a",
+              "key": "가루미 강력 쌀가루",
+              "qty": 5000,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c1-i5",
+              "name": "가루미 강력 쌀가루b",
+              "key": "가루미 강력 쌀가루",
+              "qty": 4500,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "볼에 우유와 유산균 음료를 넣고 섞은 후 42℃의 용기로 옮겨 8시간 정도 발효한다",
+            "①에 설탕, 가루미 강력 쌀가루a를 넣고 섞은 후 48시간 정도 저온 숙성한다",
+            "②에 가루미 강력 쌀가루b를 넣고 섞은 후 저속으로 3분, 고속으로 9분 정도 믹싱하여 글루텐을 잡는다",
+            "③을 24시간 정도 저온 숙성한다"
+          ],
+          "tips": []
+        },
+        {
+          "id": "viva-cheese-loaf-c2",
+          "name": "본반죽",
+          "type": "시트/반죽",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "viva-cheese-loaf-c2-i1",
+              "name": "가루미 강력 쌀가루",
+              "key": "가루미 강력 쌀가루",
+              "qty": 1000,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c2-i2",
+              "name": "설탕",
+              "key": "설탕",
+              "qty": 90,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c2-i3",
+              "name": "소금",
+              "key": "소금",
+              "qty": 19,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c2-i4",
+              "name": "생 이스트",
+              "key": "생이스트",
+              "qty": 38,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c2-i5",
+              "name": "*유산균 종",
+              "key": "유산균 종",
+              "qty": 300,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c2-i6",
+              "name": "달걀",
+              "key": "달걀(전란)",
+              "qty": 4,
+              "unit": "개"
+            },
+            {
+              "id": "viva-cheese-loaf-c2-i7",
+              "name": "몰트",
+              "key": "몰트",
+              "qty": 20,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c2-i8",
+              "name": "우유",
+              "key": "우유",
+              "qty": 320,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c2-i9",
+              "name": "비트",
+              "key": "비트",
+              "qty": 220,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c2-i10",
+              "name": "바질 페스토",
+              "key": "바질 페스토",
+              "qty": 10,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c2-i11",
+              "name": "올리브 오일",
+              "key": "올리브 오일",
+              "qty": 100,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c2-i12",
+              "name": "건 바질",
+              "key": "건 바질",
+              "qty": 10,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "믹싱볼에 올리브 오일과 건 바질을 제외한 모든 재료를 넣고 저속으로 3분, 고속으로 8분 정도 믹싱한다",
+            "①에 올리브 오일을 넣고 저속으로 3분 정도 믹싱한다",
+            "②에 건 바질을 넣고 섞는다(반죽 온도 24℃)",
+            "③을 200g씩 분할한 후 냉동실에서 30분 정도 저온 휴지한다"
+          ],
+          "tips": [
+            "원문 TIP: 믹서에 우유와 비트를 넣고 갈아 준비한다"
+          ]
+        },
+        {
+          "id": "viva-cheese-loaf-c3",
+          "name": "찰크림치즈 충전물",
+          "type": "크림/가나슈",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "viva-cheese-loaf-c3-i1",
+              "name": "크림치즈",
+              "key": "크림치즈",
+              "qty": 816,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c3-i2",
+              "name": "분당",
+              "key": "슈가파우더",
+              "qty": 82,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c3-i3",
+              "name": "소금",
+              "key": "소금",
+              "qty": 1,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c3-i4",
+              "name": "타피오카 전분(대두식품, 파인소프트-T)",
+              "key": "타피오카 전분",
+              "qty": 203,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c3-i5",
+              "name": "생크림",
+              "key": "생크림",
+              "qty": 50,
+              "unit": "g"
+            },
+            {
+              "id": "viva-cheese-loaf-c3-i6",
+              "name": "물엿",
+              "key": "물엿",
+              "qty": 30,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "볼에 모든 재료를 넣고 섞는다"
+          ],
+          "tips": []
+        },
+        {
+          "id": "viva-cheese-loaf-c4",
+          "name": "완성하기",
+          "type": "완성하기",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "viva-cheese-loaf-c4-i1",
+              "name": "쌀 크로캉(선인, 크로칸트)",
+              "key": "쌀 크로캉",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            }
+          ],
+          "steps": [
+            "'본반죽'에 '찰크림치즈 충전물' 100g을 펴 바른 후 돌돌 말아 모양을 만든다",
+            "①에 비스듬하게 쿠퍼를 넣은 후 쌀 크로캉을 묻힌다",
+            "②를 반달 모양틀에 팬닝한 후 30℃, 습도 80%에서 1시간 정도 발효한다",
+            "③을 170℃ 컨벡션 오븐에서 20분 정도 구워 마무리한다"
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "id": "chocolat-castella",
+      "title": "쇼콜라 카스텔라",
+      "category": "케이크",
+      "chef": "",
+      "source": "Drive 사진 · IMG_9860.HEIC (p.135)",
+      "yield": "10개 분량",
+      "description": "다크 초콜릿·버터·생크림에 노른자와 머랭을 섞고 쌀가루와 코코아 파우더를 넣어 구운 카스텔라. 가운데 크랙에 가나슈를 짜 넣어 마무리한다.",
+      "basePan": null,
+      "highlights": [
+        {
+          "kind": "oven",
+          "label": "굽기",
+          "value": "윗불 180℃ · 밑불 240℃ · 45분 정도 중탕으로"
+        },
+        {
+          "kind": "info",
+          "label": "틀",
+          "value": "지름 8cm 원형 틀 · 반죽 250g씩"
+        },
+        {
+          "kind": "info",
+          "label": "가나슈",
+          "value": "크랙 부분에 50g씩 짜 넣기"
+        }
+      ],
+      "notes": [
+        "원문 TIP: 버터크림은 일반적인 배합으로 만들었다",
+        "원문 TIP: 버터크림을 짠 후 구우면 가운데부터 크랙이 쫙 갈라진다",
+        "원문 조리법 1의 \"녹이여 섞는다\"는 인쇄된 그대로 옮겼다"
+      ],
+      "photos": [
+        "IMG_9860.HEIC"
+      ],
+      "components": [
+        {
+          "id": "chocolat-castella-c1",
+          "name": "반죽",
+          "type": "시트/반죽",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "chocolat-castella-c1-i1",
+              "name": "다크 초콜릿",
+              "key": "다크 초콜릿 64%",
+              "qty": 450,
+              "unit": "g"
+            },
+            {
+              "id": "chocolat-castella-c1-i2",
+              "name": "생크림",
+              "key": "생크림",
+              "qty": 200,
+              "unit": "g"
+            },
+            {
+              "id": "chocolat-castella-c1-i3",
+              "name": "버터",
+              "key": "무염버터",
+              "qty": 300,
+              "unit": "g"
+            },
+            {
+              "id": "chocolat-castella-c1-i4",
+              "name": "노른자",
+              "key": "달걀 노른자",
+              "qty": 250,
+              "unit": "g"
+            },
+            {
+              "id": "chocolat-castella-c1-i5",
+              "name": "흰자",
+              "key": "달걀 흰자",
+              "qty": 500,
+              "unit": "g"
+            },
+            {
+              "id": "chocolat-castella-c1-i6",
+              "name": "설탕",
+              "key": "설탕",
+              "qty": 500,
+              "unit": "g"
+            },
+            {
+              "id": "chocolat-castella-c1-i7",
+              "name": "가루미 강력 쌀가루",
+              "key": "가루미 강력 쌀가루",
+              "qty": 200,
+              "unit": "g"
+            },
+            {
+              "id": "chocolat-castella-c1-i8",
+              "name": "코코아 파우더",
+              "key": "코코아 파우더",
+              "qty": 100,
+              "unit": "g"
+            },
+            {
+              "id": "chocolat-castella-c1-i9",
+              "name": "베이킹파우더",
+              "key": "베이킹파우더",
+              "qty": 30,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "볼에 다크 초콜릿, 생크림, 버터를 넣고 중탕으로 녹이여 섞는다",
+            "①에 노른자를 넣고 섞는다",
+            "또 다른 볼에 흰자를 넣고 휘퍼로 믹싱해 머랭을 만든 후 설탕을 3번에 나누어 넣고 믹싱한다",
+            "②에 ③의 1/3을 넣고 섞은 후 다시 1/3을 넣고 섞는다",
+            "④에 체 친 가루미 강력 쌀가루, 코코아 파우더, 베이킹파우더를 넣고 섞는다",
+            "⑤에 남은 ③을 모두 넣고 섞는다"
+          ],
+          "tips": []
+        },
+        {
+          "id": "chocolat-castella-c2",
+          "name": "가나슈",
+          "type": "크림/가나슈",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "chocolat-castella-c2-i1",
+              "name": "다크 초콜릿",
+              "key": "다크 초콜릿 64%",
+              "qty": 200,
+              "unit": "g"
+            },
+            {
+              "id": "chocolat-castella-c2-i2",
+              "name": "생크림",
+              "key": "생크림",
+              "qty": 300,
+              "unit": "g"
+            },
+            {
+              "id": "chocolat-castella-c2-i3",
+              "name": "럼",
+              "key": "럼",
+              "qty": 30,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "볼에 다크 초콜릿을 넣고 중탕으로 녹인다",
+            "①에 생크림과 럼을 넣고 섞는다"
+          ],
+          "tips": []
+        },
+        {
+          "id": "chocolat-castella-c3",
+          "name": "완성하기",
+          "type": "완성하기",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "chocolat-castella-c3-i1",
+              "name": "가루미 박력 쌀가루",
+              "key": "가루미 박력 쌀가루",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            },
+            {
+              "id": "chocolat-castella-c3-i2",
+              "name": "버터크림",
+              "key": "버터크림",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            }
+          ],
+          "steps": [
+            "지름 8cm 원형 틀에 유산지를 깐 후 '반죽'을 250g씩 팬닝한다",
+            "① 위에 가루미 박력 쌀가루를 체 친 후 가운데 부분에 버터크림을 조금 짜 넣는다",
+            "②를 윗불 180℃, 밑불 240℃에서 45분 정도 중탕으로 굽는다",
+            "③의 크랙 부분에 '가나슈' 50g을 짜 넣어 마무리한다"
+          ],
+          "tips": [
+            "원문 TIP: 버터크림은 일반적인 배합으로 만들었다",
+            "원문 TIP: 버터크림을 짠 후 구우면 가운데부터 크랙이 쫙 갈라진다"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orange-pound-cake",
+      "title": "오렌지 파운드케이크",
+      "category": "케이크",
+      "chef": "",
+      "source": "Drive 사진 · IMG_4634.HEIC ~ IMG_4637.HEIC (Pound Cake 07, p.066~069)",
+      "yield": "18×18cm 정사각 틀 1대",
+      "description": "Pound Cake 07. 오렌지콩피를 틀 바닥에 깔고 오렌지제스트와 플레인요거트를 넣은 반죽을 부어 굽는 파운드케이크. 완성 후 따뜻할 때 오렌지리큐어(쿠앵트로)를 발라 마무리한다.",
+      "basePan": "18×18cm 정사각 틀",
+      "highlights": [
+        {
+          "kind": "oven",
+          "label": "굽기",
+          "value": "180℃ 예열 후 160℃에서 25분간"
+        },
+        {
+          "kind": "temp",
+          "label": "중탕",
+          "value": "달걀전란을 45℃ 정도로"
+        },
+        {
+          "kind": "info",
+          "label": "보관",
+          "value": "냉장 5일 · 냉동 2주"
+        }
+      ],
+      "notes": [
+        "원문 준비사항: • 오렌지콩피에 사용할 오렌지는 깨끗이 세척한 후 1cm 두께로 슬라이스합니다. • 오븐은 굽는 온도보다 20℃ 높게 미리 예열해둡니다",
+        "원문 조리법 1~3은 오렌지콩피, 4~19는 케이크 반죽과 완성 과정이다(원문 번호 순서 그대로)",
+        "원문 Point는 각 조리법에 붙어 있어 해당 조리법 끝에 괄호로 함께 옮겼다",
+        "원문 보관법: 냉장 5일 · 냉동 2주"
+      ],
+      "photos": [
+        "IMG_4634.HEIC",
+        "IMG_4635.HEIC",
+        "IMG_4636.HEIC",
+        "IMG_4637.HEIC"
+      ],
+      "components": [
+        {
+          "id": "orange-pound-cake-c1",
+          "name": "오렌지콩피",
+          "type": "코팅/토핑",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "orange-pound-cake-c1-i1",
+              "name": "슬라이스한 오렌지",
+              "key": "오렌지",
+              "qty": 200,
+              "unit": "g"
+            },
+            {
+              "id": "orange-pound-cake-c1-i2",
+              "name": "설탕",
+              "key": "설탕",
+              "qty": 200,
+              "unit": "g"
+            },
+            {
+              "id": "orange-pound-cake-c1-i3",
+              "name": "물",
+              "key": "물",
+              "qty": 200,
+              "unit": "g"
+            },
+            {
+              "id": "orange-pound-cake-c1-i4",
+              "name": "물엿",
+              "key": "물엿",
+              "qty": 200,
+              "unit": "g"
+            },
+            {
+              "id": "orange-pound-cake-c1-i5",
+              "name": "오렌지리큐어",
+              "key": "오렌지 리큐르(쿠앵트로)",
+              "qty": 15,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "냄비에 슬라이스한 오렌지가 잠길 정도로 물을 붓고 끓이다가 팔팔 끓어오르면 물을 버리고 다시 새 물을 부어 끓여줍니다 (Point 이 과정을 동일하게 두 번 더 반복(총 3번)합니다)",
+            "오렌지의 속껍질 부분이 투명해질 정도로 익으면 건져 올려 물기를 제거합니다",
+            "냄비에 설탕, 물, 물엿을 넣고 끓입니다. 설탕이 모두 녹으면 건져두었던 오렌지를 넣어 끓어오르면 불을 꺼 내용물 위에 유산지를 밀착시킨 상태로 상온에서 하룻밤 재워둡니다. 다음날 다시 불에 올려 데우듯이 가볍게 끓여준 후 불에서 내립니다. 이 과정을 3일간(3번 이상) 반복한 후 오렌지리큐어를 넣어 완성합니다 (Point 완성한 오렌지콩피는 시럽이 담긴 채로 냉장 보관합니다. 레몬이나 자몽 등 다른 과일도 동일한 방법으로 콩피로 만들 수 있습니다)"
+          ],
+          "tips": []
+        },
+        {
+          "id": "orange-pound-cake-c2",
+          "name": "케이크 반죽",
+          "type": "시트/반죽",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "orange-pound-cake-c2-i1",
+              "name": "버터",
+              "key": "무염버터",
+              "qty": 95,
+              "unit": "g"
+            },
+            {
+              "id": "orange-pound-cake-c2-i2",
+              "name": "플레인요거트",
+              "key": "요거트",
+              "qty": 95,
+              "unit": "g"
+            },
+            {
+              "id": "orange-pound-cake-c2-i3",
+              "name": "오렌지제스트",
+              "key": "오렌지",
+              "qty": 10,
+              "unit": "g"
+            },
+            {
+              "id": "orange-pound-cake-c2-i4",
+              "name": "달걀전란",
+              "key": "달걀(전란)",
+              "qty": 165,
+              "unit": "g"
+            },
+            {
+              "id": "orange-pound-cake-c2-i5",
+              "name": "설탕",
+              "key": "설탕",
+              "qty": 140,
+              "unit": "g"
+            },
+            {
+              "id": "orange-pound-cake-c2-i6",
+              "name": "박력분",
+              "key": "박력분",
+              "qty": 140,
+              "unit": "g"
+            },
+            {
+              "id": "orange-pound-cake-c2-i7",
+              "name": "아몬드가루",
+              "key": "아몬드 파우더",
+              "qty": 40,
+              "unit": "g"
+            },
+            {
+              "id": "orange-pound-cake-c2-i8",
+              "name": "베이킹파우더",
+              "key": "베이킹파우더",
+              "qty": 3,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "오렌지를 깨끗이 세척한 후 제스터를 이용해 오렌지제스트를 만들어줍니다 (Point 오렌지의 노란 겉껍질 부분만 사용합니다. 시판 제품을 사용해도 좋습니다)",
+            "버터, 플레인요거트, 오렌지제스트를 볼에 담아 전자레인지에서 따뜻하게 녹여줍니다",
+            "달걀전란을 휘퍼로 가볍게 풀어준 후 설탕을 넣고 섞어줍니다",
+            "뜨거운 물을 담은 냄비 위에 6을 올려 중탕으로 설탕을 녹이고 달걀전란의 온도를 45℃ 정도로 높여줍니다",
+            "냄비에서 불을 내린 후 고속으로 휘핑합니다",
+            "밝은 미색이 될 때까지 휘핑해 마무리한 모습입니다",
+            "체 친 박력분, 아몬드가루, 베이킹파우더를 넣고 주걱으로 떠올리듯 섞어줍니다",
+            "5에 10의 반죽을 반 주걱 정도 넣고 섞어줍니다",
+            "11을 10에 넣고 주걱으로 잘 섞어줍니다",
+            "볼 밑바닥에서부터 주걱으로 떠올리듯 재빠르게 섞어주는 모습입니다"
+          ],
+          "tips": []
+        },
+        {
+          "id": "orange-pound-cake-c3",
+          "name": "완성하기",
+          "type": "완성하기",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "orange-pound-cake-c3-i1",
+              "name": "시럽 — 오렌지리큐어",
+              "key": "오렌지 리큐르(쿠앵트로)",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            }
+          ],
+          "steps": [
+            "붓에 버터를 묻혀 틀 안쪽에 얇게 발라줍니다",
+            "틀의 크기, 높이에 맞춰 호일을 자른 후 모서리를 접어 바닥을 만들어줍니다",
+            "만들어둔 오렌지콩피를 바닥에 깔아줍니다 (Point 오렌지콩피는 반죽을 만들기 전 미리 준비합니다)",
+            "오븐 팬 위에 올려 반죽을 부어줍니다 (Point 사각 틀 모서리까지 반죽이 골고루 위치하도록 주걱으로 반죽을 정리해줍니다)",
+            "오븐 팬을 바닥에 살짝 쳐 기포를 제거하고 윗면을 평평하게 만든 후 180℃로 예열한 오븐에 넣고 160℃에서 25분간 구워줍니다",
+            "구워져 나온 파운드케이크는 틀에서 빼내 뒤집은 후 따뜻한 온기가 남아 있을 때 오렌지리큐어(쿠앵트로)를 전체적으로 발라줍니다"
+          ],
+          "tips": [
+            "원문 완성하기 재료: 시럽 — 오렌지리큐어 적당량"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espresso-pound-cake",
+      "title": "에스프레소 파운드케이크",
+      "category": "케이크",
+      "chef": "",
+      "source": "Drive 사진 · IMG_4639.HEIC ~ IMG_4641.HEIC (Pound Cake 08, p.072~075)",
+      "yield": "15cm 오란다틀 2대",
+      "description": "Pound Cake 08. 마지판에 달걀전란·노른자·설탕·꿀을 섞어 휘핑하고 박력분·원두가루·에스프레소를 넣어 구운 파운드케이크. 에스프레소 시럽을 바르고 커피초콜릿 글레이즈를 부어 마무리한다.",
+      "basePan": "15cm 오란다틀",
+      "highlights": [
+        {
+          "kind": "oven",
+          "label": "굽기",
+          "value": "180℃ 예열 후 160℃에서 30분간"
+        },
+        {
+          "kind": "info",
+          "label": "반죽",
+          "value": "틀당 약 350g씩"
+        },
+        {
+          "kind": "info",
+          "label": "보관",
+          "value": "냉장 5일 · 냉동 2주"
+        }
+      ],
+      "notes": [
+        "원문 소개글: 풍부한 커피 맛과 달콤한 커피초콜릿 글레이즈가 잘 어우러진 케이크예요. 만드는 공정은 간단하지만 깊고 진한 커피 맛이 고급스럽게 느껴져 커피를 좋아하지 않는 분들도 맛있게 드실 수 있어요",
+        "원문 준비사항: • 버터는 전자레인지에서 녹여 준비합니다. • 뜨거운 에스프레소에 설탕을 넣고 녹여 식힌 후 깔루아를 섞어 에스프레소 시럽을 완성합니다. • 180p의 방법으로 커피초콜릿 글레이즈를 완성합니다. • 오븐은 굽는 온도보다 20℃ 높게 미리 예열해둡니다",
+        "원문 보관법: 냉장 5일 · 냉동 2주",
+        "조리법 11의 \"커피초콜릿 글레이즈를\" 부분은 사진의 책 접힘으로 끝 글자가 일부 가려져 있다",
+        "조리법 4~9와 10~12의 숫자 번호는 원문 번호 그대로 옮겼다"
+      ],
+      "photos": [
+        "IMG_4639.HEIC",
+        "IMG_4640.HEIC",
+        "IMG_4641.HEIC"
+      ],
+      "components": [
+        {
+          "id": "espresso-pound-cake-c1",
+          "name": "에스프레소 반죽",
+          "type": "시트/반죽",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "espresso-pound-cake-c1-i1",
+              "name": "마지판",
+              "key": "마지팬",
+              "qty": 200,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c1-i2",
+              "name": "달걀전란",
+              "key": "달걀(전란)",
+              "qty": 150,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c1-i3",
+              "name": "달걀노른자",
+              "key": "달걀 노른자",
+              "qty": 60,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c1-i4",
+              "name": "설탕",
+              "key": "설탕",
+              "qty": 75,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c1-i5",
+              "name": "꿀",
+              "key": "꿀",
+              "qty": 20,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c1-i6",
+              "name": "박력분",
+              "key": "박력분",
+              "qty": 70,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c1-i7",
+              "name": "베이킹파우더",
+              "key": "베이킹파우더",
+              "qty": 1,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c1-i8",
+              "name": "원두가루",
+              "key": "원두가루",
+              "qty": 5,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c1-i9",
+              "name": "버터",
+              "key": "무염버터",
+              "qty": 75,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c1-i10",
+              "name": "에스프레소",
+              "key": "커피",
+              "qty": 40,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "전자레인지에서 따뜻하게 데운 마지판에 달걀전란 일부를 넣어줍니다",
+            "마지판 덩어리가 남지 않도록 핸드믹서로 잘 섞어줍니다",
+            "주걱으로 볼 벽면을 정리해줍니다",
+            "남은 달걀전란, 달걀노른자, 설탕, 꿀을 모두 넣은 후 반죽이 뽀얗고 단단해져 들어올렸을 때 리본 모양이 유지될 때까지 고속으로 휘핑합니다",
+            "체 친 박력분, 베이킹파우더, 원두가루를 넣고 바닥에서부터 떠올리듯 주걱으로 섞어줍니다",
+            "녹여둔 버터를 넣고 빠르게 섞어줍니다",
+            "에스프레소를 넣고 섞어 반죽을 마무리합니다",
+            "유산지를 깐 틀에 반죽을 약 350g씩 넣고 바닥에 살짝 쳐 기포를 제거한 후 180℃로 예열한 오븐에 넣고 160℃에서 30분간 구워줍니다",
+            "구워져 나온 파운드케이크는 유산지를 제거한 후 볼록한 윗면을 평평하게 다듬고 뒤집어줍니다"
+          ],
+          "tips": []
+        },
+        {
+          "id": "espresso-pound-cake-c2",
+          "name": "에스프레소 시럽",
+          "type": "시럽",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "espresso-pound-cake-c2-i1",
+              "name": "에스프레소",
+              "key": "커피",
+              "qty": 100,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c2-i2",
+              "name": "설탕",
+              "key": "설탕",
+              "qty": 50,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c2-i3",
+              "name": "깔루아",
+              "key": "깔루아",
+              "qty": 20,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "뜨거운 에스프레소에 설탕을 넣고 녹여 식힌 후 깔루아를 섞어 에스프레소 시럽을 완성합니다"
+          ],
+          "tips": []
+        },
+        {
+          "id": "espresso-pound-cake-c3",
+          "name": "커피초콜릿 글레이즈",
+          "type": "코팅/토핑",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "espresso-pound-cake-c3-i1",
+              "name": "밀크초콜릿",
+              "key": "밀크 초콜릿",
+              "qty": 200,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c3-i2",
+              "name": "포도씨유",
+              "key": "식용유",
+              "qty": 30,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c3-i3",
+              "name": "카카오버터",
+              "key": "카카오 버터",
+              "qty": 40,
+              "unit": "g"
+            },
+            {
+              "id": "espresso-pound-cake-c3-i4",
+              "name": "원두가루",
+              "key": "원두가루",
+              "qty": 5,
+              "unit": "g"
+            }
+          ],
+          "steps": [
+            "180p의 방법으로 커피초콜릿 글레이즈를 완성합니다"
+          ],
+          "tips": []
+        },
+        {
+          "id": "espresso-pound-cake-c4",
+          "name": "완성하기",
+          "type": "완성하기",
+          "badges": [],
+          "ingredients": [
+            {
+              "id": "espresso-pound-cake-c4-i1",
+              "name": "원두 모양 초콜릿",
+              "key": "원두 모양 초콜릿",
+              "qty": null,
+              "unit": "",
+              "qtyText": "적당량"
+            }
+          ],
+          "steps": [
+            "케이크가 따뜻할 때 바닥을 제외한 모든 면에 준비한 에스프레소 시럽을 충분히 바른 후 식혀줍니다",
+            "케이크가 완전히 식으면 준비한 커피초콜릿 글레이즈를 부어줍니다 (Point 케이크 가장자리까지 골고루 발리도록 확인하면서 부어줍니다)",
+            "취향에 따라 초콜릿으로 장식한 후 글레이즈를 굳혀줍니다"
           ],
           "tips": []
         }
