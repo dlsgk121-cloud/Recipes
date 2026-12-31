@@ -16,9 +16,9 @@
    "jpg": 16,
    "png": 15
   },
-  "transcribedPhotos": 20,
-  "pendingPhotos": 338,
-  "recipesFromDrive": 21
+  "transcribedPhotos": 46,
+  "pendingPhotos": 312,
+  "recipesFromDrive": 35
  },
  "photos": [
   {
@@ -2300,9 +2300,15 @@
    "bytes": 1317561,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1KUCPkhD_2Aw9rTspnIJCH-OAQ0RYPOA6/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1P6IFmkIi-QqzHdzebdQZt96FEKx9ejjc"
+   ],
+   "recipes": [
+    {
+     "recipeId": "vanilla-swiss-meringue-buttercream",
+     "title": "바닐라 스위스 머랭 버터크림"
+    }
    ]
   },
   {
@@ -2312,9 +2318,19 @@
    "bytes": 1619871,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1-yGJxukYi3Ky0nAbH_5_XDRlJBldaDD5/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "14Oe3mu0cCKJlBkjtjsMBeEL7omaSpQMV"
+   ],
+   "recipes": [
+    {
+     "recipeId": "vanilla-swiss-meringue-buttercream",
+     "title": "바닐라 스위스 머랭 버터크림"
+    },
+    {
+     "recipeId": "salted-caramel-sauce",
+     "title": "솔티드 캐러멜 소스"
+    }
    ]
   },
   {
@@ -2324,9 +2340,15 @@
    "bytes": 1482268,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1asXpB5G0trstOyl-VFR7dopch_HcYgId/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1cFvjkWqDrIYMkyhqFJZpMAOeKlMGKIp3"
+   ],
+   "recipes": [
+    {
+     "recipeId": "neapolitan-cake",
+     "title": "나폴리탄 케이크"
+    }
    ]
   },
   {
@@ -2336,9 +2358,15 @@
    "bytes": 1678056,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/17nTRweYq0HMdYLM08v86iB3XdJiocZRo/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1ZNLgoh7vZMy_S_RMJXP529hcEAPxSsbL"
+   ],
+   "recipes": [
+    {
+     "recipeId": "neapolitan-cake",
+     "title": "나폴리탄 케이크"
+    }
    ]
   },
   {
@@ -2348,9 +2376,15 @@
    "bytes": 1397780,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1oGuDIIWZMlYGdLENZbD4PiMwOV84zub9/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1wKGB-ka6yymO0_wc5FJWNG_Wu7bsTVyH"
+   ],
+   "recipes": [
+    {
+     "recipeId": "birthday-cake",
+     "title": "생일 케이크"
+    }
    ]
   },
   {
@@ -2360,9 +2394,15 @@
    "bytes": 1433654,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1PvOXoG6y_xUdMEWm2QUo24cpgYF1niD0/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "12zsHd2nj0atT66stFgaHJNr44teobsRT"
+   ],
+   "recipes": [
+    {
+     "recipeId": "birthday-cake",
+     "title": "생일 케이크"
+    }
    ]
   },
   {
@@ -2372,9 +2412,15 @@
    "bytes": 1230707,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1nmX1evuewVwdY1twbM59wRxKVDZnFpyg/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1cTu_tW5Gc_4-nPavYncMrECf-9wOuERh"
+   ],
+   "recipes": [
+    {
+     "recipeId": "lemon-supreme-cake",
+     "title": "레몬 슈프림 케이크"
+    }
    ]
   },
   {
@@ -2384,9 +2430,15 @@
    "bytes": 1501047,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1fDY82Orznd8YNNSxPncQtYIGOuzAF1Ay/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1czSNIKJhFEFT_aQjqXuxal6-1Lnn2FkO"
+   ],
+   "recipes": [
+    {
+     "recipeId": "lemon-supreme-cake",
+     "title": "레몬 슈프림 케이크"
+    }
    ]
   },
   {
@@ -2396,9 +2448,15 @@
    "bytes": 1492332,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1Q0F_LiwmXcldoBs259IeFJAy323Qyrxr/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1H2xjnUUsoANV3wbWh_jxDbOtMH_dUHyV"
+   ],
+   "recipes": [
+    {
+     "recipeId": "lemon-supreme-cake",
+     "title": "레몬 슈프림 케이크"
+    }
    ]
   },
   {
@@ -2408,9 +2466,15 @@
    "bytes": 1666306,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1T8HzCyffXGjTYh9XINFs3YpXwlHh3KLf/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1YhuHK5SpO9MnKeLOzXMtWOGI8fft3Ux8"
+   ],
+   "recipes": [
+    {
+     "recipeId": "french-opera-cake",
+     "title": "프렌치 오페라 케이크"
+    }
    ]
   },
   {
@@ -2420,9 +2484,15 @@
    "bytes": 1681063,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1NFg3oFzSUqhpGx6clFyMv43B5y2oqwFi/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1PqjCz6ITdUJiPCCVg5ftnc6q83WSEneK"
+   ],
+   "recipes": [
+    {
+     "recipeId": "french-opera-cake",
+     "title": "프렌치 오페라 케이크"
+    }
    ]
   },
   {
@@ -2432,9 +2502,15 @@
    "bytes": 1701866,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1GDo0B3CgFF_QDxZkMjfREel_qK60yiMm/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "16-KTc-TC2YdHwWcini83B9tt1WZ6WIcs"
+   ],
+   "recipes": [
+    {
+     "recipeId": "peanut-porter-cake",
+     "title": "땅콩 포터 케이크"
+    }
    ]
   },
   {
@@ -2444,9 +2520,15 @@
    "bytes": 2020422,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1Kgr8sVwE3SJ1XFl-_n6eiaJ_Z4guyANC/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1dT3uSUaRJ6XPmKrYeX5PW1YIZkfp2619"
+   ],
+   "recipes": [
+    {
+     "recipeId": "peanut-porter-cake",
+     "title": "땅콩 포터 케이크"
+    }
    ]
   },
   {
@@ -2456,9 +2538,15 @@
    "bytes": 1348835,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/10CYvIyC41czqlmGeoVLsho1i4Fg98T3D/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1GNz_Oxy3Y94X3EHwhu18eq9NHsjtDY7N"
+   ],
+   "recipes": [
+    {
+     "recipeId": "cookies-and-cream-cake",
+     "title": "쿠키 앤드 크림 케이크"
+    }
    ]
   },
   {
@@ -2468,9 +2556,15 @@
    "bytes": 1269785,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1qgXBb1wVv3EFh9l2c4XlSC84lJpvwqv4/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1-3N7W6Q_itR9HIpgkDowdd_RejJ4B8BN"
+   ],
+   "recipes": [
+    {
+     "recipeId": "cookies-and-cream-cake",
+     "title": "쿠키 앤드 크림 케이크"
+    }
    ]
   },
   {
@@ -2480,9 +2574,15 @@
    "bytes": 1641803,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1uC-h1X4om_2x_vSI_NDIRDJKKXDSmd0B/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1xjyDLnWkUcpWKIOWqPU7Wr4XM2OfH1-p"
+   ],
+   "recipes": [
+    {
+     "recipeId": "cookies-and-cream-cake",
+     "title": "쿠키 앤드 크림 케이크"
+    }
    ]
   },
   {
@@ -2492,9 +2592,15 @@
    "bytes": 1365543,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1ugoywpnnGdx2_eHEGKNA6bdrpLpCq5jc/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1MoKGjtSSUiveEuARTQYxC12jOUebVuAX"
+   ],
+   "recipes": [
+    {
+     "recipeId": "honey-fig-cake",
+     "title": "허니 무화과 케이크"
+    }
    ]
   },
   {
@@ -2504,7 +2610,13 @@
    "bytes": 1780113,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1ZyDXijvrD3SQr6NUn2c1F24iOIvhM6oc/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "honey-fig-cake",
+     "title": "허니 무화과 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_6626.HEIC",
@@ -2513,7 +2625,13 @@
    "bytes": 1487201,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1QiqYgo8DpSvP8e_jQqK_kqJwwwdfGZkw/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "banana-cream-cake",
+     "title": "바나나 크림 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_6627.HEIC",
@@ -2522,7 +2640,17 @@
    "bytes": 1548559,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1HnGpFIDIEZ2mjvj_B00u7B3N2h3Dlp16/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "banana-cream-cake",
+     "title": "바나나 크림 케이크"
+    },
+    {
+     "recipeId": "blueberry-pancake-cake",
+     "title": "블루베리 팬케이크 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_6628.HEIC",
@@ -2531,7 +2659,13 @@
    "bytes": 1105002,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1vFOFTTMjW_23thcQyhWbpdgKpzenUEtG/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "lavender-olive-oil-cake",
+     "title": "라벤더 올리브오일 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_6629.HEIC",
@@ -2540,7 +2674,13 @@
    "bytes": 1733210,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1oQLwGjr131VYRonN27x3-5KVlX7f_Ykn/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "lavender-olive-oil-cake",
+     "title": "라벤더 올리브오일 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_6630.HEIC",
@@ -2549,7 +2689,13 @@
    "bytes": 1431908,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1_eMsvXyThN8PnmYhojW0SBq3uNNRZyle/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "red-wine-blackberry-cake",
+     "title": "레드와인 블랙베리 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_6631.HEIC",
@@ -2558,7 +2704,13 @@
    "bytes": 1640079,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1Q4rjCPGLIP2r6g9QGht1fxEkV6w8TV0R/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "red-wine-blackberry-cake",
+     "title": "레드와인 블랙베리 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_6632.HEIC",
@@ -2567,7 +2719,13 @@
    "bytes": 1461022,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1axRfx0pW20DIMkzzKXzjlvmMfJD_8n6A/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "caramel-apple-cake",
+     "title": "캐러멜 사과 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_6633.HEIC",
@@ -2576,7 +2734,13 @@
    "bytes": 1412907,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1KLMLp_9oT8RTOzBf8imUoW9IAaVdRtec/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "caramel-apple-cake",
+     "title": "캐러멜 사과 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_6634.HEIC",
