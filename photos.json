@@ -16,9 +16,9 @@
    "jpg": 16,
    "png": 15
   },
-  "transcribedPhotos": 82,
-  "pendingPhotos": 276,
-  "recipesFromDrive": 52
+  "transcribedPhotos": 98,
+  "pendingPhotos": 260,
+  "recipesFromDrive": 64
  },
  "photos": [
   {
@@ -1807,10 +1807,17 @@
    "bytes": 1631692,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1G4l9tkzlLxJc2lnxc5DaDxxu2oaFclFu/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1bMmEXbRNnIMFLascBpkEQBELbY35VQrr"
-   ]
+   ],
+   "recipes": [
+    {
+     "recipeId": "myeongran-potato-bagel",
+     "title": "명란 감자 베이글"
+    }
+   ],
+   "note": "명란 감자 베이글(IMG_5645.heic)과 같은 페이지의 중복 촬영본 — 새 레시피 아님"
   },
   {
    "name": "IMG_4669.HEIC",
@@ -1819,10 +1826,17 @@
    "bytes": 1515938,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1J3UjLqLT2BCaPHcdtoZXDUYuPncTuZfZ/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1xOZuuHdtp8y6hpEAsd0chwIEwp_OmZp-"
-   ]
+   ],
+   "recipes": [
+    {
+     "recipeId": "cake-chocolat-noisette",
+     "title": "케이크 쇼콜라 누아제트"
+    }
+   ],
+   "note": "케이크 쇼콜라 누아제트(IMG_5662.heic)과 같은 페이지의 중복 촬영본 — 새 레시피 아님"
   },
   {
    "name": "IMG_5110.PNG",
@@ -3493,7 +3507,13 @@
    "bytes": 2430166,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1heKSRlUXY3S0vDGMcniXmWZGgE10_T3M/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "oatmeal-fig-cookie",
+     "title": "오트밀 무화과 쿠키"
+    }
+   ]
   },
   {
    "name": "IMG_7679.HEIC",
@@ -3502,7 +3522,13 @@
    "bytes": 2615289,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1diK6ZVlB09yLMQeO5TriCoSEZSFIyNI5/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "matcha-sable",
+     "title": "말차 사브레"
+    }
+   ]
   },
   {
    "name": "IMG_7680.HEIC",
@@ -3511,7 +3537,13 @@
    "bytes": 2569600,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1rU_6yUyr55yJ3gLH3ZC99CC0LrD6vCfP/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "pistachio-cheese-cake",
+     "title": "피스타치오 치즈 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_7681.HEIC",
@@ -3520,7 +3552,13 @@
    "bytes": 2495526,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1Ngq94MpcnHx74Sfv2b08PbnBtRcQ4N63/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "genoise-sheet",
+     "title": "기본 제누아즈 시트"
+    }
+   ]
   },
   {
    "name": "IMG_7682.HEIC",
@@ -3529,7 +3567,13 @@
    "bytes": 2822787,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1k83aHJHmlP9IkR6yV84pTBdtcgRXwFDB/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "tart-dough",
+     "title": "기본 타르트 반죽"
+    }
+   ]
   },
   {
    "name": "IMG_7683.HEIC",
@@ -3538,7 +3582,13 @@
    "bytes": 2601436,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1uPwVz_zCN_g9OStzds7bjHnJ25-R-Cyp/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "pate-sucree-tart",
+     "title": "기본 타르트 반죽(파트 슈크레)"
+    }
+   ]
   },
   {
    "name": "IMG_7684.HEIC",
@@ -3547,7 +3597,13 @@
    "bytes": 2538014,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1R1jZK89mXgfsQJWFwYKIFAMRa_3h_nnH/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "dacquoise",
+     "title": "다쿠아즈"
+    }
+   ]
   },
   {
    "name": "IMG_7685.HEIC",
@@ -3556,7 +3612,13 @@
    "bytes": 2270106,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1ASKZG_NMTKl2km4eRF5R-8UZSHeGcmI3/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "pate-a-bombe",
+     "title": "파트 아 봉브"
+    }
+   ]
   },
   {
    "name": "IMG_7686.HEIC",
@@ -3565,7 +3627,13 @@
    "bytes": 2472057,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1gVEbjiPAFHNxkihtGB0pPvtrWJbkhBE9/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "strawberry-tiramisu",
+     "title": "딸기 티라미수"
+    }
+   ]
   },
   {
    "name": "IMG_7687.HEIC",
@@ -3574,7 +3642,13 @@
    "bytes": 2471135,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/14FB_1YdIccNVs1KWRBTzBIuLxlpcx6Dy/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "earl-grey-pound-cake",
+     "title": "얼그레이 파운드케이크"
+    }
+   ]
   },
   {
    "name": "IMG_7688.HEIC",
@@ -3583,7 +3657,13 @@
    "bytes": 2239575,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1wO-OSPo5nizT0p6q7tYHP-BoXjE-kZrC/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "lemon-cake",
+     "title": "레몬 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_7689.HEIC",
@@ -3592,7 +3672,13 @@
    "bytes": 2275963,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/12COv7T_A8pq8A1GntWb3UQtvhXv1ZNIw/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "lemon-cake",
+     "title": "레몬 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_7690.HEIC",
@@ -3601,7 +3687,13 @@
    "bytes": 1976747,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1TcLxTzSy3rPt9wg_WxsNAN9MugjhFSX0/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "pumpkin-cheese-cake",
+     "title": "호박 치즈 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_7691.HEIC",
@@ -3610,7 +3702,13 @@
    "bytes": 2427476,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1-lJa3YS8h--aA8YJvg4cP7fFWUJQpjTS/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "pumpkin-cheese-cake",
+     "title": "호박 치즈 케이크"
+    }
+   ]
   },
   {
    "name": "IMG_7692.HEIC",
