@@ -16,9 +16,9 @@
    "jpg": 16,
    "png": 15
   },
-  "transcribedPhotos": 74,
-  "pendingPhotos": 284,
-  "recipesFromDrive": 49
+  "transcribedPhotos": 82,
+  "pendingPhotos": 276,
+  "recipesFromDrive": 52
  },
  "photos": [
   {
@@ -1663,9 +1663,15 @@
    "bytes": 1411495,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1I9VCSk9rB7TS2VldBZjzfy-noAHyfK0X/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "152GaKIprbft5Kqq1nQC7r-xK8T6euwbG"
+   ],
+   "recipes": [
+    {
+     "recipeId": "hazelnut-mille-feuille",
+     "title": "헤이즐넛 밀퓌유"
+    }
    ]
   },
   {
@@ -1675,9 +1681,15 @@
    "bytes": 1706847,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1TF5gzmxoQgEpXnWX807Nft7zh7BfpeW9/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1Xf191L09EkWkJKDKwldAFzG8wa_MEqBK"
+   ],
+   "recipes": [
+    {
+     "recipeId": "cinnamon-churros",
+     "title": "시나몬 츄로스"
+    }
    ]
   },
   {
@@ -1687,9 +1699,15 @@
    "bytes": 1593494,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1wBNhlmu5juktpeeyogjTCpTAkwfyW07F/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1oO4Vy7Smzcp8FCJn5VOxW_JlF1rwhGha"
+   ],
+   "recipes": [
+    {
+     "recipeId": "cinnamon-churros",
+     "title": "시나몬 츄로스"
+    }
    ]
   },
   {
@@ -1699,9 +1717,15 @@
    "bytes": 1686626,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1oXiTc7FCFTjFcW5z1cLEos-3nCWMRPr1/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1SheRGJ73uobEKWQq3qsl5OXIO-iiZves"
+   ],
+   "recipes": [
+    {
+     "recipeId": "red-wine-gugelhopf",
+     "title": "레드와인 구겔호프"
+    }
    ]
   },
   {
@@ -1711,9 +1735,15 @@
    "bytes": 1679460,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1n14_GDSn8lRSashVp2ST2Fh1H6-HA322/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1-YTPr-FG6sQZxOGq-2ayWSeCdp5KBtaq"
+   ],
+   "recipes": [
+    {
+     "recipeId": "red-wine-gugelhopf",
+     "title": "레드와인 구겔호프"
+    }
    ]
   },
   {
@@ -1723,9 +1753,15 @@
    "bytes": 1745360,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/107rAhwLaDNRf1Fp0vxO_GfvnxkNv3Kyf/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1ibpUtoTK-hAu3Uyu10_I0kgvEVm1N1DG"
+   ],
+   "recipes": [
+    {
+     "recipeId": "carrot-cake",
+     "title": "당근 케이크"
+    }
    ]
   },
   {
@@ -1735,9 +1771,15 @@
    "bytes": 1574475,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1LknfziVPGK-DQTfscxW0PlxlhOXwSOaW/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1CUYjtfwziBIzXNPUYVe4gwnUX_XYLINw"
+   ],
+   "recipes": [
+    {
+     "recipeId": "carrot-cake",
+     "title": "당근 케이크"
+    }
    ]
   },
   {
@@ -1747,9 +1789,15 @@
    "bytes": 1548326,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1Fd04PKWsUkk3d11_qUfEWI4HWgLJQWHw/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1Wj3P7X4_mM2n_jeDLM3evxnNUMoKrqp7"
+   ],
+   "recipes": [
+    {
+     "recipeId": "carrot-cake",
+     "title": "당근 케이크"
+    }
    ]
   },
   {
