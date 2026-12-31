@@ -16,9 +16,9 @@
    "jpg": 16,
    "png": 15
   },
-  "transcribedPhotos": 58,
-  "pendingPhotos": 300,
-  "recipesFromDrive": 43
+  "transcribedPhotos": 68,
+  "pendingPhotos": 290,
+  "recipesFromDrive": 46
  },
  "photos": [
   {
@@ -1390,7 +1390,13 @@
    "bytes": 1587638,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1NX1aidfqgKXQWMUW1KPlTObdirjG76M5/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "lemon-basil-pound-cake",
+     "title": "레몬바질 파운드케이크"
+    }
+   ]
   },
   {
    "name": "IMG_4643.HEIC",
@@ -1399,9 +1405,15 @@
    "bytes": 1655396,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1pLbEPEMc6s2Xld_3K9yWTQTNeJOUeC91/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "18x0wyuv-U4m5ocp9O9gd4EQpDPxtFqD-"
+   ],
+   "recipes": [
+    {
+     "recipeId": "lemon-basil-pound-cake",
+     "title": "레몬바질 파운드케이크"
+    }
    ]
   },
   {
@@ -1411,7 +1423,13 @@
    "bytes": 1676509,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1oHecBH8nyIu4mA5AufaCu49RtY6ELnZY/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "lemon-basil-pound-cake",
+     "title": "레몬바질 파운드케이크"
+    }
+   ]
   },
   {
    "name": "IMG_4645.HEIC",
@@ -1420,7 +1438,13 @@
    "bytes": 1486428,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1Duq8DJG2URZcbmzOx8sZR_F6y92CqdRk/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "apple-caramel-pound-cake",
+     "title": "애플캐러멜 파운드케이크"
+    }
+   ]
   },
   {
    "name": "IMG_4646.HEIC",
@@ -1429,7 +1453,13 @@
    "bytes": 1493011,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1-C8mJV1Vqq1GeBfHv5GkGexCoMWNkBkG/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "apple-caramel-pound-cake",
+     "title": "애플캐러멜 파운드케이크"
+    }
+   ]
   },
   {
    "name": "IMG_4647.HEIC",
@@ -1438,7 +1468,13 @@
    "bytes": 1420944,
    "duplicates": 0,
    "link": "https://drive.google.com/file/d/1-rEnhMvAMEDXBlbS_EWf6VjSQsfIPP3S/view",
-   "status": "pending"
+   "status": "transcribed",
+   "recipes": [
+    {
+     "recipeId": "apple-caramel-pound-cake",
+     "title": "애플캐러멜 파운드케이크"
+    }
+   ]
   },
   {
    "name": "IMG_4648.HEIC",
@@ -1447,9 +1483,15 @@
    "bytes": 1463002,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/18BrnYV0SUGomLOeIhg6fQpFzcJQHoB0L/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1pikSxBbw9sG5_Pwoe3ZUU8szO-AI0RLr"
+   ],
+   "recipes": [
+    {
+     "recipeId": "apple-caramel-pound-cake",
+     "title": "애플캐러멜 파운드케이크"
+    }
    ]
   },
   {
@@ -1459,9 +1501,15 @@
    "bytes": 1425761,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1iVI4NonBJ8b868BG4p6in3WD0vFtjV1v/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1gX-R4C5HtgQYIgWgHNHC_QdifimX1sWm"
+   ],
+   "recipes": [
+    {
+     "recipeId": "carrot-cream-cheese-pound-cake",
+     "title": "당근크림치즈 파운드케이크"
+    }
    ]
   },
   {
@@ -1471,9 +1519,15 @@
    "bytes": 1496592,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1Y_xaLC8W-UQBU_WgiNNd-5I6h43iO6LF/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "1H0c3fsZtGXDbXoYp3R5vGCJKUy-0McPI"
+   ],
+   "recipes": [
+    {
+     "recipeId": "carrot-cream-cheese-pound-cake",
+     "title": "당근크림치즈 파운드케이크"
+    }
    ]
   },
   {
@@ -1483,9 +1537,15 @@
    "bytes": 1408402,
    "duplicates": 1,
    "link": "https://drive.google.com/file/d/1RX7kFdvXho8FeEnwwIgHTZnRf7BQB61O/view",
-   "status": "pending",
+   "status": "transcribed",
    "duplicateFileIds": [
     "190Zta-tJYoeGBPZeBJXiT0YZxUYCHbB3"
+   ],
+   "recipes": [
+    {
+     "recipeId": "carrot-cream-cheese-pound-cake",
+     "title": "당근크림치즈 파운드케이크"
+    }
    ]
   },
   {
